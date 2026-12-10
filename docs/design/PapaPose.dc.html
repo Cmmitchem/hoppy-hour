@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Papa the frog</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<style>
+body{margin:0}
+</style>
+</helmet>
+<div style="width: {{sz}}px; height: {{sz}}px">
+<svg viewBox="0 0 260 260" width="100%" height="100%" role="img" aria-label="{{label}}" style="display: block; overflow: visible">
+<defs>
+<clipPath id="ppEyeL"><circle cx="82" cy="82" r="21.5"></circle></clipPath>
+<clipPath id="ppEyeR"><circle cx="166" cy="82" r="21.5"></circle></clipPath>
+</defs>
+<ellipse cx="126" cy="238" rx="72" ry="10" fill="#000000" opacity="0.35"></ellipse>
+<ellipse cx="124" cy="196" rx="74" ry="42" fill="#6FCF5B" stroke="#1F4D22" stroke-width="4"></ellipse>
+
+<sc-if value="{{ isR3 }}" hint-placeholder-val="{{ false }}">
+<path d="M60 58 C48 46 44 30 50 16 C58 30 70 38 84 46 Z" fill="#F43F5E" stroke="#1F4D22" stroke-width="3.5" stroke-linejoin="round"></path>
+<path d="M188 58 C200 46 204 30 198 16 C190 30 178 38 164 46 Z" fill="#F43F5E" stroke="#1F4D22" stroke-width="3.5" stroke-linejoin="round"></path>
+</sc-if>
+
+<circle cx="82" cy="78" r="32" fill="#6FCF5B" stroke="#1F4D22" stroke-width="4"></circle>
+<circle cx="166" cy="78" r="32" fill="#6FCF5B" stroke="#1F4D22" stroke-width="4"></circle>
+<ellipse cx="124" cy="134" rx="98" ry="62" fill="#6FCF5B" stroke="#1F4D22" stroke-width="4"></ellipse>
+<circle cx="82" cy="78" r="29" fill="#6FCF5B"></circle>
+<circle cx="166" cy="78" r="29" fill="#6FCF5B"></circle>
+<ellipse cx="124" cy="196" rx="70" ry="30" fill="#6FCF5B"></ellipse>
+<ellipse cx="124" cy="204" rx="46" ry="22" fill="#C3EE93"></ellipse>
+
+<sc-if value="{{ isR2 }}" hint-placeholder-val="{{ false }}">
+<g transform="rotate(14 124 70)">
+<path d="M102 78 L124 16 L146 78 Z" fill="#E879F9" stroke="#1F4D22" stroke-width="3.5" stroke-linejoin="round"></path>
+<path d="M110 56 L138 56 M116 38 L132 38" stroke="#FACC15" stroke-width="5" stroke-linecap="round"></path>
+<circle cx="124" cy="14" r="8" fill="#FACC15" stroke="#1F4D22" stroke-width="3"></circle>
+</g>
+</sc-if>
+
+<sc-if value="{{ openEyes }}" hint-placeholder-val="{{ true }}">
+<circle cx="82" cy="82" r="20" fill="{{eyeWhite}}"></circle>
+<circle cx="166" cy="82" r="20" fill="{{eyeWhite}}"></circle>
+<circle cx="{{pL}}" cy="88" r="{{pr}}" fill="{{pupil}}"></circle>
+<circle cx="{{pR}}" cy="87" r="{{pr}}" fill="{{pupil}}"></circle>
+<circle cx="{{pL}}" cy="88" r="3.6" fill="#13261A"></circle>
+<circle cx="{{pR}}" cy="87" r="3.6" fill="#13261A"></circle>
+<g clip-path="url(#ppEyeL)"><path d="{{lidL}}" fill="#5BBB49" stroke="#1F4D22" stroke-width="4"></path></g>
+<g clip-path="url(#ppEyeR)"><path d="{{lidR}}" fill="#5BBB49" stroke="#1F4D22" stroke-width="4"></path></g>
+<circle cx="82" cy="82" r="20" fill="none" stroke="#1F4D22" stroke-width="3"></circle>
+<circle cx="166" cy="82" r="20" fill="none" stroke="#1F4D22" stroke-width="3"></circle>
+</sc-if>
+<sc-if value="{{ isOver }}" hint-placeholder-val="{{ false }}">
+<path d="M64 92 Q82 70 100 92" fill="none" stroke="#1F4D22" stroke-width="5.5" stroke-linecap="round"></path>
+<path d="M148 92 Q166 70 184 92" fill="none" stroke="#1F4D22" stroke-width="5.5" stroke-linecap="round"></path>
+</sc-if>
+
+<ellipse cx="60" cy="140" rx="13" ry="7" fill="{{blush}}" opacity="0.65"></ellipse>
+<ellipse cx="190" cy="136" rx="13" ry="7" fill="{{blush}}" opacity="0.65"></ellipse>
+<circle cx="112" cy="110" r="2.6" fill="#1F4D22"></circle>
+<circle cx="136" cy="110" r="2.6" fill="#1F4D22"></circle>
+
+<sc-if value="{{ isHome }}" hint-placeholder-val="{{ true }}">
+<path d="M88 146 Q124 166 168 136" fill="none" stroke="#1F4D22" stroke-width="4.5" stroke-linecap="round"></path>
+<path d="M162 128 L172 138" fill="none" stroke="#1F4D22" stroke-width="4" stroke-linecap="round"></path>
+<path d="M188 148 L248 148 L218 182 Z" fill="#B8F35A" fill-opacity="0.35" stroke="#B8F35A" stroke-width="3.5" stroke-linejoin="round"></path>
+<circle cx="226" cy="160" r="6.5" fill="#6FCF5B" stroke="#1F4D22" stroke-width="2.5"></circle>
+<path d="M226 160 L238 138" stroke="#F2E6CF" stroke-width="2.5" stroke-linecap="round"></path>
+<path d="M218 182 V222 M202 224 H234" stroke="#B8F35A" stroke-width="3.5" stroke-linecap="round"></path>
+<ellipse cx="208" cy="200" rx="15" ry="11" fill="#6FCF5B" stroke="#1F4D22" stroke-width="3.5"></ellipse>
+</sc-if>
+
+<sc-if value="{{ isR2 }}" hint-placeholder-val="{{ false }}">
+<path d="M84 138 Q124 186 168 134 Q124 154 84 138 Z" fill="#3B0D1E" stroke="#1F4D22" stroke-width="4" stroke-linejoin="round"></path>
+<ellipse cx="130" cy="158" rx="13" ry="5.5" fill="#F472B6"></ellipse>
+<rect x="190" y="150" width="20" height="28" rx="3" fill="#FB923C" fill-opacity="0.45" stroke="#FB923C" stroke-width="3"></rect>
+<rect x="214" y="144" width="20" height="28" rx="3" fill="#FB923C" fill-opacity="0.45" stroke="#FB923C" stroke-width="3" transform="rotate(10 224 158)"></rect>
+<ellipse cx="210" cy="186" rx="17" ry="12" fill="#6FCF5B" stroke="#1F4D22" stroke-width="3.5"></ellipse>
+</sc-if>
+
+<sc-if value="{{ isR3 }}" hint-placeholder-val="{{ false }}">
+<path d="M76 134 Q124 190 174 130 Q124 158 76 134 Z" fill="#3B0D1E" stroke="#1F4D22" stroke-width="4" stroke-linejoin="round"></path>
+<path d="M98 145 L106 147 L101 157 Z M146 145 L154 142 L151 153 Z" fill="#FFFFFF"></path>
+<path d="M202 162 H226 L222 196 H206 Z" fill="#F472B6" fill-opacity="0.35" stroke="#F472B6" stroke-width="3" stroke-linejoin="round"></path>
+<path d="M214 160 C202 148 208 134 213 122 C214 134 228 140 214 160 Z" fill="#FB923C" stroke="#F43F5E" stroke-width="2.5" stroke-linejoin="round"></path>
+<path d="M214 154 C210 148 212 142 214 138 C216 144 219 148 214 154 Z" fill="#FACC15"></path>
+<ellipse cx="206" cy="196" rx="16" ry="11" fill="#6FCF5B" stroke="#1F4D22" stroke-width="3.5"></ellipse>
+</sc-if>
+
+<sc-if value="{{ isOver }}" hint-placeholder-val="{{ false }}">
+<path d="M88 138 Q124 186 162 136 Z" fill="#3B0D1E" stroke="#1F4D22" stroke-width="4" stroke-linejoin="round"></path>
+<ellipse cx="126" cy="160" rx="13" ry="6" fill="#F472B6"></ellipse>
+<path d="M190 104 H238 V118 C238 140 226 150 214 150 C202 150 190 140 190 118 Z" fill="#FACC15" stroke="#7A5A00" stroke-width="3.5" stroke-linejoin="round"></path>
+<path d="M190 110 C178 110 178 128 192 130 M238 110 C250 110 250 128 236 130" fill="none" stroke="#7A5A00" stroke-width="3.5" stroke-linecap="round"></path>
+<path d="M214 114 L217 121 L224 122 L219 127 L220 134 L214 130 L208 134 L209 127 L204 122 L211 121 Z" fill="#FFF3B0"></path>
+<rect x="209" y="150" width="10" height="16" fill="#FACC15" stroke="#7A5A00" stroke-width="3"></rect>
+<rect x="196" y="166" width="36" height="11" rx="3" fill="#FACC15" stroke="#7A5A00" stroke-width="3"></rect>
+<ellipse cx="206" cy="186" rx="16" ry="11" fill="#6FCF5B" stroke="#1F4D22" stroke-width="3.5"></ellipse>
+</sc-if>
+</svg>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"pose":{"editor":"enum","options":["home","r2","r3","over"],"default":"home"},"size":{"editor":"int","min":48,"max":480,"default":260},"$preview":{"width":260,"height":260}}'>
+class Component extends DCLogic {
+  renderVals() {
+    const pose = this.props.pose ?? 'home';
+    const P = {
+      home: { pL: 90, pR: 174, pr: 9, pupil: '#13261A', eyeWhite: '#FFFFFF', blush: '#F29C8F',
+              lidL: 'M56 56 H108 V84 Q82 76 56 88 Z', lidR: 'M140 56 H192 V74 Q166 66 140 78 Z', label: 'Papa smirking with a cocktail' },
+      r2:   { pL: 74, pR: 158, pr: 9, pupil: '#13261A', eyeWhite: '#FFFFFF', blush: '#F29C8F',
+              lidL: 'M56 56 H108 V88 Q82 82 56 90 Z', lidR: 'M140 56 H192 V90 Q166 82 140 88 Z', label: 'Papa in a party hat, side-eyeing, holding two shots' },
+      r3:   { pL: 88, pR: 160, pr: 10, pupil: '#EC4899', eyeWhite: '#FFE4F1', blush: '#F43F5E',
+              lidL: 'M56 56 H108 V90 L56 70 Z', lidR: 'M140 56 H192 V70 L140 90 Z', label: 'Papa with devil horns and a flaming shot' },
+      over: { pL: 90, pR: 174, pr: 9, pupil: '#13261A', eyeWhite: '#FFFFFF', blush: '#F29C8F',
+              lidL: '', lidR: '', label: 'Papa beaming, holding a trophy' }
+    }[pose] || {};
+    return { ...P, sz: this.props.size ?? 260, isHome: pose === 'home', isR2: pose === 'r2', isR3: pose === 'r3', isOver: pose === 'over', openEyes: pose !== 'over' };
+  }
+}
+</script>
+</body>
+</html>

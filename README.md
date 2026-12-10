@@ -1,36 +1,79 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Hoppy Hour 🐸
 
-## Getting Started
+Hoppy Hour is a collection of party drinking games for adults (18+). One phone goes around the group. Papa the frog is the host.
 
-First, run the development server:
+Version 1 has one game, **Pick & Choose**. Each card gives the group a question, a vote, a challenge, a rule, or a curse. The game has three rounds: Heating Up, Crazy, and Welcome to Hell. An **Imposter** game comes later.
+
+The app collects no user data. Player names stay on the phone.
+
+## Features
+
+- Cards written for the group. Each player is named an equal number of times.
+- Rules and curses that last for a number of cards, a round, or the full game. A Rules list shows each one and the time left.
+- Add a player during a game. The new player appears in the next cards.
+- Card flip with haptics, round transitions, and Reduce Motion support.
+- Dark theme, large text, and controls within thumb reach.
+
+## Repository
+
+| Folder | Contents |
+|---|---|
+| `apps/mobile/` | The iPhone app: Expo SDK 58, Expo Router, Reanimated 4. |
+| `packages/game-core/` | The game logic, shared by both apps. TypeScript with no dependencies. |
+| Repo root | A Next.js web version, for quick tests in a browser. |
+| `content/review/` | Card review files (approve or reject). |
+| `docs/` | Plan, card style guide, and screen designs. |
+
+## Requirements
+
+- Node.js 20 or later
+- An iPhone with **Expo Go** (free in the App Store)
+
+## Run the iPhone app
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+cd apps/mobile
+npm install
+npx expo start
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Scan the QR code with the iPhone camera. The phone and the computer must be on the same Wi-Fi network.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Run the web version
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+npm install
+npm run dev
+```
 
-## Learn More
+Open http://localhost:3000.
 
-To learn more about Next.js, take a look at the following resources:
+## Test
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+```bash
+npm test                         # game logic tests (repo root)
+cd apps/mobile && npx tsc --noEmit && npx expo lint
+```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Cards
 
-## Deploy on Vercel
+The game deals only cards that were approved in review.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+1. Mark each card in `content/review/*.md` as Approve or Reject.
+2. Run `npm run cards` from the repo root.
+3. The script writes `packages/game-core/src/data/approved-cards.ts`. Both apps use this file.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Card rules (voice, length, penalties, and content limits) are in [`docs/card-style-guide.md`](docs/card-style-guide.md).
+
+## Documentation
+
+- [`docs/MOBILE_PLAN.md`](docs/MOBILE_PLAN.md): the roadmap to the App Store, and the decision log
+- [`docs/card-style-guide.md`](docs/card-style-guide.md): how to write cards
+- [`docs/claude-design-brief.md`](docs/claude-design-brief.md) and [`docs/design/`](docs/design/): screen designs
+- [`CLAUDE.md`](CLAUDE.md): notes for Claude Code
+
+All documentation follows ASD-STE100 (Simplified Technical English).
+
+## Responsible use
+
+Hoppy Hour is for adults of legal drinking age. Penalties are small (5 sips at most). Players can take any penalty with a non-alcoholic drink. Drink responsibly. Never drink and drive.

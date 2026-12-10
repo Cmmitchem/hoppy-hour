@@ -1,6 +1,12 @@
-import { GamePhase, GameState, HydratedCard, Player, Round } from "@/types/game";
-import { cardTemplates } from "./data/cards";
-import { buildDeck, buildHybridDeck } from "./deck-builder";
+import { GamePhase, GameState, HydratedCard, Player, Round } from "./types";
+import { approvedCards as cardTemplates } from "./data/approved-cards";
+import { buildDeck, buildHybridDeck, rehydrateUpcoming } from "./deck-builder";
+import { advanceActiveRules, initialActiveRules } from "./rule-tracker";
+
+/** Unique enough for a local player list. (crypto.randomUUID is not in React Native.) */
+function newId(): string {
+  return `${Date.now().toString(36)}-${Math.random().toString(36).slice(2, 10)}`;
+}
 
 // ─── Action Types ───────────────────────────────────────────────────────────
 
@@ -10,6 +16,7 @@ export type GameAction =
   | { type: "START_GAME" }
   | { type: "START_GAME_WITH_AI_CARDS"; payload: { aiCards: HydratedCard[] } }
   | { type: "NEXT_CARD" }
+  | { type: "REMOVE_RULE"; payload: { id: string } }
   | { type: "REFRESH_DECK" }
   | { type: "REFRESH_DECK_WITH_AI_CARDS"; payload: { aiCards: HydratedCard[] } }
   | { type: "RESTART_GAME" }
@@ -27,8 +34,12 @@ export function createInitialState(): GameState {
     currentCardIndex: 0,
     cardsPerRound: 0,
     roundCardCount: 0,
+    activeRules: [],
   };
 }
+
+/** Maximum number of players in one game */
+export const MAX_PLAYERS = 10;
 
 // ─── Reducer ─────────────────────────────────────────────────────────────────
 
@@ -40,18 +51,29 @@ export function gameReducer(state: GameState, action: GameAction): GameState {
       // Validation: non-empty name
       if (!trimmedName) return state;
 
-      // Validation: max 10 players
-      if (state.players.length >= 10) return state;
+      // Validation: max players
+      if (state.players.length >= MAX_PLAYERS) return state;
+
+      // Validation: no duplicate names (case-insensitive)
+      const lower = trimmedName.toLowerCase();
+      if (state.players.some((p) => p.name.toLowerCase() === lower)) return state;
 
       const newPlayer: Player = {
-        id: crypto.randomUUID(),
+        id: newId(),
         name: trimmedName,
       };
+      const players = [...state.players, newPlayer];
 
-      return {
-        ...state,
-        players: [...state.players, newPlayer],
-      };
+      // Mid-game: put the new player into the cards that are still to come
+      if (state.phase === GamePhase.Playing) {
+        return {
+          ...state,
+          players,
+          deck: rehydrateUpcoming(state.deck, state.currentCardIndex, players, cardTemplates),
+        };
+      }
+
+      return { ...state, players };
     }
 
     case "REMOVE_PLAYER": {
@@ -75,6 +97,7 @@ export function gameReducer(state: GameState, action: GameAction): GameState {
         currentRound: Round.HeatingUp,
         cardsPerRound,
         roundCardCount: 0,
+        activeRules: initialActiveRules(deck),
       };
     }
 
@@ -96,6 +119,7 @@ export function gameReducer(state: GameState, action: GameAction): GameState {
         currentRound: Round.HeatingUp,
         cardsPerRound,
         roundCardCount: 0,
+        activeRules: initialActiveRules(deck),
       };
     }
 
@@ -114,16 +138,9 @@ export function gameReducer(state: GameState, action: GameAction): GameState {
       }
 
       // Determine whether we should advance to the next round
-      let newRound = state.currentRound;
-
-      if (state.cardsPerRound > 0 && nextRoundCardCount >= state.cardsPerRound) {
-        if (state.currentRound === Round.HeatingUp) {
-          newRound = Round.Crazy;
-        } else if (state.currentRound === Round.Crazy) {
-          newRound = Round.WelcomeToHell;
-        }
-        // WelcomeToHell → stays WelcomeToHell; game will end when cards run out
-      }
+      // The round is the round of the card on screen. (Rounds can have
+      // different sizes when a round has fewer approved cards.)
+      const newRound = state.deck[nextIndex].round;
 
       return {
         ...state,
@@ -131,6 +148,20 @@ export function gameReducer(state: GameState, action: GameAction): GameState {
         roundCardCount:
           newRound !== state.currentRound ? 0 : nextRoundCardCount,
         currentRound: newRound,
+        activeRules: advanceActiveRules(
+          state.activeRules,
+          state.deck,
+          nextIndex,
+          state.currentRound,
+          newRound
+        ),
+      };
+    }
+
+    case "REMOVE_RULE": {
+      return {
+        ...state,
+        activeRules: state.activeRules.filter((r) => r.id !== action.payload.id),
       };
     }
 
@@ -147,6 +178,7 @@ export function gameReducer(state: GameState, action: GameAction): GameState {
         currentRound: Round.HeatingUp,
         cardsPerRound,
         roundCardCount: 0,
+        activeRules: initialActiveRules(freshDeck),
       };
     }
 
@@ -167,6 +199,7 @@ export function gameReducer(state: GameState, action: GameAction): GameState {
         currentRound: Round.HeatingUp,
         cardsPerRound,
         roundCardCount: 0,
+        activeRules: initialActiveRules(freshDeck),
       };
     }
 

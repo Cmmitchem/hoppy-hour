@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Round 3 transition</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+</style>
+</helmet>
+<div style="width: 393px; height: 852px; position: relative; overflow: hidden; background: #0D0A14; font-family: Outfit, system-ui, sans-serif; color: #F7F2FF">
+<svg viewBox="0 0 393 852" width="393" height="852" aria-hidden="true" style="position: absolute; inset: 0; display: block">
+<circle cx="196" cy="360" r="300" fill="#EC4899" opacity="0.12"></circle>
+<circle cx="196" cy="360" r="200" fill="#EC4899" opacity="0.16"></circle>
+<circle cx="196" cy="360" r="120" fill="#EC4899" opacity="0.18"></circle>
+</svg>
+<svg viewBox="0 0 393 140" width="393" height="140" aria-hidden="true" style="position: absolute; left: 0; bottom: 0; display: block">
+<path d="M0 140 V96 C20 70 30 92 44 60 C56 84 70 70 84 40 C98 76 112 60 124 82 C140 50 152 72 168 30 C184 70 198 56 212 84 C228 52 240 74 254 44 C268 80 284 62 298 88 C312 58 326 76 340 50 C354 82 370 70 393 92 V140 Z" fill="#EC4899" opacity="0.35"></path>
+<path d="M0 140 V118 C24 98 40 114 60 92 C76 112 96 100 112 116 C130 94 148 110 166 88 C184 112 204 98 222 116 C240 96 258 112 276 94 C294 114 312 102 330 118 C348 100 370 110 393 104 V140 Z" fill="#EC4899" opacity="0.6"></path>
+</svg>
+<div role="status" style="position: absolute; top: 150px; left: 24px; right: 24px; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 0">
+<p style="margin: 0 0 8px; font-weight: 800; font-size: 18px; letter-spacing: 0.2em; color: #B3A7C9">NEXT UP</p>
+<dc-import name="PapaPose" pose="r3" size="260" hint-size="260px,260px"></dc-import>
+<p style="margin: 18px 0 0; font-weight: 800; font-size: 56px; line-height: 60px; color: #F472B6">Round 3</p>
+<p style="margin: 4px 0 0; font-weight: 800; font-size: 34px; line-height: 40px">Welcome to Hell</p>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":393,"height":852}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return {};
+  }
+}
+</script>
+</body>
+</html>

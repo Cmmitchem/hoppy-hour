@@ -1,0 +1,6337 @@
+[
+ {
+  "round": 1,
+  "format": "Confession",
+  "text": "{player1}, how did you embarrass yourself on your first visit to a gym? Tell it or drink 1.",
+  "src": "confessions_hotseat.json",
+  "id": "B1-01-001"
+ },
+ {
+  "round": 1,
+  "format": "Rule",
+  "text": "Say \"thank you, frog\" after every card for 10 cards. Forget = 1 sip.",
+  "src": "rules.json",
+  "id": "B1-01-002"
+ },
+ {
+  "round": 1,
+  "format": "Most likely to",
+  "text": "Who is most likely to forget a name after meeting someone five times? Point on 3. Most points drinks 2.",
+  "src": "mlt_votes.json",
+  "id": "B1-01-003"
+ },
+ {
+  "round": 1,
+  "format": "Categories",
+  "text": "Categories: things people buy online at 2 in the morning. {player1} starts. Freeze or repeat = drink 2.",
+  "src": "categories_group.json",
+  "id": "B1-01-004"
+ },
+ {
+  "round": 1,
+  "format": "Most likely to",
+  "text": "Who is most likely to wave back at someone who was not waving? Point on 3. Most points drinks 1.",
+  "src": "mlt_votes.json",
+  "id": "B1-01-005"
+ },
+ {
+  "round": 1,
+  "format": "Curse",
+  "text": "Frog curse: for 5 cards, {player1} replies \"Noted\" to anyone who talks to them. Each miss = drink 1.",
+  "src": "curses_pairs.json",
+  "id": "B1-01-006"
+ },
+ {
+  "round": 1,
+  "format": "Curse",
+  "text": "Frog curse: {player1} drinks with their pinky out for 10 cards. Each miss = drink 1.",
+  "src": "curses_pairs.json",
+  "id": "B1-01-007"
+ },
+ {
+  "round": 1,
+  "format": "Most likely to",
+  "text": "Who is most likely to win trivia night completely by themselves? Point on 3. Most points gives out 2.",
+  "src": "mlt_votes.json",
+  "id": "B1-01-008"
+ },
+ {
+  "round": 1,
+  "format": "Hot seat",
+  "text": "Each player asks {player1} one question about what they watch alone. Each skip = drink 1.",
+  "src": "confessions_hotseat.json",
+  "id": "B1-01-009"
+ },
+ {
+  "round": 1,
+  "format": "Give out",
+  "text": "{player1}, split 2 sips between whoever has the best and the worst coffee order.",
+  "src": "power.json",
+  "id": "B1-01-010"
+ },
+ {
+  "round": 1,
+  "format": "Rule",
+  "text": "Sip tax for 10 cards: whenever you give out sips, you drink 1 too.",
+  "src": "rules.json",
+  "id": "B1-01-011"
+ },
+ {
+  "round": 1,
+  "format": "Double or nothing",
+  "text": "{player1}, drink 2, or name a celebrity you once defended way too hard, and why.",
+  "src": "power.json",
+  "id": "B1-01-012"
+ },
+ {
+  "round": 1,
+  "format": "Confession",
+  "text": "{player1}, what was your first email address? Say it out loud or drink 2.",
+  "src": "confessions_hotseat.json",
+  "id": "B1-01-013"
+ },
+ {
+  "round": 1,
+  "format": "Pair",
+  "text": "{player1}, pick a witness. For 10 cards, after every story you tell, your witness says \"I was there.\" Each miss = drink 1.",
+  "src": "curses_pairs.json",
+  "id": "B1-01-014"
+ },
+ {
+  "round": 1,
+  "format": "Give out",
+  "text": "{player1}, give out 2 sips. For each one, name a show that player would love.",
+  "src": "power.json",
+  "id": "B1-01-016"
+ },
+ {
+  "round": 1,
+  "format": "Rule",
+  "text": "Meet the sommelier: {player1}, for 5 cards. Anyone refilling must describe their drink's \"notes\" to them first. Skip it = 1 sip.",
+  "src": "rules.json",
+  "id": "B1-01-017"
+ },
+ {
+  "round": 1,
+  "format": "Categories",
+  "text": "Categories: real estate listing words that hide a problem. {player1} starts. Freeze or repeat = drink 2.",
+  "src": "categories_group.json",
+  "id": "B1-01-018"
+ },
+ {
+  "round": 1,
+  "format": "Confession",
+  "text": "Be honest, {player1}: what is the worst name you ever gave a pet? Answer or drink 1.",
+  "src": "confessions_hotseat.json",
+  "id": "B1-01-019"
+ },
+ {
+  "round": 1,
+  "format": "Hot seat",
+  "text": "Everyone asks {player1} one \"Have you ever\" question. Each skip = drink 1.",
+  "src": "confessions_hotseat.json",
+  "id": "B1-01-020"
+ },
+ {
+  "round": 1,
+  "format": "Vote",
+  "text": "Who here has the best laugh? Vote on 3. Winner gives out 2.",
+  "src": "mlt_votes.json",
+  "id": "B1-01-021"
+ },
+ {
+  "round": 1,
+  "format": "Host intro",
+  "text": "{player1}, greet everyone like a talk-show host who knows too much. One hello each. Each greeted player drinks 1.",
+  "src": "power.json",
+  "id": "B1-01-022"
+ },
+ {
+  "round": 1,
+  "format": "Vote",
+  "text": "Who here would win a spelling bee? Vote on 3. Winner gives out 2.",
+  "src": "mlt_votes.json",
+  "id": "B1-01-023"
+ },
+ {
+  "round": 1,
+  "format": "Most likely to",
+  "text": "Who is most likely to buy a gadget from a 30-second ad? Point on 3. Most points drinks 1.",
+  "src": "mlt_votes.json",
+  "id": "B1-01-024"
+ },
+ {
+  "round": 1,
+  "format": "Rule",
+  "text": "\"What?\" is banned until the next round. If you missed it, you missed it. Each slip = 1 sip.",
+  "src": "rules.json",
+  "id": "B1-01-025"
+ },
+ {
+  "round": 1,
+  "format": "Curse",
+  "text": "Toad curse: for 5 cards, {player1} wraps up every sentence with \"...anyway,\" like they have somewhere to be. Each miss = drink 1.",
+  "src": "curses_pairs.json",
+  "id": "B1-01-026"
+ },
+ {
+  "round": 1,
+  "format": "Categories",
+  "text": "Categories: songs everyone knows every word to after two drinks. {player1} starts. Freeze or repeat = drink 2.",
+  "src": "categories_group.json",
+  "id": "B1-01-027"
+ },
+ {
+  "round": 1,
+  "format": "Give out",
+  "text": "{player1}, give out 2 sips to players who still answer to a childhood nickname.",
+  "src": "power.json",
+  "id": "B1-01-028"
+ },
+ {
+  "round": 1,
+  "format": "Confession",
+  "text": "Flight story: {player1}, who was the worst seatmate you ever had on a plane? Tell it or drink 1.",
+  "src": "confessions_hotseat.json",
+  "id": "B1-01-029"
+ },
+ {
+  "round": 1,
+  "format": "Curse",
+  "text": "Curse: {player1} calls every player \"chief\" for 10 cards. Each miss = drink 1.",
+  "src": "curses_pairs.json",
+  "id": "B1-01-030"
+ },
+ {
+  "round": 2,
+  "format": "Vote",
+  "text": "Group vote: who would be the first to befriend the neighbors? Winner gives out 2.",
+  "src": "mlt_votes.json",
+  "id": "B1-01-031"
+ },
+ {
+  "round": 2,
+  "format": "Rule",
+  "text": "Casting director: {player1}, for 10 cards. Twice, they can recast a card's target with anyone. Complaining = drink 2.",
+  "src": "rules.json",
+  "id": "B1-01-032"
+ },
+ {
+  "round": 2,
+  "format": "Categories",
+  "text": "Categories: things you would hate to learn about a new roommate. {player1} starts. Freeze or repeat = drink 3.",
+  "src": "categories_group.json",
+  "id": "B1-01-033"
+ },
+ {
+  "round": 2,
+  "format": "Confession",
+  "text": "{player1}, what was the worst toast you ever gave? Quote one line or drink 3.",
+  "src": "confessions_hotseat.json",
+  "id": "B1-01-034"
+ },
+ {
+  "round": 2,
+  "format": "Would you rather",
+  "text": "Would you rather only sing power ballads at karaoke or only rap verses? Minority drinks 2.",
+  "src": "categories_group.json",
+  "id": "B1-01-035"
+ },
+ {
+  "round": 2,
+  "format": "Confession",
+  "text": "{player1}, what did you do when a friend forgot your birthday? Answer or drink 3.",
+  "src": "confessions_hotseat.json",
+  "id": "B1-01-036"
+ },
+ {
+  "round": 2,
+  "format": "Double or nothing",
+  "text": "{player1}, drink 2, or let {player2} decide whose side you take on the next vote.",
+  "src": "power.json",
+  "id": "B1-01-037"
+ },
+ {
+  "round": 2,
+  "format": "Rule",
+  "text": "Wedding planner {player1} makes a seating chart for 10 cards. Leave your assigned seat = drink 2.",
+  "src": "rules.json",
+  "id": "B1-01-038"
+ },
+ {
+  "round": 2,
+  "format": "Rule",
+  "text": "{player1} is the judge for 10 cards. Any argument goes to them. The loser drinks 2. No appeals.",
+  "src": "rules.json",
+  "id": "B1-01-039"
+ },
+ {
+  "round": 2,
+  "format": "Hot seat",
+  "text": "Office hot seat: {player1} answers three questions about drama at work. No names needed. Each skip = drink 2.",
+  "src": "confessions_hotseat.json",
+  "id": "B1-01-040"
+ },
+ {
+  "round": 2,
+  "format": "Curse",
+  "text": "Curse: {player1} says \"and I took that personally\" after every story until the next round. Each miss = drink 2.",
+  "src": "curses_pairs.json",
+  "id": "B1-01-041"
+ },
+ {
+  "round": 2,
+  "format": "Pair",
+  "text": "{player1} and {player2} are a podcast duo for 10 cards. When one talks, the other says \"Mm-hm.\" Each miss = drink 2.",
+  "src": "curses_pairs.json",
+  "id": "B1-01-042"
+ },
+ {
+  "round": 2,
+  "format": "Categories",
+  "text": "Categories: bad news from a hotel front desk. {player1} starts. Freeze or repeat = drink 3.",
+  "src": "categories_group.json",
+  "id": "B1-01-043"
+ },
+ {
+  "round": 2,
+  "format": "Double or nothing",
+  "text": "{player1}, drink 3, or tell a funny story about {player2} that they have probably forgotten.",
+  "src": "power.json",
+  "id": "B1-01-044"
+ },
+ {
+  "round": 2,
+  "format": "Confession",
+  "text": "Fan confession: {player1}, what is the most embarrassing thing you ever said to someone famous? Answer or drink 2.",
+  "src": "confessions_hotseat.json",
+  "id": "B1-01-045"
+ },
+ {
+  "round": 2,
+  "format": "Pair",
+  "text": "Joint account: until the next round, {player1} and {player2} pool their sips and agree who drinks each one. Any argument = both drink 2.",
+  "src": "curses_pairs.json",
+  "id": "B1-01-046"
+ },
+ {
+  "round": 2,
+  "format": "Rule",
+  "text": "Until the next round, anyone who says \"I told you so\" drinks 2, even if they did.",
+  "src": "rules.json",
+  "id": "B1-01-047"
+ },
+ {
+  "round": 2,
+  "format": "Rule",
+  "text": "Penalties can go on credit for 10 cards. When this rule ends, pay it back and drink 2 interest.",
+  "src": "rules.json",
+  "id": "B1-01-048"
+ },
+ {
+  "round": 2,
+  "format": "Most likely to",
+  "text": "Who is most likely to cancel plans, then show up anyway with snacks? Point on 3. Most points drinks 2.",
+  "src": "mlt_votes.json",
+  "id": "B1-01-049"
+ },
+ {
+  "round": 2,
+  "format": "Most likely to",
+  "text": "Who is most likely to keep a spreadsheet of everyone's gift ideas? Point on 3. Most points drinks 2.",
+  "src": "mlt_votes.json",
+  "id": "B1-01-050"
+ },
+ {
+  "round": 2,
+  "format": "Rule",
+  "text": "{player1} picks a sidekick for 10 cards. The sidekick agrees with everything {player1} says. Disagree = drink 2.",
+  "src": "rules.json",
+  "id": "B1-01-051"
+ },
+ {
+  "round": 2,
+  "format": "Categories",
+  "text": "Categories: things you say to a dog but never to a person. {player1} starts. Freeze or repeat = drink 2.",
+  "src": "categories_group.json",
+  "id": "B1-01-052"
+ },
+ {
+  "round": 2,
+  "format": "Curse",
+  "text": "Curse: {player1} gives every answer from other players a star rating out of five, until the next round. Each miss = drink 2.",
+  "src": "curses_pairs.json",
+  "id": "B1-01-053"
+ },
+ {
+  "round": 2,
+  "format": "Vote",
+  "text": "Who here would you call to help you move? Vote on 3. Winner gives out 3.",
+  "src": "mlt_votes.json",
+  "id": "B1-01-054"
+ },
+ {
+  "round": 2,
+  "format": "Most likely to",
+  "text": "Who is most likely to book a one-way ticket on a whim? Point on 3. Most points drinks 3.",
+  "src": "mlt_votes.json",
+  "id": "B1-01-055"
+ },
+ {
+  "round": 2,
+  "format": "Pair",
+  "text": "{player1}, make {player2} and {player3} a power couple until the next round. They call each other \"my rock.\" Each miss = drink 2.",
+  "src": "curses_pairs.json",
+  "id": "B1-01-056"
+ },
+ {
+  "round": 2,
+  "format": "Most likely to",
+  "text": "Who is most likely to show up two hours late with perfect excuses? Point on 3. Most points drinks 3.",
+  "src": "mlt_votes.json",
+  "id": "B1-01-057"
+ },
+ {
+  "round": 2,
+  "format": "Rule",
+  "text": "Saying \"I'm not drunk\" costs 2 sips for 10 cards. Saying it twice is a confession.",
+  "src": "rules.json",
+  "id": "B1-01-058"
+ },
+ {
+  "round": 2,
+  "format": "Curse",
+  "text": "Toad curse: {player1} says \"Unpopular opinion:\" before every sentence, even popular ones, for 10 cards. Each miss = drink 2.",
+  "src": "curses_pairs.json",
+  "id": "B1-01-059"
+ },
+ {
+  "round": 2,
+  "format": "Pair",
+  "text": "{player1} gets a translator: for 10 cards, {player2} explains what {player1} \"really meant\" after they talk. Group laughs = {player1} drinks 2.",
+  "src": "curses_pairs.json",
+  "id": "B1-01-060"
+ },
+ {
+  "round": 2,
+  "format": "Confession",
+  "text": "{player1}, tell us the most embarrassing thing you did on a dating app. Tell it or drink 3.",
+  "src": "confessions_hotseat.json",
+  "id": "B1-01-061"
+ },
+ {
+  "round": 2,
+  "format": "Confession",
+  "text": "{player1}, tell us about the strangest conversation you had with a stranger on a plane. Tell it or drink 2.",
+  "src": "confessions_hotseat.json",
+  "id": "B1-01-062"
+ },
+ {
+  "round": 3,
+  "format": "Confession",
+  "text": "{player1}, what is the most you ever spent in one night out? Answer or drink 4.",
+  "src": "confessions_hotseat.json",
+  "id": "B1-01-063"
+ },
+ {
+  "round": 3,
+  "format": "Confession",
+  "text": "Roommate confession: {player1}, what did you secretly do to a roommate's stuff? Tell it or drink 4.",
+  "src": "confessions_hotseat.json",
+  "id": "B1-01-064"
+ },
+ {
+  "round": 3,
+  "format": "Most likely to",
+  "text": "Who is most likely to accidentally start a viral dance trend? Point on 3. Most points drinks 3.",
+  "src": "mlt_votes.json",
+  "id": "B1-01-065"
+ },
+ {
+  "round": 3,
+  "format": "Vote",
+  "text": "Vote on 3: who earned the main-character award tonight? Winner gives out 5.",
+  "src": "mlt_votes.json",
+  "id": "B1-01-066"
+ },
+ {
+  "round": 3,
+  "format": "Rule",
+  "text": "{player1} sponsors the season until the end of the game. Every vote winner must thank them by name. Forget = drink 3.",
+  "src": "rules.json",
+  "id": "B1-01-067"
+ },
+ {
+  "round": 3,
+  "format": "Group",
+  "text": "Everyone who has been asked to leave a bar or a restaurant drinks 4.",
+  "src": "categories_group.json",
+  "id": "B1-01-068"
+ },
+ {
+  "round": 3,
+  "format": "Most likely to",
+  "text": "Who is most likely to forget they own a timeshare? Point on 3. Most points drinks 3.",
+  "src": "mlt_votes.json",
+  "id": "B1-01-069"
+ },
+ {
+  "round": 3,
+  "format": "Vote",
+  "text": "Vote on 3: who deserves a break? Winner skips their next two drinks.",
+  "src": "mlt_votes.json",
+  "id": "B1-01-070"
+ },
+ {
+  "round": 3,
+  "format": "Most likely to",
+  "text": "Who is most likely to move to a farm and last one week? Point on 3. Most points drinks 3.",
+  "src": "mlt_votes.json",
+  "id": "B1-01-071"
+ },
+ {
+  "round": 3,
+  "format": "Double or nothing",
+  "text": "{player1}, drink 4, or tell us the most money you ever wasted trying to look cool.",
+  "src": "power.json",
+  "id": "B1-01-072"
+ },
+ {
+  "round": 3,
+  "format": "Rule",
+  "text": "Mutiny rule until the end of the game: if three players agree, they can strip anyone of a role. The demoted player drinks 4.",
+  "src": "rules.json",
+  "id": "B1-01-073"
+ },
+ {
+  "round": 3,
+  "format": "Rule",
+  "text": "{player1} controls the playlist until the end of the game. Anyone who asks for a song drinks 3 first.",
+  "src": "rules.json",
+  "id": "B1-01-074"
+ },
+ {
+  "round": 3,
+  "format": "Double or nothing",
+  "text": "{player1}, drink 3, or tell the story of the worst decision you ever made on vacation.",
+  "src": "power.json",
+  "id": "B1-01-075"
+ },
+ {
+  "round": 3,
+  "format": "Double or nothing",
+  "text": "{player1}, drink 4, or tell the group the most elaborate lie you have told a boss.",
+  "src": "power.json",
+  "id": "B1-01-076"
+ },
+ {
+  "round": 3,
+  "format": "Give out",
+  "text": "{player1}, give out 5 sips. For each one, name that player's offense from tonight.",
+  "src": "power.json",
+  "id": "B1-01-077"
+ },
+ {
+  "round": 3,
+  "format": "Pair",
+  "text": "Ride-or-die: until the end of the game, {player1} votes first, and {player2} must back them every time. Each betrayal = drink 4.",
+  "src": "curses_pairs.json",
+  "id": "B1-01-078"
+ },
+ {
+  "round": 3,
+  "format": "Double or nothing",
+  "text": "{player1}, drink 3, or tell us the most ambitious thing you ever said on a first date.",
+  "src": "power.json",
+  "id": "B1-01-080"
+ },
+ {
+  "round": 3,
+  "format": "Double or nothing",
+  "text": "{player1}, drink 4, or let whoever {player2} picks take your seat until the end of the game.",
+  "src": "power.json",
+  "id": "B1-01-081"
+ },
+ {
+  "round": 3,
+  "format": "Would you rather",
+  "text": "Would you rather give a speech at every wedding you attend or never get invited again? Minority drinks 4.",
+  "src": "categories_group.json",
+  "id": "B1-01-082"
+ },
+ {
+  "round": 3,
+  "format": "Vote",
+  "text": "Who here would win a pie contest on confidence alone? Vote on 3. Winner gives out 4.",
+  "src": "mlt_votes.json",
+  "id": "B1-01-083"
+ },
+ {
+  "round": 3,
+  "format": "Curse",
+  "text": "Curse: {player1} salutes whoever reads each card aloud, until the end of the game. Each miss = drink 3.",
+  "src": "curses_pairs.json",
+  "id": "B1-01-084"
+ },
+ {
+  "round": 3,
+  "format": "Categories",
+  "text": "Categories: worst things a wedding planner could say the morning of. {player1} starts. Freeze or repeat = drink 4.",
+  "src": "categories_group.json",
+  "id": "B1-01-085"
+ },
+ {
+  "round": 3,
+  "format": "Group",
+  "text": "Everyone who accepted an offer and then never showed up on day one drinks 4.",
+  "src": "categories_group.json",
+  "id": "B1-01-087"
+ },
+ {
+  "round": 3,
+  "format": "Group",
+  "text": "Everyone who has lied about their age to a stranger at a bar drinks 3.",
+  "src": "categories_group.json",
+  "id": "B1-01-088"
+ },
+ {
+  "round": 3,
+  "format": "Ranking",
+  "text": "{player1}, rank everyone by who you would pick as your second-in-command. Last place drinks 4.",
+  "src": "power.json",
+  "id": "B1-01-089"
+ },
+ {
+  "round": 3,
+  "format": "Most likely to",
+  "text": "Who is most likely to win every board game for a decade? Point on 3. Most points gives out 4.",
+  "src": "mlt_votes.json",
+  "id": "B1-01-090"
+ },
+ {
+  "round": 3,
+  "format": "Pair",
+  "text": "Arch-nemeses: until the end of the game, whenever {player1} or {player2} gives out sips, at least 3 go to the other.",
+  "src": "curses_pairs.json",
+  "id": "B1-01-091"
+ },
+ {
+  "round": 3,
+  "format": "Rule",
+  "text": "Until the end of the game, anyone who breaks a rule, gets away with it, and then confesses gives out 4.",
+  "src": "rules.json",
+  "id": "B1-01-092"
+ },
+ {
+  "round": 3,
+  "format": "Hot seat",
+  "text": "Reunion hot seat: everyone asks {player1} one question about tonight's biggest moment. Each skip = drink 4.",
+  "src": "confessions_hotseat.json",
+  "id": "B1-01-093"
+ },
+ {
+  "round": 3,
+  "format": "Rule",
+  "text": "{player1}, {player2}, and {player3} are the supreme court until the end of the game. Every rule dispute goes to them. Loser drinks 4.",
+  "src": "rules.json",
+  "id": "B1-01-094"
+ },
+ {
+  "round": 3,
+  "format": "Rule",
+  "text": "{player1} gets three lily pads (coasters) until the end of the game. Each one cancels anyone's penalty. Unused pad = drink 3.",
+  "src": "rules.json",
+  "id": "B1-01-095"
+ },
+ {
+  "round": 3,
+  "format": "Curse",
+  "text": "Frog curse: {player1} balances a coaster on their head while answering any card, until the end of the game. Drop it = drink 3.",
+  "src": "curses_pairs.json",
+  "id": "B1-01-096"
+ },
+ {
+  "round": 1,
+  "format": "Rule",
+  "text": "Everyone goes by their first pet's name for 10 cards. Use a real name = 1 sip.",
+  "src": "rules.json",
+  "id": "B1-02-001"
+ },
+ {
+  "round": 1,
+  "format": "Vote",
+  "text": "Who here would read the terms and conditions? Vote on 3. Winner drinks 2.",
+  "src": "mlt_votes.json",
+  "id": "B1-02-002"
+ },
+ {
+  "round": 1,
+  "format": "Rule",
+  "text": "New rule for 10 cards: add \"allegedly\" after every opinion. Each miss = 1 sip.",
+  "src": "rules.json",
+  "id": "B1-02-003"
+ },
+ {
+  "round": 1,
+  "format": "Give out",
+  "text": "{player1}, give out 2 sips to anyone who has ever fallen asleep in a movie theater.",
+  "src": "power.json",
+  "id": "B1-02-004"
+ },
+ {
+  "round": 1,
+  "format": "Confession",
+  "text": "{player1}, how did your parents embarrass you most in front of your friends? Tell it or drink 1.",
+  "src": "confessions_hotseat.json",
+  "id": "B1-02-005"
+ },
+ {
+  "round": 1,
+  "format": "Pair",
+  "text": "{player1} gets an echo: for 5 cards, {player2} repeats the last word of every {player1} sentence. Each miss = drink 1.",
+  "src": "curses_pairs.json",
+  "id": "B1-02-006"
+ },
+ {
+  "round": 1,
+  "format": "Most likely to",
+  "text": "Who is most likely to pack four outfits for one night away? Point on 3. Most points drinks 1.",
+  "src": "mlt_votes.json",
+  "id": "B1-02-008"
+ },
+ {
+  "round": 1,
+  "format": "Curse",
+  "text": "Frog curse: {player1} is out of apologies for 10 cards. Each \"sorry\" = drink 1.",
+  "src": "curses_pairs.json",
+  "id": "B1-02-009"
+ },
+ {
+  "round": 1,
+  "format": "Rule",
+  "text": "Until the next round, address everyone by their star sign. Wrong sign = drink 1.",
+  "src": "rules.json",
+  "id": "B1-02-010"
+ },
+ {
+  "round": 1,
+  "format": "Vote",
+  "text": "Who here would last longest without their phone? Vote on 3. Winner gives out 2.",
+  "src": "mlt_votes.json",
+  "id": "B1-02-011"
+ },
+ {
+  "round": 1,
+  "format": "Rule",
+  "text": "Pass the phone with two hands, like a business card, for 10 cards. One hand = 1 sip.",
+  "src": "rules.json",
+  "id": "B1-02-012"
+ },
+ {
+  "round": 1,
+  "format": "Ranking",
+  "text": "{player1}, rank the group by who would be the most believable time traveler. Last place drinks 2.",
+  "src": "power.json",
+  "id": "B1-02-013"
+ },
+ {
+  "round": 1,
+  "format": "Vote",
+  "text": "Who here sends the most memes a day? Vote on 3. Winner drinks 2.",
+  "src": "mlt_votes.json",
+  "id": "B1-02-014"
+ },
+ {
+  "round": 1,
+  "format": "Group",
+  "text": "Everyone who has checked the menu online before agreeing to the restaurant drinks 2.",
+  "src": "categories_group.json",
+  "id": "B1-02-015"
+ },
+ {
+  "round": 1,
+  "format": "Rule",
+  "text": "Anyone who asks \"whose turn is it?\" drinks 1 for 10 cards.",
+  "src": "rules.json",
+  "id": "B1-02-016"
+ },
+ {
+  "round": 1,
+  "format": "Vote",
+  "text": "Group vote: who has the worst sense of direction? Winner drinks 2.",
+  "src": "mlt_votes.json",
+  "id": "B1-02-017"
+ },
+ {
+  "round": 1,
+  "format": "Give out",
+  "text": "{player1}, give out 2 sips to anyone wearing something they borrowed.",
+  "src": "power.json",
+  "id": "B1-02-019"
+ },
+ {
+  "round": 1,
+  "format": "Curse",
+  "text": "Curse: {player1} says \"Bless you\" whenever anyone else drinks, for 10 cards. Each miss = drink 1.",
+  "src": "curses_pairs.json",
+  "id": "B1-02-020"
+ },
+ {
+  "round": 1,
+  "format": "Vote",
+  "text": "Who here pays for streaming services they forgot about? Vote on 3. Winner drinks 2.",
+  "src": "mlt_votes.json",
+  "id": "B1-02-021"
+ },
+ {
+  "round": 1,
+  "format": "Give out",
+  "text": "{player1}, give 2 sips to the player whose laugh you heard first tonight.",
+  "src": "power.json",
+  "id": "B1-02-022"
+ },
+ {
+  "round": 1,
+  "format": "Give out",
+  "text": "{player1}, split 2 sips between the two players with the most unread emails.",
+  "src": "power.json",
+  "id": "B1-02-023"
+ },
+ {
+  "round": 1,
+  "format": "Categories",
+  "text": "Categories: what a cat is thinking while it stares at you. {player1} starts. Freeze or repeat = drink 1.",
+  "src": "categories_group.json",
+  "id": "B1-02-024"
+ },
+ {
+  "round": 1,
+  "format": "Most likely to",
+  "text": "Who is most likely to abandon a sourdough starter by Friday? Point on 3. Most points drinks 2.",
+  "src": "mlt_votes.json",
+  "id": "B1-02-025"
+ },
+ {
+  "round": 1,
+  "format": "Pair",
+  "text": "{player1} and {player2} share one brain for 5 cards. Only one of them can talk per card. Both talk = both drink 1.",
+  "src": "curses_pairs.json",
+  "id": "B1-02-026"
+ },
+ {
+  "round": 1,
+  "format": "Curse",
+  "text": "Curse: {player1} cannot say \"yes\" or \"no\" for 5 cards. Each slip = drink 2.",
+  "src": "curses_pairs.json",
+  "id": "B1-02-027"
+ },
+ {
+  "round": 1,
+  "format": "Confession",
+  "text": "School story: {player1}, what did a teacher catch you doing that you still think about? Tell it or drink 2.",
+  "src": "confessions_hotseat.json",
+  "id": "B1-02-028"
+ },
+ {
+  "round": 1,
+  "format": "Rule",
+  "text": "{player1} is the flight attendant for 10 cards. Nobody stands until they say \"you may move about the cabin.\" Break it = drink 2.",
+  "src": "rules.json",
+  "id": "B1-02-029"
+ },
+ {
+  "round": 2,
+  "format": "Vote",
+  "text": "Who here would win a debate about anything? Vote on 3. Winner makes a rule for 5 cards.",
+  "src": "mlt_votes.json",
+  "id": "B1-02-030"
+ },
+ {
+  "round": 2,
+  "format": "Confession",
+  "text": "Meet the parents: {player1}, what is the most awkward thing you said to a date's parents? Answer or drink 3.",
+  "src": "confessions_hotseat.json",
+  "id": "B1-02-031"
+ },
+ {
+  "round": 2,
+  "format": "Rule",
+  "text": "{player1} passes the bar: group lawyer for 10 cards. Anyone can hire them to fight a penalty. Lose the case = both drink 3.",
+  "src": "rules.json",
+  "id": "B1-02-032"
+ },
+ {
+  "round": 2,
+  "format": "Rule",
+  "text": "No inside jokes for 10 cards. If someone needs it explained, the teller drinks 2.",
+  "src": "rules.json",
+  "id": "B1-02-033"
+ },
+ {
+  "round": 2,
+  "format": "Confession",
+  "text": "Social media slip: {player1}, whose old post did you accidentally like, and what happened? Tell it or drink 2.",
+  "src": "confessions_hotseat.json",
+  "id": "B1-02-034"
+ },
+ {
+  "round": 2,
+  "format": "Most likely to",
+  "text": "Who is most likely to text someone here from the next room? Point on 3. Most points drinks 2.",
+  "src": "mlt_votes.json",
+  "id": "B1-02-035"
+ },
+ {
+  "round": 2,
+  "format": "Pair",
+  "text": "Shared custody: {player1} and {player2} co-parent {player3} for 10 cards. {player3} asks one of them \"Can I?\" before every sip. Each miss = drink 2.",
+  "src": "curses_pairs.json",
+  "id": "B1-02-036"
+ },
+ {
+  "round": 2,
+  "format": "Curse",
+  "text": "Toad curse: until the next round, \"Plot twist:\" comes before everything {player1} says. Each miss = drink 2.",
+  "src": "curses_pairs.json",
+  "id": "B1-02-037"
+ },
+ {
+  "round": 2,
+  "format": "Would you rather",
+  "text": "Would you rather accidentally like a photo from 2014 or accidentally video-call your landlord? Minority drinks 3.",
+  "src": "categories_group.json",
+  "id": "B1-02-038"
+ },
+ {
+  "round": 2,
+  "format": "Group",
+  "text": "Everyone who has pretended to be on a phone call to avoid a neighbor drinks 2.",
+  "src": "categories_group.json",
+  "id": "B1-02-039"
+ },
+ {
+  "round": 2,
+  "format": "Curse",
+  "text": "Lily pad curse: the group names {player1}'s drink. Until the next round, {player1} calls it only by that name. Each slip = drink 2.",
+  "src": "curses_pairs.json",
+  "id": "B1-02-040"
+ },
+ {
+  "round": 2,
+  "format": "Double or nothing",
+  "text": "{player1}, drink 2, or let {player2} order for you the next time you eat out together.",
+  "src": "power.json",
+  "id": "B1-02-041"
+ },
+ {
+  "round": 2,
+  "format": "Confession",
+  "text": "{player1}, where is the weirdest place you hid to avoid someone you knew? Answer or drink 2.",
+  "src": "confessions_hotseat.json",
+  "id": "B1-02-042"
+ },
+ {
+  "round": 2,
+  "format": "Most likely to",
+  "text": "Who is most likely to take a nap at their own party? Point on 3. Most points drinks 2.",
+  "src": "mlt_votes.json",
+  "id": "B1-02-043"
+ },
+ {
+  "round": 2,
+  "format": "Curse",
+  "text": "Curse: {player1} cannot touch their own drink for 10 cards. The player on their left hands it over. Grab it = drink 2.",
+  "src": "curses_pairs.json",
+  "id": "B1-02-044"
+ },
+ {
+  "round": 2,
+  "format": "Rule",
+  "text": "New rule for 10 cards: every disagreement starts with \"With love.\" Forget = drink 2.",
+  "src": "rules.json",
+  "id": "B1-02-045"
+ },
+ {
+  "round": 2,
+  "format": "Categories",
+  "text": "Categories: bad ideas that sounded great after midnight. {player1} starts. Freeze or repeat = drink 3.",
+  "src": "categories_group.json",
+  "id": "B1-02-047"
+ },
+ {
+  "round": 2,
+  "format": "Rule",
+  "text": "{player1} is {player2}'s campaign manager for 10 cards. Every vote {player2} loses, the manager drinks 2.",
+  "src": "rules.json",
+  "id": "B1-02-048"
+ },
+ {
+  "round": 2,
+  "format": "Curse",
+  "text": "Curse until the next round: {player1} answers every question as a top-three list. Each miss = drink 2.",
+  "src": "curses_pairs.json",
+  "id": "B1-02-049"
+ },
+ {
+  "round": 2,
+  "format": "Group",
+  "text": "Everyone who has said \"what?\" three times, then just laughed, drinks 2.",
+  "src": "categories_group.json",
+  "id": "B1-02-050"
+ },
+ {
+  "round": 2,
+  "format": "Confession",
+  "text": "Refund confession: {player1}, what is the boldest thing you did to get your money back? Answer or drink 3.",
+  "src": "confessions_hotseat.json",
+  "id": "B1-02-051"
+ },
+ {
+  "round": 2,
+  "format": "Most likely to",
+  "text": "Who is most likely to buy all the gear for a one-week hobby? Point on 3. Most points drinks 2.",
+  "src": "mlt_votes.json",
+  "id": "B1-02-052"
+ },
+ {
+  "round": 2,
+  "format": "Hot seat",
+  "text": "Reverse hot seat: {player1} asks each player one question. Each skip = that player drinks 2.",
+  "src": "confessions_hotseat.json",
+  "id": "B1-02-053"
+ },
+ {
+  "round": 2,
+  "format": "Categories",
+  "text": "Categories: reasons your neighbors would complain about you. {player1} starts. Freeze or repeat = drink 3.",
+  "src": "categories_group.json",
+  "id": "B1-02-054"
+ },
+ {
+  "round": 2,
+  "format": "Rule",
+  "text": "Whenever {player1} gives out sips, {player2} drinks 2 as well. This lasts for 10 cards.",
+  "src": "rules.json",
+  "id": "B1-02-055"
+ },
+ {
+  "round": 2,
+  "format": "Most likely to",
+  "text": "Who is most likely to become a beloved small-town celebrity? Point on 3. Most points gives out 3.",
+  "src": "mlt_votes.json",
+  "id": "B1-02-056"
+ },
+ {
+  "round": 2,
+  "format": "Double or nothing",
+  "text": "{player1}, drink 3, or tell {player2} one habit of theirs you have secretly picked up.",
+  "src": "power.json",
+  "id": "B1-02-057"
+ },
+ {
+  "round": 2,
+  "format": "Pair",
+  "text": "{player1} hires {player2} as their publicist until the next round. {player2} answers every card for {player1}. Disagree = both drink 2.",
+  "src": "curses_pairs.json",
+  "id": "B1-02-058"
+ },
+ {
+  "round": 2,
+  "format": "Most likely to",
+  "text": "Who is most likely to start a side hustle that actually works? Point on 3. Most points gives out 3.",
+  "src": "mlt_votes.json",
+  "id": "B1-02-059"
+ },
+ {
+  "round": 2,
+  "format": "Categories",
+  "text": "Categories: reasons this group would lose a trivia night. {player1} starts. Freeze or repeat = drink 3.",
+  "src": "categories_group.json",
+  "id": "B1-02-060"
+ },
+ {
+  "round": 2,
+  "format": "Rule",
+  "text": "Until the next round, whoever sits across from {player1} drinks every time {player1} does.",
+  "src": "rules.json",
+  "id": "B1-02-061"
+ },
+ {
+  "round": 2,
+  "format": "Double or nothing",
+  "text": "Your call, {player1}: drink 3, or let {player2} answer your next card for you, no vetoes.",
+  "src": "power.json",
+  "id": "B1-02-062"
+ },
+ {
+  "round": 2,
+  "format": "Hot seat",
+  "text": "Buddy hot seat: {player2} answers the group's questions about {player1}. Each answer {player1} calls wrong = {player2} drinks 2.",
+  "src": "confessions_hotseat.json",
+  "id": "B1-02-063"
+ },
+ {
+  "round": 3,
+  "format": "Rule",
+  "text": "Until the end of the game, every give-out must be announced like a verdict: name, count, reason. Skip one = drink 3.",
+  "src": "rules.json",
+  "id": "B1-02-064"
+ },
+ {
+  "round": 3,
+  "format": "Vote",
+  "text": "Vote on 3: who would survive longest in the wilderness? Winner gives out 4.",
+  "src": "mlt_votes.json",
+  "id": "B1-02-065"
+ },
+ {
+  "round": 3,
+  "format": "Curse",
+  "text": "Curse: the group picks a catchphrase for {player1}. They say it after every sip until the end of the game. Each miss = drink 3.",
+  "src": "curses_pairs.json",
+  "id": "B1-02-066"
+ },
+ {
+  "round": 3,
+  "format": "Rule",
+  "text": "{player1} gets ordained online: officiant until the end of the game. Twice, they can pair two players to drink together. Objecting = drink 4.",
+  "src": "rules.json",
+  "id": "B1-02-067"
+ },
+ {
+  "round": 3,
+  "format": "Double or nothing",
+  "text": "{player1}, drink 4, or tell us about the most dramatic message you drafted and never sent.",
+  "src": "power.json",
+  "id": "B1-02-068"
+ },
+ {
+  "round": 3,
+  "format": "Hot seat",
+  "text": "{player1} is in the hot seat. Each answer, the asker drinks 3. Each skip, {player1} drinks 4.",
+  "src": "confessions_hotseat.json",
+  "id": "B1-02-069"
+ },
+ {
+  "round": 3,
+  "format": "Pair",
+  "text": "Truce: until the end of the game, {player1} and {player2} cannot give each other sips. Break the truce = drink 4.",
+  "src": "curses_pairs.json",
+  "id": "B1-02-070"
+ },
+ {
+  "round": 3,
+  "format": "Confession",
+  "text": "Job hunt story: {player1}, what is the boldest thing you ever did to get a job? Answer or drink 3.",
+  "src": "confessions_hotseat.json",
+  "id": "B1-02-071"
+ },
+ {
+  "round": 3,
+  "format": "Pair",
+  "text": "Veto power: once each, until the end of the game, {player1} and {player2} can cancel any card. Use it = everyone else drinks 3.",
+  "src": "curses_pairs.json",
+  "id": "B1-02-072"
+ },
+ {
+  "round": 3,
+  "format": "Most likely to",
+  "text": "Who is most likely to get everyone here backstage at a concert? Point on 3. Most points gives out 5.",
+  "src": "mlt_votes.json",
+  "id": "B1-02-073"
+ },
+ {
+  "round": 3,
+  "format": "Categories",
+  "text": "Categories: things someone here swore they would do this year. {player1} starts. Freeze or repeat = drink 4.",
+  "src": "categories_group.json",
+  "id": "B1-02-074"
+ },
+ {
+  "round": 3,
+  "format": "Confession",
+  "text": "Hotel confession: {player1}, what did you do to get a free room upgrade? Answer or drink 3.",
+  "src": "confessions_hotseat.json",
+  "id": "B1-02-075"
+ },
+ {
+  "round": 3,
+  "format": "Most likely to",
+  "text": "Who here would confidently lead a tour of a city they never visited? Point on 3. Most points drinks 4.",
+  "src": "mlt_votes.json",
+  "id": "B1-02-076"
+ },
+ {
+  "round": 3,
+  "format": "Most likely to",
+  "text": "Who is most likely to crash a wedding and give a toast? Point on 3. Most points drinks 4.",
+  "src": "mlt_votes.json",
+  "id": "B1-02-077"
+ },
+ {
+  "round": 3,
+  "format": "Double or nothing",
+  "text": "Your call, {player1}: drink 3, or tell the story of the dumbest argument you ever won.",
+  "src": "power.json",
+  "id": "B1-02-078"
+ },
+ {
+  "round": 3,
+  "format": "Rule",
+  "text": "The word \"game\" is banned until the end of the game. Card text doesn't count. Each slip = drink 3.",
+  "src": "rules.json",
+  "id": "B1-02-080"
+ },
+ {
+  "round": 3,
+  "format": "Rule",
+  "text": "Until the end of the game, {player1} drinks 3 whenever {player2} breaks a rule. {player2} may find this tempting.",
+  "src": "rules.json",
+  "id": "B1-02-082"
+ },
+ {
+  "round": 3,
+  "format": "Ranking",
+  "text": "{player1}, rank everyone by who would pull off a museum heist. Last place drinks 4.",
+  "src": "power.json",
+  "id": "B1-02-083"
+ },
+ {
+  "round": 3,
+  "format": "Pair",
+  "text": "Cellmates: {player1} and {player2} need each other's permission to leave their seats until the end of the game. Each miss = drink 3.",
+  "src": "curses_pairs.json",
+  "id": "B1-02-084"
+ },
+ {
+  "round": 3,
+  "format": "Hot seat",
+  "text": "The group gets three questions for {player1}. Answer all three and give out 5. Each skip = drink 3.",
+  "src": "confessions_hotseat.json",
+  "id": "B1-02-085"
+ },
+ {
+  "round": 3,
+  "format": "Rule",
+  "text": "Leapfrog rule until the end of the game: you can never give sips to the person beside you. Break it = drink 3.",
+  "src": "rules.json",
+  "id": "B1-02-086"
+ },
+ {
+  "round": 3,
+  "format": "Confession",
+  "text": "{player1}, what did you do at a sleepover that got you sent home? Tell it or drink 3.",
+  "src": "confessions_hotseat.json",
+  "id": "B1-02-087"
+ },
+ {
+  "round": 3,
+  "format": "Confession",
+  "text": "Run-in story: {player1}, what is the most awkward way you ran into a former date? Tell it or drink 3.",
+  "src": "confessions_hotseat.json",
+  "id": "B1-02-088"
+ },
+ {
+  "round": 3,
+  "format": "Curse",
+  "text": "Toad curse: {player1} ends every sentence with \"and I'm not here to make friends\" for 10 cards. Each miss = drink 3.",
+  "src": "curses_pairs.json",
+  "id": "B1-02-089"
+ },
+ {
+  "round": 3,
+  "format": "Categories",
+  "text": "Categories: things that would make someone's grandma gasp. {player1} starts. Freeze or repeat = drink 4.",
+  "src": "categories_group.json",
+  "id": "B1-02-090"
+ },
+ {
+  "round": 3,
+  "format": "Confession",
+  "text": "{player1}, what is the biggest lie on your resume right now? Answer or drink 5.",
+  "src": "confessions_hotseat.json",
+  "id": "B1-02-091"
+ },
+ {
+  "round": 3,
+  "format": "Categories",
+  "text": "Categories: things a tattoo artist should never say halfway through. {player1} starts. Freeze or repeat = drink 4.",
+  "src": "categories_group.json",
+  "id": "B1-02-092"
+ },
+ {
+  "round": 3,
+  "format": "Would you rather",
+  "text": "Would you rather tip 50 percent everywhere or have every order come out slightly wrong? Minority drinks 4.",
+  "src": "categories_group.json",
+  "id": "B1-02-093"
+ },
+ {
+  "round": 3,
+  "format": "Double or nothing",
+  "text": "{player1}, drink 4, or pick a player who drinks every time you do until the next round.",
+  "src": "power.json",
+  "id": "B1-02-094"
+ },
+ {
+  "round": 3,
+  "format": "Most likely to",
+  "text": "Who is most likely to have a breakup song written about them? Point on 3. Most points drinks 4.",
+  "src": "mlt_votes.json",
+  "id": "B1-02-095"
+ },
+ {
+  "round": 3,
+  "format": "Confession",
+  "text": "Workplace confession: {player1}, what is the worst thing you ever said to a boss's face? Answer or drink 5.",
+  "src": "confessions_hotseat.json",
+  "id": "B1-02-096"
+ },
+ {
+  "round": 1,
+  "format": "Rule",
+  "text": "{player1} becomes the DJ until the next round. They pick every song. Anyone who skips one drinks 2.",
+  "src": "rules.json",
+  "id": "B1-03-001"
+ },
+ {
+  "round": 1,
+  "format": "Curse",
+  "text": "Curse: {player1} taps the table twice before every sip for 10 cards. Each miss = drink 1.",
+  "src": "curses_pairs.json",
+  "id": "B1-03-002"
+ },
+ {
+  "round": 1,
+  "format": "Confession",
+  "text": "Thrift confession: {player1}, what is the strangest thing you ever bought secondhand? Answer or drink 1.",
+  "src": "confessions_hotseat.json",
+  "id": "B1-03-003"
+ },
+ {
+  "round": 1,
+  "format": "Categories",
+  "text": "Categories: things a doctor should never say while reading your chart. {player1} starts. Freeze or repeat = drink 2.",
+  "src": "categories_group.json",
+  "id": "B1-03-004"
+ },
+ {
+  "round": 1,
+  "format": "Categories",
+  "text": "Categories: things that sound fancy but are not. {player1} starts. Freeze or repeat = drink 1.",
+  "src": "categories_group.json",
+  "id": "B1-03-005"
+ },
+ {
+  "round": 1,
+  "format": "Rule",
+  "text": "{player1} runs the lost and found for 10 cards. Anything left unattended goes to them. Getting it back = drink 1.",
+  "src": "rules.json",
+  "id": "B1-03-006"
+ },
+ {
+  "round": 1,
+  "format": "Confession",
+  "text": "{player1}, what was your most embarrassing phase in middle school? Answer or drink 1.",
+  "src": "confessions_hotseat.json",
+  "id": "B1-03-007"
+ },
+ {
+  "round": 1,
+  "format": "Group",
+  "text": "Everyone who has given a houseplant a first and last name drinks 1.",
+  "src": "categories_group.json",
+  "id": "B1-03-008"
+ },
+ {
+  "round": 1,
+  "format": "Most likely to",
+  "text": "Who is most likely to fall asleep during a movie they picked? Point on 3. Most points drinks 2.",
+  "src": "mlt_votes.json",
+  "id": "B1-03-009"
+ },
+ {
+  "round": 1,
+  "format": "Rule",
+  "text": "Answers get a 10-second limit for 10 cards. {player1} keeps time. Anyone who goes over drinks 1.",
+  "src": "rules.json",
+  "id": "B1-03-010"
+ },
+ {
+  "round": 1,
+  "format": "Rule",
+  "text": "Every travel story needs its airport code until the next round. Skip it = drink 1.",
+  "src": "rules.json",
+  "id": "B1-03-011"
+ },
+ {
+  "round": 1,
+  "format": "Double or nothing",
+  "text": "{player1}, drink 2, or answer one question from {player2} about your high school years.",
+  "src": "power.json",
+  "id": "B1-03-012"
+ },
+ {
+  "round": 1,
+  "format": "Rule",
+  "text": "{player1} is the concierge for 10 cards. Every rules question goes to them, and their answer is final. Argue = drink 1.",
+  "src": "rules.json",
+  "id": "B1-03-013"
+ },
+ {
+  "round": 1,
+  "format": "Confession",
+  "text": "{player1}, what did you order at a restaurant just to seem fancy, and how was it? Answer or drink 1.",
+  "src": "confessions_hotseat.json",
+  "id": "B1-03-014"
+ },
+ {
+  "round": 1,
+  "format": "Would you rather",
+  "text": "Would you rather fly free forever, middle seat only, or stay free forever beside the ice machine? Minority drinks 2.",
+  "src": "categories_group.json",
+  "id": "B1-03-015"
+ },
+ {
+  "round": 1,
+  "format": "Most likely to",
+  "text": "Who is most likely to make three friends in the bathroom line? Point on 3. Most points gives out 2.",
+  "src": "mlt_votes.json",
+  "id": "B1-03-016"
+ },
+ {
+  "round": 1,
+  "format": "Hot seat",
+  "text": "Hot seat for {player1}: questions only about their worst teacher. Each skip = drink 2.",
+  "src": "confessions_hotseat.json",
+  "id": "B1-03-017"
+ },
+ {
+  "round": 1,
+  "format": "Double or nothing",
+  "text": "{player1}, drink 2, or tell us about the most memorable stranger you ever sat next to on a plane.",
+  "src": "power.json",
+  "id": "B1-03-018"
+ },
+ {
+  "round": 1,
+  "format": "Rule",
+  "text": "{player1} takes over as substitute teacher until the next round. Raise your hand and wait to be called on. Blurt = 1 sip.",
+  "src": "rules.json",
+  "id": "B1-03-019"
+ },
+ {
+  "round": 1,
+  "format": "Confession",
+  "text": "Costume confession: {player1}, what is the worst Halloween costume you ever committed to? Answer or drink 2.",
+  "src": "confessions_hotseat.json",
+  "id": "B1-03-020"
+ },
+ {
+  "round": 1,
+  "format": "Curse",
+  "text": "Curse: {player1} cannot use contractions for 5 cards. \"Do not,\" never \"don't.\" Each slip = drink 1.",
+  "src": "curses_pairs.json",
+  "id": "B1-03-021"
+ },
+ {
+  "round": 1,
+  "format": "Pair",
+  "text": "Neighbors: {player1} and {player2} say \"Howdy, neighbor\" before talking to each other, for 5 cards. Each miss = drink 1.",
+  "src": "curses_pairs.json",
+  "id": "B1-03-022"
+ },
+ {
+  "round": 1,
+  "format": "Rule",
+  "text": "New rule for 10 cards: end every complaint with \"but I'm grateful.\" Each miss = 1 sip.",
+  "src": "rules.json",
+  "id": "B1-03-024"
+ },
+ {
+  "round": 1,
+  "format": "Pair",
+  "text": "{player1}, pick a hype person. For 10 cards, they yell \"Let's go!\" every time you drink. Each miss = they drink 1.",
+  "src": "curses_pairs.json",
+  "id": "B1-03-025"
+ },
+ {
+  "round": 1,
+  "format": "Most likely to",
+  "text": "Who is most likely to start the dancing at every party? Point on 3. Most points gives out 1.",
+  "src": "mlt_votes.json",
+  "id": "B1-03-026"
+ },
+ {
+  "round": 1,
+  "format": "Curse",
+  "text": "Curse: {player1} says \"Great question\" before answering anything, for 10 cards. Each miss = drink 1.",
+  "src": "curses_pairs.json",
+  "id": "B1-03-027"
+ },
+ {
+  "round": 1,
+  "format": "Double or nothing",
+  "text": "{player1}, drink 2, or confess a hobby you once pretended to have to impress someone.",
+  "src": "power.json",
+  "id": "B1-03-028"
+ },
+ {
+  "round": 1,
+  "format": "Most likely to",
+  "text": "Who is most likely to become a bakery regular in one week? Point on 3. Most points gives out 2.",
+  "src": "mlt_votes.json",
+  "id": "B1-03-029"
+ },
+ {
+  "round": 1,
+  "format": "Give out",
+  "text": "{player1}, give 2 sips to whoever here you have known the longest.",
+  "src": "power.json",
+  "id": "B1-03-030"
+ },
+ {
+  "round": 1,
+  "format": "Vote",
+  "text": "Vote on 3: who would survive a week of camping? Winner gives out 2.",
+  "src": "mlt_votes.json",
+  "id": "B1-03-031"
+ },
+ {
+  "round": 1,
+  "format": "Ranking",
+  "text": "{player1}, rank everyone by who would give the best tour of their hometown. Last place drinks 1.",
+  "src": "power.json",
+  "id": "B1-03-032"
+ },
+ {
+  "round": 1,
+  "format": "Categories",
+  "text": "Categories: things a psychic says to literally everyone. {player1} starts. Freeze or repeat = drink 1.",
+  "src": "categories_group.json",
+  "id": "B1-03-033"
+ },
+ {
+  "round": 1,
+  "format": "Double or nothing",
+  "text": "{player1}, drink 1, or name the TV finale you are still angry about.",
+  "src": "power.json",
+  "id": "B1-03-034"
+ },
+ {
+  "round": 1,
+  "format": "Double or nothing",
+  "text": "{player1}, drink 1, or name the reality show you would join tomorrow with zero hesitation.",
+  "src": "power.json",
+  "id": "B1-03-035"
+ },
+ {
+  "round": 1,
+  "format": "Confession",
+  "text": "{player1}, what was the worst gift you ever gave someone, and did they fake a smile? Answer or drink 1.",
+  "src": "confessions_hotseat.json",
+  "id": "B1-03-036"
+ },
+ {
+  "round": 1,
+  "format": "Curse",
+  "text": "Frog curse: {player1} announces their running sip total before every sip, for 10 cards. Wrong count = drink 1.",
+  "src": "curses_pairs.json",
+  "id": "B1-03-037"
+ },
+ {
+  "round": 2,
+  "format": "Give out",
+  "text": "{player1}, give out 3 sips, only to players who owe you a favor. Name each favor.",
+  "src": "power.json",
+  "id": "B1-03-038"
+ },
+ {
+  "round": 2,
+  "format": "Give out",
+  "text": "{player1}, split 4 sips between the two players most likely to be late to their own party.",
+  "src": "power.json",
+  "id": "B1-03-039"
+ },
+ {
+  "round": 2,
+  "format": "Confession",
+  "text": "Muted confession: {player1}, what did you say on a call when you thought you were muted? Answer or drink 3.",
+  "src": "confessions_hotseat.json",
+  "id": "B1-03-041"
+ },
+ {
+  "round": 2,
+  "format": "Curse",
+  "text": "Ego curse: for 5 cards, {player1} cannot say \"I.\" Each \"I\" = drink 2.",
+  "src": "curses_pairs.json",
+  "id": "B1-03-042"
+ },
+ {
+  "round": 2,
+  "format": "Curse",
+  "text": "Frog curse: {player1} picks a player to end every sentence with \"for legal reasons\" until the next round. Each miss = drink 2.",
+  "src": "curses_pairs.json",
+  "id": "B1-03-043"
+ },
+ {
+  "round": 2,
+  "format": "Give out",
+  "text": "{player1}, split 3 sips between the two players who would win a trivia night as a team.",
+  "src": "power.json",
+  "id": "B1-03-044"
+ },
+ {
+  "round": 2,
+  "format": "Rule",
+  "text": "Nobody pours their own drink until the next round. {player1} is the bartender now. Self-serve = drink 2.",
+  "src": "rules.json",
+  "id": "B1-03-045"
+ },
+ {
+  "round": 2,
+  "format": "Hot seat",
+  "text": "Tonight so far: everyone asks {player1} one question about this party. Each skip = drink 2.",
+  "src": "confessions_hotseat.json",
+  "id": "B1-03-046"
+ },
+ {
+  "round": 2,
+  "format": "Rule",
+  "text": "{player1} gets an immunity idol (any object) until the next round. Gift it once to cancel a penalty. Still holding it = drink 3.",
+  "src": "rules.json",
+  "id": "B1-03-047"
+ },
+ {
+  "round": 2,
+  "format": "Categories",
+  "text": "Categories: things this group would fight about on a road trip. {player1} starts. Freeze or repeat = drink 3.",
+  "src": "categories_group.json",
+  "id": "B1-03-048"
+ },
+ {
+  "round": 2,
+  "format": "Double or nothing",
+  "text": "{player1}, drink 3, or name the player most likely to win an argument against you, and why.",
+  "src": "power.json",
+  "id": "B1-03-049"
+ },
+ {
+  "round": 2,
+  "format": "Vote",
+  "text": "Who here would last the shortest at a silent retreat? Vote on 3. Winner drinks 3.",
+  "src": "mlt_votes.json",
+  "id": "B1-03-050"
+ },
+ {
+  "round": 2,
+  "format": "Pair",
+  "text": "Accountability partners until the next round: if {player1} breaks a rule or curse and {player2} misses it, {player2} drinks 2.",
+  "src": "curses_pairs.json",
+  "id": "B1-03-051"
+ },
+ {
+  "round": 2,
+  "format": "Most likely to",
+  "text": "Who is most likely to lose their keys while holding their keys? Point on 3. Most points drinks 2.",
+  "src": "mlt_votes.json",
+  "id": "B1-03-052"
+ },
+ {
+  "round": 2,
+  "format": "Hot seat",
+  "text": "{player1}, sum up your worst trip in one sentence. The group gets three follow-ups. Each skip = drink 2.",
+  "src": "confessions_hotseat.json",
+  "id": "B1-03-053"
+ },
+ {
+  "round": 2,
+  "format": "Would you rather",
+  "text": "Would you rather {player1} pick your next haircut or your next vacation? Minority drinks 2.",
+  "src": "categories_group.json",
+  "id": "B1-03-054"
+ },
+ {
+  "round": 2,
+  "format": "Hot seat",
+  "text": "Throwback hot seat: {player1} answers three questions about their old profile pictures. Each skip = drink 2.",
+  "src": "confessions_hotseat.json",
+  "id": "B1-03-055"
+ },
+ {
+  "round": 2,
+  "format": "Most likely to",
+  "text": "Who is most likely to talk a bouncer into letting everyone in? Point on 3. Most points gives out 3.",
+  "src": "mlt_votes.json",
+  "id": "B1-03-056"
+ },
+ {
+  "round": 2,
+  "format": "Rule",
+  "text": "Starting now, anyone who opens with \"No offense\" drinks 2. This lasts for 10 cards.",
+  "src": "rules.json",
+  "id": "B1-03-057"
+ },
+ {
+  "round": 2,
+  "format": "Categories",
+  "text": "Categories: LinkedIn posts nobody asked for. {player1} starts. Freeze or repeat = drink 2.",
+  "src": "categories_group.json",
+  "id": "B1-03-058"
+ },
+ {
+  "round": 2,
+  "format": "Categories",
+  "text": "Categories: things {player1} would buy after winning the lottery. {player2} starts. Freeze or repeat = drink 2.",
+  "src": "categories_group.json",
+  "id": "B1-03-059"
+ },
+ {
+  "round": 2,
+  "format": "Pair",
+  "text": "Teammates for 10 cards: if {player1} or {player2} freezes on a Categories card, both drink 2.",
+  "src": "curses_pairs.json",
+  "id": "B1-03-060"
+ },
+ {
+  "round": 2,
+  "format": "Most likely to",
+  "text": "Who is most likely to fall for someone because they tipped well? Point on 3. Most points drinks 2.",
+  "src": "mlt_votes.json",
+  "id": "B1-03-061"
+ },
+ {
+  "round": 2,
+  "format": "Pair",
+  "text": "Rivals until the next round: if {player1} or {player2} laughs at the other's joke, they drink 2.",
+  "src": "curses_pairs.json",
+  "id": "B1-03-062"
+ },
+ {
+  "round": 2,
+  "format": "Confession",
+  "text": "Neighbor war: {player1}, how long was your longest feud with a neighbor, and who won? Answer or drink 3.",
+  "src": "confessions_hotseat.json",
+  "id": "B1-03-063"
+ },
+ {
+  "round": 2,
+  "format": "Curse",
+  "text": "Curse: {player1} calls every player by their last name, like a gym coach, for 10 cards. Each miss = drink 2.",
+  "src": "curses_pairs.json",
+  "id": "B1-03-064"
+ },
+ {
+  "round": 2,
+  "format": "Confession",
+  "text": "{player1}, what is the strangest reason you ever ended a date early? Answer or drink 3.",
+  "src": "confessions_hotseat.json",
+  "id": "B1-03-065"
+ },
+ {
+  "round": 2,
+  "format": "Host intro",
+  "text": "{player1}, greet the cast. Each player gets one \"Hi, how's the...\" question. Each greeting = that player drinks 1.",
+  "src": "power.json",
+  "id": "B1-03-066"
+ },
+ {
+  "round": 2,
+  "format": "Double or nothing",
+  "text": "{player1}, drink 2, or name who here you would call first if you were stranded abroad.",
+  "src": "power.json",
+  "id": "B1-03-067"
+ },
+ {
+  "round": 2,
+  "format": "Double or nothing",
+  "text": "{player1}, drink 3, or name who here you would trust to plan your birthday, and why.",
+  "src": "power.json",
+  "id": "B1-03-068"
+ },
+ {
+  "round": 2,
+  "format": "Ranking",
+  "text": "{player1}, rank everyone by who would beat you in a debate. First place drinks 3.",
+  "src": "power.json",
+  "id": "B1-03-069"
+ },
+ {
+  "round": 2,
+  "format": "Curse",
+  "text": "Curse: {player1} ends every story with \"and that taught me a lot about leadership,\" for 10 cards. Each miss = drink 2.",
+  "src": "curses_pairs.json",
+  "id": "B1-03-070"
+ },
+ {
+  "round": 2,
+  "format": "Curse",
+  "text": "Lily pad curse: {player1} keeps their drink on the floor between sips, for 10 cards. Each miss = drink 2.",
+  "src": "curses_pairs.json",
+  "id": "B1-03-071"
+ },
+ {
+  "round": 2,
+  "format": "Group",
+  "text": "Everyone who has left a voicemail they regretted before they hung up drinks 2.",
+  "src": "categories_group.json",
+  "id": "B1-03-072"
+ },
+ {
+  "round": 3,
+  "format": "Vote",
+  "text": "Who here would be worst to sit beside on a 14-hour flight? Vote on 3. Winner drinks 4.",
+  "src": "mlt_votes.json",
+  "id": "B1-03-073"
+ },
+ {
+  "round": 3,
+  "format": "Rule",
+  "text": "Until the end of the game, when a vote picks someone, everyone who voted for them drinks 3 too.",
+  "src": "rules.json",
+  "id": "B1-03-074"
+ },
+ {
+  "round": 3,
+  "format": "Most likely to",
+  "text": "Who is most likely to become the suspect at every murder mystery dinner? Point on 3. Most points drinks 4.",
+  "src": "mlt_votes.json",
+  "id": "B1-03-075"
+ },
+ {
+  "round": 3,
+  "format": "Most likely to",
+  "text": "Who is most likely to blow a paycheck on a vintage arcade machine? Point on 3. Most points drinks 4.",
+  "src": "mlt_votes.json",
+  "id": "B1-03-076"
+ },
+ {
+  "round": 3,
+  "format": "Confession",
+  "text": "New Year's confession: {player1}, tell the story of your worst New Year's Eve. Tell it or drink 4.",
+  "src": "confessions_hotseat.json",
+  "id": "B1-03-077"
+ },
+ {
+  "round": 3,
+  "format": "Categories",
+  "text": "Categories: things you could say to end a family dinner immediately. {player1} starts. Freeze or repeat = drink 5.",
+  "src": "categories_group.json",
+  "id": "B1-03-078"
+ },
+ {
+  "round": 3,
+  "format": "Rule",
+  "text": "{player1} and {player2} share a tab until the end of the game. Any penalty either gets is split between them, rounded up.",
+  "src": "rules.json",
+  "id": "B1-03-079"
+ },
+ {
+  "round": 3,
+  "format": "Most likely to",
+  "text": "Who is most likely to survive a zombie apocalypse the longest? Point on 3. Most points gives out 4.",
+  "src": "mlt_votes.json",
+  "id": "B1-03-080"
+ },
+ {
+  "round": 3,
+  "format": "Ranking",
+  "text": "{player1}, rank everyone by who would win a bidding war at an auction. Last place drinks 3.",
+  "src": "power.json",
+  "id": "B1-03-081"
+ },
+ {
+  "round": 3,
+  "format": "Rule",
+  "text": "Copycat rule until the end of the game: every time {player1} gives out sips, {player2} gives out the same number.",
+  "src": "rules.json",
+  "id": "B1-03-082"
+ },
+ {
+  "round": 3,
+  "format": "Vote",
+  "text": "Who here would be a benevolent dictator? Vote on 3. Winner makes one rule for 10 cards.",
+  "src": "mlt_votes.json",
+  "id": "B1-03-083"
+ },
+ {
+  "round": 3,
+  "format": "Vote",
+  "text": "Vote on 3: who is tonight's MVP? Winner gives out 5.",
+  "src": "mlt_votes.json",
+  "id": "B1-03-084"
+ },
+ {
+  "round": 3,
+  "format": "Confession",
+  "text": "Review time: {player1}, what is the harshest online review you ever left? Quote it or drink 3.",
+  "src": "confessions_hotseat.json",
+  "id": "B1-03-086"
+ },
+ {
+  "round": 3,
+  "format": "Rule",
+  "text": "Snitching pays until the end of the game. Catch someone breaking an active rule and give out 3.",
+  "src": "rules.json",
+  "id": "B1-03-087"
+ },
+ {
+  "round": 3,
+  "format": "Rule",
+  "text": "{player1} takes over as CEO until the end of the game. Three times, they can give someone a raise: that player gives out 4.",
+  "src": "rules.json",
+  "id": "B1-03-088"
+ },
+ {
+  "round": 3,
+  "format": "Pair",
+  "text": "Co-signers: until the end of the game, neither {player1} nor {player2} can refuse a card without the other's OK. Refuse without it = drink 4.",
+  "src": "curses_pairs.json",
+  "id": "B1-03-089"
+ },
+ {
+  "round": 3,
+  "format": "Vote",
+  "text": "Vote on 3: who has been too quiet tonight? Winner tells one story or drinks 4.",
+  "src": "mlt_votes.json",
+  "id": "B1-03-090"
+ },
+ {
+  "round": 3,
+  "format": "Confession",
+  "text": "{player1}, tell the story of the time you got caught in a big lie. Tell it or drink 4.",
+  "src": "confessions_hotseat.json",
+  "id": "B1-03-091"
+ },
+ {
+  "round": 3,
+  "format": "Rule",
+  "text": "{player1} is the bank until the end of the game. One sip from every give-out goes to the bank. Skip the bank = drink 3.",
+  "src": "rules.json",
+  "id": "B1-03-092"
+ },
+ {
+  "round": 3,
+  "format": "Pair",
+  "text": "Opposition party: until the end of the game, {player1} and {player2} can never vote with the winning side. Each time they do = drink 3.",
+  "src": "curses_pairs.json",
+  "id": "B1-03-093"
+ },
+ {
+  "round": 3,
+  "format": "Confession",
+  "text": "First impression confession: {player1}, how did you bomb a first meeting with someone important? Tell it or drink 4.",
+  "src": "confessions_hotseat.json",
+  "id": "B1-03-094"
+ },
+ {
+  "round": 3,
+  "format": "Curse",
+  "text": "Lily pad curse: no leaning back for {player1} until the end of the game. Each lean = drink 3.",
+  "src": "curses_pairs.json",
+  "id": "B1-03-095"
+ },
+ {
+  "round": 3,
+  "format": "Vote",
+  "text": "Who here would be the final boss of a video game? Vote on 3. Winner drinks 4.",
+  "src": "mlt_votes.json",
+  "id": "B1-03-096"
+ },
+ {
+  "round": 1,
+  "format": "Hot seat",
+  "text": "Yes-or-no hot seat: everyone asks {player1} one question about their childhood. Each skip = drink 1.",
+  "src": "confessions_hotseat.json",
+  "id": "B1-04-001"
+ },
+ {
+  "round": 1,
+  "format": "Pair",
+  "text": "{player1}'s ghostwriter is {player2} for 5 cards. {player2} whispers every answer, and {player1} says it out loud. Each miss = both drink 1.",
+  "src": "curses_pairs.json",
+  "id": "B1-04-002"
+ },
+ {
+  "round": 1,
+  "format": "Curse",
+  "text": "Curse: when {player1} says anyone's name, it gets \"-ington\" on the end. Lasts for 10 cards. Each miss = drink 1.",
+  "src": "curses_pairs.json",
+  "id": "B1-04-003"
+ },
+ {
+  "round": 1,
+  "format": "Rule",
+  "text": "Hydration officer: {player1}, until the next round. When they call \"water check,\" everyone sips water. Last one drinks 1.",
+  "src": "rules.json",
+  "id": "B1-04-004"
+ },
+ {
+  "round": 1,
+  "format": "Categories",
+  "text": "Categories: tattoos you would regret by Tuesday. {player1} starts. Freeze or repeat = drink 2.",
+  "src": "categories_group.json",
+  "id": "B1-04-006"
+ },
+ {
+  "round": 1,
+  "format": "Pair",
+  "text": "{player1} and {player2} finish each other's sentences for 10 cards. {player1} starts, {player2} ends. Each miss = both drink 1.",
+  "src": "curses_pairs.json",
+  "id": "B1-04-007"
+ },
+ {
+  "round": 1,
+  "format": "Rule",
+  "text": "Work talk is banned for 10 cards. Mention your job, your boss, or a meeting = drink 1.",
+  "src": "rules.json",
+  "id": "B1-04-008"
+ },
+ {
+  "round": 1,
+  "format": "Rule",
+  "text": "New rule for 10 cards: end every question with \"asking for a friend.\" Each miss = 1 sip.",
+  "src": "rules.json",
+  "id": "B1-04-009"
+ },
+ {
+  "round": 1,
+  "format": "Vote",
+  "text": "Who here has killed the most houseplants? Vote on 3. Winner drinks 2.",
+  "src": "mlt_votes.json",
+  "id": "B1-04-010"
+ },
+ {
+  "round": 1,
+  "format": "Confession",
+  "text": "{player1}, what did you break as a kid and blame on someone else? Answer or drink 2.",
+  "src": "confessions_hotseat.json",
+  "id": "B1-04-011"
+ },
+ {
+  "round": 1,
+  "format": "Rule",
+  "text": "Nobody drinks alone for 10 cards. Every time you drink, pick a buddy to sip 1 with you. Buddies don't pick buddies.",
+  "src": "rules.json",
+  "id": "B1-04-012"
+ },
+ {
+  "round": 1,
+  "format": "Vote",
+  "text": "Who here owns ten chargers and can never find one? Vote on 3. Winner drinks 1.",
+  "src": "mlt_votes.json",
+  "id": "B1-04-013"
+ },
+ {
+  "round": 1,
+  "format": "Pair",
+  "text": "{player1} and {player2} are on speed dial for 10 cards. When one says the other's name, both drink 1.",
+  "src": "curses_pairs.json",
+  "id": "B1-04-015"
+ },
+ {
+  "round": 1,
+  "format": "Confession",
+  "text": "Birthday story: {player1}, what went wrong at your worst birthday party as a kid? Tell it or drink 2.",
+  "src": "confessions_hotseat.json",
+  "id": "B1-04-016"
+ },
+ {
+  "round": 1,
+  "format": "Most likely to",
+  "text": "Who is most likely to get free dessert by charming the waiter? Point on 3. Most points gives out 1.",
+  "src": "mlt_votes.json",
+  "id": "B1-04-017"
+ },
+ {
+  "round": 1,
+  "format": "Rule",
+  "text": "Pick any object. It's the talking stick for 5 cards. Talk without holding it = 1 sip.",
+  "src": "rules.json",
+  "id": "B1-04-018"
+ },
+ {
+  "round": 1,
+  "format": "Rule",
+  "text": "\"Yes\" is banned for 10 cards. Say \"absolutely, babe\" instead. Each slip = 1 sip.",
+  "src": "rules.json",
+  "id": "B1-04-019"
+ },
+ {
+  "round": 1,
+  "format": "Most likely to",
+  "text": "Who is most likely to take 200 pictures of one sunset? Point on 3. Most points drinks 1.",
+  "src": "mlt_votes.json",
+  "id": "B1-04-020"
+ },
+ {
+  "round": 1,
+  "format": "Confession",
+  "text": "Package drama: {player1}, how far did you go over a lost delivery? Tell it or drink 2.",
+  "src": "confessions_hotseat.json",
+  "id": "B1-04-021"
+ },
+ {
+  "round": 1,
+  "format": "Pair",
+  "text": "Co-pilots: {player1} and {player2} say \"Cleared for takeoff\" before either of them drinks, for 10 cards. Each miss = drink 1.",
+  "src": "curses_pairs.json",
+  "id": "B1-04-022"
+ },
+ {
+  "round": 1,
+  "format": "Categories",
+  "text": "Categories: lies people tell their hairdresser. {player1} starts. Freeze or repeat = drink 2.",
+  "src": "categories_group.json",
+  "id": "B1-04-023"
+ },
+ {
+  "round": 1,
+  "format": "Most likely to",
+  "text": "Who here would befriend every dog at a barbecue and ignore humans? Point on 3. Most points drinks 2.",
+  "src": "mlt_votes.json",
+  "id": "B1-04-024"
+ },
+ {
+  "round": 1,
+  "format": "Give out",
+  "text": "{player1}, give out 2 sips to anyone who has ever cried at a commercial.",
+  "src": "power.json",
+  "id": "B1-04-025"
+ },
+ {
+  "round": 1,
+  "format": "Confession",
+  "text": "Hobby confession: {player1}, what hobby did you spend real money on, then quit within a month? Answer or drink 2.",
+  "src": "confessions_hotseat.json",
+  "id": "B1-04-026"
+ },
+ {
+  "round": 1,
+  "format": "Curse",
+  "text": "For 10 cards, {player1} is cursed to say \"okay, this is my last one\" before every sip. Forget = 1 more sip.",
+  "src": "curses_pairs.json",
+  "id": "B1-04-027"
+ },
+ {
+  "round": 1,
+  "format": "Pair",
+  "text": "{player1} and {player2} are long-distance for 10 cards. Sit as far apart as you can and wave before every sip. Forget = drink 1.",
+  "src": "curses_pairs.json",
+  "id": "B1-04-029"
+ },
+ {
+  "round": 1,
+  "format": "Rule",
+  "text": "{player1} goes by \"Chef\" for 10 cards. Use their real name = 1 sip.",
+  "src": "rules.json",
+  "id": "B1-04-030"
+ },
+ {
+  "round": 1,
+  "format": "Categories",
+  "text": "Categories: things people pretend to understand. {player1} starts. Freeze or repeat = drink 2.",
+  "src": "categories_group.json",
+  "id": "B1-04-031"
+ },
+ {
+  "round": 1,
+  "format": "Confession",
+  "text": "Be honest, {player1}: which silly movie made you cry? Answer or drink 1.",
+  "src": "confessions_hotseat.json",
+  "id": "B1-04-032"
+ },
+ {
+  "round": 1,
+  "format": "Give out",
+  "text": "{player1}, give out 2 sips, and pay each one off with a compliment.",
+  "src": "power.json",
+  "id": "B1-04-033"
+ },
+ {
+  "round": 1,
+  "format": "Most likely to",
+  "text": "Who is most likely to fix anyone's problem in under five minutes? Point on 3. Most points gives out 2.",
+  "src": "mlt_votes.json",
+  "id": "B1-04-034"
+ },
+ {
+  "round": 1,
+  "format": "Confession",
+  "text": "Hair confession: {player1}, tell the story of the worst haircut you ever asked for. Tell it or drink 1.",
+  "src": "confessions_hotseat.json",
+  "id": "B1-04-035"
+ },
+ {
+  "round": 1,
+  "format": "Ranking",
+  "text": "{player1}, rank everyone by who would last longest as a medieval farmer. Last place drinks 2.",
+  "src": "power.json",
+  "id": "B1-04-036"
+ },
+ {
+  "round": 1,
+  "format": "Double or nothing",
+  "text": "{player1}, drink 2, or tell the story of your most regrettable impulse buy.",
+  "src": "power.json",
+  "id": "B1-04-038"
+ },
+ {
+  "round": 1,
+  "format": "Hot seat",
+  "text": "One-word answers only: the group asks {player1} anything about their weekend. Each skip = drink 1.",
+  "src": "confessions_hotseat.json",
+  "id": "B1-04-039"
+ },
+ {
+  "round": 2,
+  "format": "Double or nothing",
+  "text": "{player1}, drink 2, or let the group choose your job title for the rest of the game.",
+  "src": "power.json",
+  "id": "B1-04-040"
+ },
+ {
+  "round": 2,
+  "format": "Pair",
+  "text": "{player1}, pick an alliance partner. Until the next round, you cannot vote against each other. Betrayal = drink 3.",
+  "src": "curses_pairs.json",
+  "id": "B1-04-041"
+ },
+ {
+  "round": 2,
+  "format": "Confession",
+  "text": "Boss story: {player1}, what is the most awkward thing you did in front of a boss? Answer or drink 3.",
+  "src": "confessions_hotseat.json",
+  "id": "B1-04-042"
+ },
+ {
+  "round": 2,
+  "format": "Would you rather",
+  "text": "Would you rather plan every group trip forever or never get a say in one? Minority drinks 3.",
+  "src": "categories_group.json",
+  "id": "B1-04-043"
+ },
+ {
+  "round": 2,
+  "format": "Vote",
+  "text": "Who here would the parents of this group trust most? Vote on 3. Winner gives out 3.",
+  "src": "mlt_votes.json",
+  "id": "B1-04-044"
+ },
+ {
+  "round": 2,
+  "format": "Ranking",
+  "text": "{player1}, rank everyone by who would talk their way into a VIP section fastest. Last place drinks 3.",
+  "src": "power.json",
+  "id": "B1-04-045"
+ },
+ {
+  "round": 2,
+  "format": "Rule",
+  "text": "Everyone is \"Coach\" until the next round. Use a real name and drink 2.",
+  "src": "rules.json",
+  "id": "B1-04-046"
+ },
+ {
+  "round": 2,
+  "format": "Categories",
+  "text": "Categories: green flags at a house party. {player1} starts. Freeze or repeat = drink 2.",
+  "src": "categories_group.json",
+  "id": "B1-04-047"
+ },
+ {
+  "round": 2,
+  "format": "Rule",
+  "text": "For 10 cards, \"always\" and \"never\" are banned. Absolutes cost 2 sips. Card text doesn't count.",
+  "src": "rules.json",
+  "id": "B1-04-048"
+ },
+ {
+  "round": 2,
+  "format": "Confession",
+  "text": "{player1}, what went wrong the last time you house-sat for someone? Tell it or drink 3.",
+  "src": "confessions_hotseat.json",
+  "id": "B1-04-049"
+ },
+ {
+  "round": 2,
+  "format": "Double or nothing",
+  "text": "{player1}, drink 3, or swap seats with anyone {player2} picks.",
+  "src": "power.json",
+  "id": "B1-04-050"
+ },
+ {
+  "round": 2,
+  "format": "Vote",
+  "text": "Who here would spoil a surprise party by accident? Vote on 3. Winner drinks 3.",
+  "src": "mlt_votes.json",
+  "id": "B1-04-051"
+ },
+ {
+  "round": 2,
+  "format": "Rule",
+  "text": "{player1} is the big frog of the pond until the next round. Nobody drinks before them on a card. Jump ahead = drink 2.",
+  "src": "rules.json",
+  "id": "B1-04-052"
+ },
+ {
+  "round": 2,
+  "format": "Confession",
+  "text": "{player1}, what did your pet do in front of guests that you still apologize for? Answer or drink 2.",
+  "src": "confessions_hotseat.json",
+  "id": "B1-04-054"
+ },
+ {
+  "round": 2,
+  "format": "Curse",
+  "text": "Gossip curse: until the next round, {player1} opens every sentence with \"Sources say.\" Each miss = drink 2.",
+  "src": "curses_pairs.json",
+  "id": "B1-04-055"
+ },
+ {
+  "round": 2,
+  "format": "Rule",
+  "text": "Until the next round, anyone who votes for themselves drinks 3.",
+  "src": "rules.json",
+  "id": "B1-04-056"
+ },
+ {
+  "round": 2,
+  "format": "Double or nothing",
+  "text": "{player1}, drink 3, or describe the dream vacation you would plan with {player2}, budget included.",
+  "src": "power.json",
+  "id": "B1-04-057"
+ },
+ {
+  "round": 2,
+  "format": "Give out",
+  "text": "{player1}, give out 3 sips to the players you would trust to dog-sit.",
+  "src": "power.json",
+  "id": "B1-04-058"
+ },
+ {
+  "round": 2,
+  "format": "Hot seat",
+  "text": "{player1} is in the hot seat. Every question must start with \"Would you ever.\" Each skip = drink 2.",
+  "src": "confessions_hotseat.json",
+  "id": "B1-04-059"
+ },
+ {
+  "round": 2,
+  "format": "Vote",
+  "text": "Vote on 3: who would make the most patient teacher? Winner gives out 3.",
+  "src": "mlt_votes.json",
+  "id": "B1-04-060"
+ },
+ {
+  "round": 2,
+  "format": "Categories",
+  "text": "Categories: things a waiter is thinking but cannot say. {player1} starts. Freeze or repeat = drink 2.",
+  "src": "categories_group.json",
+  "id": "B1-04-062"
+ },
+ {
+  "round": 2,
+  "format": "Categories",
+  "text": "Categories: complaints at a homeowners' association meeting. {player1} starts. Freeze or repeat = drink 3.",
+  "src": "categories_group.json",
+  "id": "B1-04-063"
+ },
+ {
+  "round": 2,
+  "format": "Curse",
+  "text": "Frog curse: {player1} starts every opinion with \"According to my therapist,\" for 10 cards. Each miss = drink 2.",
+  "src": "curses_pairs.json",
+  "id": "B1-04-064"
+ },
+ {
+  "round": 2,
+  "format": "Confession",
+  "text": "{player1}, what was the worst nickname you ever had, and who gave it to you? Answer or drink 2.",
+  "src": "confessions_hotseat.json",
+  "id": "B1-04-065"
+ },
+ {
+  "round": 2,
+  "format": "Curse",
+  "text": "Curse: {player1} reacts to every card with \"Oh, this is about me,\" for 10 cards. Each miss = drink 2.",
+  "src": "curses_pairs.json",
+  "id": "B1-04-066"
+ },
+ {
+  "round": 2,
+  "format": "Most likely to",
+  "text": "Who is most likely to still be talking when the chairs go up? Point on 3. Most points drinks 3.",
+  "src": "mlt_votes.json",
+  "id": "B1-04-067"
+ },
+ {
+  "round": 2,
+  "format": "Most likely to",
+  "text": "Who is most likely to assign their favorite show as group homework? Point on 3. Most points drinks 2.",
+  "src": "mlt_votes.json",
+  "id": "B1-04-068"
+ },
+ {
+  "round": 2,
+  "format": "Pair",
+  "text": "Fact-check: until the next round, after any {player1} story, {player2} rules \"true\" or \"false.\" False = {player1} drinks 2.",
+  "src": "curses_pairs.json",
+  "id": "B1-04-069"
+ },
+ {
+  "round": 3,
+  "format": "Ranking",
+  "text": "{player1}, rank everyone by who would win this game if it ended now. Last place drinks 4.",
+  "src": "power.json",
+  "id": "B1-04-070"
+ },
+ {
+  "round": 3,
+  "format": "Rule",
+  "text": "Until the end of the game, {player1} can steal any active role once. The victim drinks 3.",
+  "src": "rules.json",
+  "id": "B1-04-071"
+ },
+ {
+  "round": 3,
+  "format": "Give out",
+  "text": "{player1}, split 5 sips between {player2} and {player3} however you like, and explain the split.",
+  "src": "power.json",
+  "id": "B1-04-072"
+ },
+ {
+  "round": 3,
+  "format": "Confession",
+  "text": "{player1}, how did you try to get out of jury duty? Tell it or drink 3.",
+  "src": "confessions_hotseat.json",
+  "id": "B1-04-073"
+ },
+ {
+  "round": 3,
+  "format": "Rule",
+  "text": "Until the end of the game, anyone who receives sips can say \"return to sender\" once. Then the giver drinks 3.",
+  "src": "rules.json",
+  "id": "B1-04-074"
+ },
+ {
+  "round": 3,
+  "format": "Curse",
+  "text": "Toad curse: {player1} must ask \"Can I be honest?\" before every answer until the end of the game. Each miss = drink 3.",
+  "src": "curses_pairs.json",
+  "id": "B1-04-076"
+ },
+ {
+  "round": 3,
+  "format": "Rule",
+  "text": "{player1} buys the network: they're president until the end of the game. They can cancel any rule card. Each cancellation = they drink 3.",
+  "src": "rules.json",
+  "id": "B1-04-077"
+ },
+ {
+  "round": 3,
+  "format": "Vote",
+  "text": "Who here deserves a sitcom about their life? Vote on 3. Winner gives out 4.",
+  "src": "mlt_votes.json",
+  "id": "B1-04-079"
+ },
+ {
+  "round": 3,
+  "format": "Most likely to",
+  "text": "Who is most likely to get banned from a karaoke bar for life? Point on 3. Most points drinks 4.",
+  "src": "mlt_votes.json",
+  "id": "B1-04-080"
+ },
+ {
+  "round": 3,
+  "format": "Most likely to",
+  "text": "Who is most likely to save a group project the night before? Point on 3. Most points gives out 4.",
+  "src": "mlt_votes.json",
+  "id": "B1-04-081"
+ },
+ {
+  "round": 3,
+  "format": "Hot seat",
+  "text": "Bidding war: bid sips, max 5, to ask {player1} one question. Top bidder drinks their bid. Skip = drink 5.",
+  "src": "confessions_hotseat.json",
+  "id": "B1-04-082"
+ },
+ {
+  "round": 3,
+  "format": "Vote",
+  "text": "Group vote: who gets crowned tonight's royalty? Winner picks the music until the end of the game.",
+  "src": "mlt_votes.json",
+  "id": "B1-04-083"
+ },
+ {
+  "round": 3,
+  "format": "Double or nothing",
+  "text": "{player1}, drink 5, or the three players to your right drink 2 each.",
+  "src": "power.json",
+  "id": "B1-04-084"
+ },
+ {
+  "round": 3,
+  "format": "Rule",
+  "text": "\"Actually\" is banned until the end of the game. Correct people the polite way. Each slip = drink 3.",
+  "src": "rules.json",
+  "id": "B1-04-085"
+ },
+ {
+  "round": 3,
+  "format": "Confession",
+  "text": "{player1}, what did you do that your parents still do not know about? Tell it or drink 5.",
+  "src": "confessions_hotseat.json",
+  "id": "B1-04-086"
+ },
+ {
+  "round": 3,
+  "format": "Curse",
+  "text": "Curse: until the end of the game, the first time anyone says \"frog\" on each card, {player1} drinks 3.",
+  "src": "curses_pairs.json",
+  "id": "B1-04-087"
+ },
+ {
+  "round": 3,
+  "format": "Rule",
+  "text": "\"I'm going home\" is banned until the end of the game. Say it, and you stay and drink 4.",
+  "src": "rules.json",
+  "id": "B1-04-088"
+ },
+ {
+  "round": 3,
+  "format": "Categories",
+  "text": "Categories: things people sneak out of a hotel room. {player1} starts. Freeze or repeat = drink 3.",
+  "src": "categories_group.json",
+  "id": "B1-04-089"
+ },
+ {
+  "round": 3,
+  "format": "Most likely to",
+  "text": "Who is most likely to open a restaurant that serves only one recipe? Point on 3. Most points drinks 4.",
+  "src": "mlt_votes.json",
+  "id": "B1-04-090"
+ },
+ {
+  "round": 3,
+  "format": "Rule",
+  "text": "Until the end of the game, {player1} is the backup drinker: anyone can pass one penalty to them. Each pass = {player1} drinks 3.",
+  "src": "rules.json",
+  "id": "B1-04-091"
+ },
+ {
+  "round": 3,
+  "format": "Curse",
+  "text": "Alarm curse: {player1} gets an alarm until the end of the game. {player2} can say \"Beep\" three times. Each beep, {player1} drinks 3.",
+  "src": "curses_pairs.json",
+  "id": "B1-04-092"
+ },
+ {
+  "round": 3,
+  "format": "Curse",
+  "text": "Curse: {player1} bans one word for everyone until the end of the game. Each slip = drink 3.",
+  "src": "curses_pairs.json",
+  "id": "B1-04-093"
+ },
+ {
+  "round": 3,
+  "format": "Most likely to",
+  "text": "Who is most likely to get stuck on a cruise an extra week? Point on 3. Most points drinks 3.",
+  "src": "mlt_votes.json",
+  "id": "B1-04-094"
+ },
+ {
+  "round": 3,
+  "format": "Curse",
+  "text": "Curse: {player1} calls themselves \"the main character\" for 10 cards, never \"I.\" Each slip = drink 3.",
+  "src": "curses_pairs.json",
+  "id": "B1-04-095"
+ },
+ {
+  "round": 1,
+  "format": "Confession",
+  "text": "{player1}, quote the rudest thing you ever typed to a customer service chatbot. Quote it or drink 1.",
+  "src": "confessions_hotseat.json",
+  "id": "B1-05-001"
+ },
+ {
+  "round": 1,
+  "format": "Curse",
+  "text": "For 5 cards, {player1} needs approval: every sentence they say ends in \"right?\" Each miss = drink 1.",
+  "src": "curses_pairs.json",
+  "id": "B1-05-002"
+ },
+ {
+  "round": 1,
+  "format": "Rule",
+  "text": "For 5 cards, swear words are banned. Use vegetable names instead. Each slip = 2 sips.",
+  "src": "rules.json",
+  "id": "B1-05-003"
+ },
+ {
+  "round": 1,
+  "format": "Group",
+  "text": "Everyone who has rewatched the same comfort show more than five times drinks 1.",
+  "src": "categories_group.json",
+  "id": "B1-05-004"
+ },
+ {
+  "round": 1,
+  "format": "Pair",
+  "text": "Kitchen rules for 10 cards: {player1} is the chef. {player2} answers everything they say with \"Yes, chef.\" Each miss = drink 1.",
+  "src": "curses_pairs.json",
+  "id": "B1-05-005"
+ },
+ {
+  "round": 1,
+  "format": "Categories",
+  "text": "Categories: phrases a manager uses right before bad news. {player1} starts. Freeze or repeat = drink 2.",
+  "src": "categories_group.json",
+  "id": "B1-05-006"
+ },
+ {
+  "round": 1,
+  "format": "Curse",
+  "text": "Lily pad curse: {player1} says \"croak\" every time someone says their name, for 10 cards. Each miss = drink 1.",
+  "src": "curses_pairs.json",
+  "id": "B1-05-007"
+ },
+ {
+  "round": 1,
+  "format": "Confession",
+  "text": "{player1}, what did you do the last time you got locked out? Tell it or drink 1.",
+  "src": "confessions_hotseat.json",
+  "id": "B1-05-008"
+ },
+ {
+  "round": 1,
+  "format": "Rule",
+  "text": "New rule for 10 cards: no crossing your arms. Each slip = 1 sip.",
+  "src": "rules.json",
+  "id": "B1-05-009"
+ },
+ {
+  "round": 1,
+  "format": "Pair",
+  "text": "{player1} gets {player2} as a sidekick for 10 cards. {player2} says \"So true\" after everything {player1} says. Each miss = drink 1.",
+  "src": "curses_pairs.json",
+  "id": "B1-05-010"
+ },
+ {
+  "round": 1,
+  "format": "Vote",
+  "text": "Who here would trip first while running in a horror movie? Vote on 3. Winner drinks 2.",
+  "src": "mlt_votes.json",
+  "id": "B1-05-011"
+ },
+ {
+  "round": 1,
+  "format": "Categories",
+  "text": "Categories: dramatic ways to hand in your two weeks' notice. {player1} starts. Freeze or repeat = drink 2.",
+  "src": "categories_group.json",
+  "id": "B1-05-012"
+ },
+ {
+  "round": 1,
+  "format": "Rule",
+  "text": "New hire: {player1} is HR for 10 cards. Anyone can file a complaint. HR rules on it, and the loser drinks 1.",
+  "src": "rules.json",
+  "id": "B1-05-013"
+ },
+ {
+  "round": 1,
+  "format": "Double or nothing",
+  "text": "{player1}, drink 2, or tell us about your worst ever customer service call.",
+  "src": "power.json",
+  "id": "B1-05-015"
+ },
+ {
+  "round": 1,
+  "format": "Most likely to",
+  "text": "Who is most likely to know their barista's entire life story? Point on 3. Most points drinks 1.",
+  "src": "mlt_votes.json",
+  "id": "B1-05-016"
+ },
+ {
+  "round": 1,
+  "format": "Rule",
+  "text": "Until the next round, anyone who touches the game phone out of turn drinks 2.",
+  "src": "rules.json",
+  "id": "B1-05-017"
+ },
+ {
+  "round": 1,
+  "format": "Double or nothing",
+  "text": "{player1}, drink 1, or name a famous movie you have lied about seeing.",
+  "src": "power.json",
+  "id": "B1-05-018"
+ },
+ {
+  "round": 1,
+  "format": "Rule",
+  "text": "{player1} is camp counselor for 10 cards. Anytime they call \"buddy check,\" everyone grabs a partner. Last one alone drinks 1.",
+  "src": "rules.json",
+  "id": "B1-05-019"
+ },
+ {
+  "round": 1,
+  "format": "Most likely to",
+  "text": "Who is most likely to talk their way into a booked-up restaurant? Point on 3. Most points gives out 2.",
+  "src": "mlt_votes.json",
+  "id": "B1-05-020"
+ },
+ {
+  "round": 1,
+  "format": "Confession",
+  "text": "{player1}, what was your first job, and what did you mess up on day one? Answer or drink 2.",
+  "src": "confessions_hotseat.json",
+  "id": "B1-05-021"
+ },
+ {
+  "round": 1,
+  "format": "Ranking",
+  "text": "{player1}, rank the group by who would solve a murder-mystery dinner first. Last place drinks 1.",
+  "src": "power.json",
+  "id": "B1-05-022"
+ },
+ {
+  "round": 1,
+  "format": "Would you rather",
+  "text": "Would you rather get a chef who only cooks soup or a DJ who only plays polka? Minority drinks 2.",
+  "src": "categories_group.json",
+  "id": "B1-05-023"
+ },
+ {
+  "round": 1,
+  "format": "Pair",
+  "text": "Pen pals: for 10 cards, {player1} and {player2} start everything they say to each other with \"Dear.\" Each miss = drink 1.",
+  "src": "curses_pairs.json",
+  "id": "B1-05-024"
+ },
+ {
+  "round": 2,
+  "format": "Curse",
+  "text": "Curse: {player1} asks \"Is this on the record?\" before answering any question, for 10 cards. Each miss = drink 2.",
+  "src": "curses_pairs.json",
+  "id": "B1-05-025"
+ },
+ {
+  "round": 2,
+  "format": "Curse",
+  "text": "Curse: {player1} calls the group \"you kids\" and every song \"this noise\" for 10 cards. Each miss = drink 2.",
+  "src": "curses_pairs.json",
+  "id": "B1-05-026"
+ },
+ {
+  "round": 2,
+  "format": "Rule",
+  "text": "{player1} and {player2} are a voting bloc for 10 cards. They vote the same way. Split vote = both drink 3.",
+  "src": "rules.json",
+  "id": "B1-05-027"
+ },
+ {
+  "round": 2,
+  "format": "Rule",
+  "text": "For 10 cards, {player1} drinks 2 every time someone at the table says their name.",
+  "src": "rules.json",
+  "id": "B1-05-028"
+ },
+ {
+  "round": 2,
+  "format": "Most likely to",
+  "text": "Who is most likely to give a toast that makes caterers cry? Point on 3. Most points gives out 3.",
+  "src": "mlt_votes.json",
+  "id": "B1-05-029"
+ },
+ {
+  "round": 2,
+  "format": "Give out",
+  "text": "{player1}, give out 4 sips, only to players who have been to your home.",
+  "src": "power.json",
+  "id": "B1-05-030"
+ },
+ {
+  "round": 2,
+  "format": "Confession",
+  "text": "{player1}, what is the most embarrassing way you ever got turned down? Answer or drink 3.",
+  "src": "confessions_hotseat.json",
+  "id": "B1-05-031"
+ },
+ {
+  "round": 2,
+  "format": "Curse",
+  "text": "Curse: {player1} picks a victim. Until the next round, the victim ends every sentence with \"just saying.\" Each miss = drink 2.",
+  "src": "curses_pairs.json",
+  "id": "B1-05-033"
+ },
+ {
+  "round": 2,
+  "format": "Curse",
+  "text": "Curse: {player1} agrees to everything with \"Say less\" until the next round. Each plain \"yes\" or \"okay\" = drink 2.",
+  "src": "curses_pairs.json",
+  "id": "B1-05-034"
+ },
+ {
+  "round": 2,
+  "format": "Rule",
+  "text": "Group rule for 10 cards: name a player before you point at them. Silent pointing = drink 2.",
+  "src": "rules.json",
+  "id": "B1-05-035"
+ },
+ {
+  "round": 2,
+  "format": "Confession",
+  "text": "{player1}, what is the biggest lie you ever told a landlord? Answer or drink 3.",
+  "src": "confessions_hotseat.json",
+  "id": "B1-05-036"
+ },
+ {
+  "round": 2,
+  "format": "Vote",
+  "text": "Who here would be the brains of a movie heist crew? Vote on 3. Winner gives out 3.",
+  "src": "mlt_votes.json",
+  "id": "B1-05-037"
+ },
+ {
+  "round": 2,
+  "format": "Curse",
+  "text": "Frog curse: {player1} signs off every sentence with \"Best regards,\" for 5 cards. Each miss = drink 2.",
+  "src": "curses_pairs.json",
+  "id": "B1-05-038"
+ },
+ {
+  "round": 2,
+  "format": "Confession",
+  "text": "{player1}, what did you do at a wedding that people still bring up? Answer or drink 3.",
+  "src": "confessions_hotseat.json",
+  "id": "B1-05-040"
+ },
+ {
+  "round": 2,
+  "format": "Categories",
+  "text": "Categories: out-of-office replies nobody believes. {player1} starts. Freeze or repeat = drink 2.",
+  "src": "categories_group.json",
+  "id": "B1-05-041"
+ },
+ {
+  "round": 2,
+  "format": "Rule",
+  "text": "For 10 cards, when anyone says \"hop,\" \"jump,\" or \"leap,\" everyone says \"ribbit.\" Last one drinks 2.",
+  "src": "rules.json",
+  "id": "B1-05-042"
+ },
+ {
+  "round": 2,
+  "format": "Most likely to",
+  "text": "Who is most likely to remember every inside joke from this group? Point on 3. Most points gives out 2.",
+  "src": "mlt_votes.json",
+  "id": "B1-05-043"
+ },
+ {
+  "round": 2,
+  "format": "Confession",
+  "text": "Holiday confession: {player1}, what went wrong at the worst holiday dinner you ever attended? Tell it or drink 3.",
+  "src": "confessions_hotseat.json",
+  "id": "B1-05-044"
+ },
+ {
+  "round": 2,
+  "format": "Most likely to",
+  "text": "Who is most likely to save every contact by where they met? Point on 3. Most points drinks 2.",
+  "src": "mlt_votes.json",
+  "id": "B1-05-045"
+ },
+ {
+  "round": 2,
+  "format": "Rule",
+  "text": "Until the next round, end every answer with \"and I stand by that.\" Forget = drink 2.",
+  "src": "rules.json",
+  "id": "B1-05-046"
+ },
+ {
+  "round": 2,
+  "format": "Confession",
+  "text": "Karaoke confession: {player1}, what did you do at karaoke that you want erased? Tell it or drink 3.",
+  "src": "confessions_hotseat.json",
+  "id": "B1-05-047"
+ },
+ {
+  "round": 2,
+  "format": "Double or nothing",
+  "text": "{player1}, drink 2, or tell the group about the best night out you ever had with {player2}.",
+  "src": "power.json",
+  "id": "B1-05-048"
+ },
+ {
+  "round": 2,
+  "format": "Vote",
+  "text": "Who here is always the photographer? Vote on 3. Winner gives out 3.",
+  "src": "mlt_votes.json",
+  "id": "B1-05-049"
+ },
+ {
+  "round": 2,
+  "format": "Rule",
+  "text": "Until the next round, {player1} and {player2} are allies. When one loses a vote, both drink 2.",
+  "src": "rules.json",
+  "id": "B1-05-050"
+ },
+ {
+  "round": 2,
+  "format": "Most likely to",
+  "text": "Who is most likely to hard launch a relationship after the second date? Point on 3. Most points drinks 3.",
+  "src": "mlt_votes.json",
+  "id": "B1-05-051"
+ },
+ {
+  "round": 2,
+  "format": "Double or nothing",
+  "text": "{player1}, drink 3, or tell the group the best advice {player2} ever gave you.",
+  "src": "power.json",
+  "id": "B1-05-052"
+ },
+ {
+  "round": 2,
+  "format": "Ranking",
+  "text": "{player1}, rank everyone by who you would pick for a three-legged race. Last place drinks 2.",
+  "src": "power.json",
+  "id": "B1-05-053"
+ },
+ {
+  "round": 2,
+  "format": "Rule",
+  "text": "Every vote happens with eyes closed for 10 cards. Peeking = drink 3.",
+  "src": "rules.json",
+  "id": "B1-05-054"
+ },
+ {
+  "round": 2,
+  "format": "Categories",
+  "text": "Categories: worst Secret Santa gifts for a coworker. {player1} starts. Freeze or repeat = drink 2.",
+  "src": "categories_group.json",
+  "id": "B1-05-055"
+ },
+ {
+  "round": 3,
+  "format": "Confession",
+  "text": "{player1}, why did you get removed from a group chat? Tell it or drink 4.",
+  "src": "confessions_hotseat.json",
+  "id": "B1-05-056"
+ },
+ {
+  "round": 3,
+  "format": "Rule",
+  "text": "{player1} rules as monarch until the end of the game. Nobody takes a penalty until the monarch nods. Jump early = drink 3.",
+  "src": "rules.json",
+  "id": "B1-05-057"
+ },
+ {
+  "round": 3,
+  "format": "Curse",
+  "text": "Pass-it-on curse: {player1} drinks 3 for every \"honestly\" until the end of the game. Catch someone else saying it, and the curse is theirs.",
+  "src": "curses_pairs.json",
+  "id": "B1-05-058"
+ },
+ {
+  "round": 3,
+  "format": "Most likely to",
+  "text": "Who is most likely to run a book club without reading the books? Point on 3. Most points drinks 3.",
+  "src": "mlt_votes.json",
+  "id": "B1-05-059"
+ },
+ {
+  "round": 3,
+  "format": "Vote",
+  "text": "Who here would be the best president? Vote on 3. Winner picks a vice president. Both give out 3.",
+  "src": "mlt_votes.json",
+  "id": "B1-05-060"
+ },
+ {
+  "round": 3,
+  "format": "Rule",
+  "text": "{player1} is the commissioner until the end of the game. Once, they can trade any two players' seats. Refuse = drink 4.",
+  "src": "rules.json",
+  "id": "B1-05-061"
+ },
+ {
+  "round": 3,
+  "format": "Vote",
+  "text": "Vote on 3: who should run this game? Winner makes a rule until the end of the game.",
+  "src": "mlt_votes.json",
+  "id": "B1-05-062"
+ },
+ {
+  "round": 3,
+  "format": "Give out",
+  "text": "{player1}, give out 5 sips. Nobody can get more than 2.",
+  "src": "power.json",
+  "id": "B1-05-063"
+ },
+ {
+  "round": 3,
+  "format": "Rule",
+  "text": "From now until the end of the game, the reader can't laugh while reading a card. Laugh = drink 3.",
+  "src": "rules.json",
+  "id": "B1-05-064"
+ },
+ {
+  "round": 3,
+  "format": "Hot seat",
+  "text": "Final interview: the group asks {player1} anything. They can skip once. Each extra skip = drink 4.",
+  "src": "confessions_hotseat.json",
+  "id": "B1-05-065"
+ },
+ {
+  "round": 3,
+  "format": "Vote",
+  "text": "Group vote: who is everyone's emergency contact? Winner is immune to penalties for 5 cards.",
+  "src": "mlt_votes.json",
+  "id": "B1-05-066"
+ },
+ {
+  "round": 3,
+  "format": "Categories",
+  "text": "Categories: worst things to say when someone shows you their baby. {player1} starts. Freeze or repeat = drink 5.",
+  "src": "categories_group.json",
+  "id": "B1-05-067"
+ },
+ {
+  "round": 3,
+  "format": "Most likely to",
+  "text": "Who is most likely to buy a castle abroad without seeing it? Point on 3. Most points drinks 5.",
+  "src": "mlt_votes.json",
+  "id": "B1-05-068"
+ },
+ {
+  "round": 3,
+  "format": "Hot seat",
+  "text": "Five-year plan: each player asks {player1} about their future. Vague answers count as skips. Each skip = drink 3.",
+  "src": "confessions_hotseat.json",
+  "id": "B1-05-069"
+ },
+ {
+  "round": 3,
+  "format": "Double or nothing",
+  "text": "{player1}, drink 3, or name the player you would want as your lawyer, and for what case.",
+  "src": "power.json",
+  "id": "B1-05-070"
+ },
+ {
+  "round": 3,
+  "format": "Hot seat",
+  "text": "{player1}, pick who goes in the hot seat. That player answers one question from everyone. Each skip = drink 3.",
+  "src": "confessions_hotseat.json",
+  "id": "B1-05-071"
+ },
+ {
+  "round": 3,
+  "format": "Pair",
+  "text": "Bounty: {player1} puts a bounty on {player2} until the end of the game. Whoever catches {player2} breaking a rule gives out 3.",
+  "src": "curses_pairs.json",
+  "id": "B1-05-072"
+ },
+ {
+  "round": 3,
+  "format": "Most likely to",
+  "text": "Who is most likely to buy a boat with absolutely no plan? Point on 3. Most points drinks 4.",
+  "src": "mlt_votes.json",
+  "id": "B1-05-073"
+ },
+ {
+  "round": 3,
+  "format": "Confession",
+  "text": "Airport confession: {player1}, what is the most dramatic thing you ever did at an airport? Tell it or drink 4.",
+  "src": "confessions_hotseat.json",
+  "id": "B1-05-074"
+ },
+ {
+  "round": 3,
+  "format": "Most likely to",
+  "text": "Who is most likely to live in a van and blog about it? Point on 3. Most points drinks 3.",
+  "src": "mlt_votes.json",
+  "id": "B1-05-075"
+ },
+ {
+  "round": 3,
+  "format": "Most likely to",
+  "text": "Who is most likely to name their first kid after a TV character? Point on 3. Most points drinks 4.",
+  "src": "mlt_votes.json",
+  "id": "B1-05-076"
+ },
+ {
+  "round": 3,
+  "format": "Double or nothing",
+  "text": "{player1}, drink 4, or let {player2} answer the group's next question about you, however they like.",
+  "src": "power.json",
+  "id": "B1-05-077"
+ },
+ {
+  "round": 3,
+  "format": "Give out",
+  "text": "{player1}, give out 5 sips, only to players who dodged a question tonight.",
+  "src": "power.json",
+  "id": "B1-05-078"
+ },
+ {
+  "round": 3,
+  "format": "Group",
+  "text": "Everyone who has sent a text about someone to that exact person drinks 4.",
+  "src": "categories_group.json",
+  "id": "B1-05-079"
+ },
+ {
+  "round": 3,
+  "format": "Vote",
+  "text": "Group vote: who should narrate the documentary about tonight? Winner gives out 4.",
+  "src": "mlt_votes.json",
+  "id": "B1-05-080"
+ },
+ {
+  "round": 3,
+  "format": "Curse",
+  "text": "Curse: {player1} keeps their phone face down in the middle of the table until the end of the game. Touch it = drink 3.",
+  "src": "curses_pairs.json",
+  "id": "B1-05-081"
+ },
+ {
+  "round": 3,
+  "format": "Curse",
+  "text": "Frog curse: for 5 cards, every sentence {player1} says must start with the first letter of their name. Each miss = drink 3.",
+  "src": "curses_pairs.json",
+  "id": "B1-05-082"
+ },
+ {
+  "round": 3,
+  "format": "Pair",
+  "text": "{player1} needs a guarantor: {player2}. Until the end of the game, if {player1} refuses any card, {player2} drinks 5.",
+  "src": "curses_pairs.json",
+  "id": "B1-05-083"
+ },
+ {
+  "round": 3,
+  "format": "Host intro",
+  "text": "{player1}, greet each player like you read their file before the show. Each greeting = that player drinks 1.",
+  "src": "power.json",
+  "id": "B1-05-084"
+ },
+ {
+  "round": 3,
+  "format": "Rule",
+  "text": "{player1} picks a stunt double until the end of the game. Three times, the double takes {player1}'s penalty. Refuse = drink 4.",
+  "src": "rules.json",
+  "id": "B1-05-085"
+ },
+ {
+  "round": 3,
+  "format": "Hot seat",
+  "text": "Double hot seat: {player1} and {player2} both answer every question. Each skip = drink 3.",
+  "src": "confessions_hotseat.json",
+  "id": "B1-05-086"
+ },
+ {
+  "round": 3,
+  "format": "Double or nothing",
+  "text": "{player1}, pick one: drink 5, or tell us the plot twist in your life nobody here saw coming.",
+  "src": "power.json",
+  "id": "B1-05-087"
+ },
+ {
+  "round": 3,
+  "format": "Categories",
+  "text": "Categories: second-date revelations that end it. {player1} starts. Freeze or repeat = drink 4.",
+  "src": "categories_group.json",
+  "id": "B1-05-088"
+ },
+ {
+  "round": 3,
+  "format": "Give out",
+  "text": "{player1}, split 5 sips between the two players most likely to win this game.",
+  "src": "power.json",
+  "id": "B1-05-090"
+ },
+ {
+  "round": 3,
+  "format": "Rule",
+  "text": "{player1} is the mediator until the end of the game. When two players argue, they set the terms. Reject the deal = drink 4.",
+  "src": "rules.json",
+  "id": "B1-05-091"
+ },
+ {
+  "round": 3,
+  "format": "Pair",
+  "text": "Two-headed monster: {player1} and {player2} answer every card together, one word at a time, for 10 cards. Each stall = both drink 3.",
+  "src": "curses_pairs.json",
+  "id": "B1-05-092"
+ },
+ {
+  "round": 3,
+  "format": "Confession",
+  "text": "Family con: {player1}, what is the longest con you ever pulled on your family? Tell it or drink 4.",
+  "src": "confessions_hotseat.json",
+  "id": "B1-05-094"
+ },
+ {
+  "round": 3,
+  "format": "Categories",
+  "text": "Categories: skills people put on a r\u00e9sum\u00e9 but cannot do. {player1} starts. Freeze or repeat = drink 3.",
+  "src": "categories_group.json",
+  "id": "B1-05-095"
+ },
+ {
+  "round": 3,
+  "format": "Pair",
+  "text": "Heist crew: until the end of the game, {player1} and {player2} can once flip any penalty onto a player they choose, who drinks 5.",
+  "src": "curses_pairs.json",
+  "id": "B1-05-096"
+ },
+ {
+  "round": 1,
+  "format": "Would you rather",
+  "text": "Would you rather know every spoiler in advance or never see a season finale? Minority drinks 1.",
+  "src": "categories_group.json",
+  "id": "B1-06-001"
+ },
+ {
+  "round": 1,
+  "format": "Rule",
+  "text": "Replace \"okay\" with \"copy that\" for 10 cards. Each slip = 1 sip.",
+  "src": "rules.json",
+  "id": "B1-06-002"
+ },
+ {
+  "round": 1,
+  "format": "Categories",
+  "text": "Categories: worst answers in a job interview. {player1} starts. Freeze or repeat = drink 2.",
+  "src": "categories_group.json",
+  "id": "B1-06-003"
+ },
+ {
+  "round": 1,
+  "format": "Most likely to",
+  "text": "Who is most likely to reply \"lol\" to a very serious text? Point on 3. Most points drinks 1.",
+  "src": "mlt_votes.json",
+  "id": "B1-06-004"
+ },
+ {
+  "round": 1,
+  "format": "Would you rather",
+  "text": "Would you rather get a laugh track after jokes or dramatic music entering rooms? Minority drinks 2.",
+  "src": "categories_group.json",
+  "id": "B1-06-005"
+ },
+ {
+  "round": 1,
+  "format": "Curse",
+  "text": "Lily pad curse: {player1} rates every card out loud from 1 to 10, for 10 cards. Each miss = drink 1.",
+  "src": "curses_pairs.json",
+  "id": "B1-06-006"
+ },
+ {
+  "round": 1,
+  "format": "Hot seat",
+  "text": "High school hot seat: the group gets three questions about {player1}'s teen years. Each skip = drink 2.",
+  "src": "confessions_hotseat.json",
+  "id": "B1-06-007"
+ },
+ {
+  "round": 1,
+  "format": "Confession",
+  "text": "Coffee confession: {player1}, what is the worst fake name you ever gave at a coffee shop? Answer or drink 1.",
+  "src": "confessions_hotseat.json",
+  "id": "B1-06-008"
+ },
+ {
+  "round": 1,
+  "format": "Categories",
+  "text": "Categories: signs you are officially getting old. {player1} starts. Freeze or repeat = drink 2.",
+  "src": "categories_group.json",
+  "id": "B1-06-009"
+ },
+ {
+  "round": 1,
+  "format": "Confession",
+  "text": "Dinner guest story: {player1}, what is the strangest food you ever ate just to be polite? Answer or drink 1.",
+  "src": "confessions_hotseat.json",
+  "id": "B1-06-010"
+ },
+ {
+  "round": 1,
+  "format": "Curse",
+  "text": "Wellness curse: for 10 cards, {player1} says \"hydrate\" every time they mean \"drink.\" Each slip = drink 1.",
+  "src": "curses_pairs.json",
+  "id": "B1-06-012"
+ },
+ {
+  "round": 1,
+  "format": "Rule",
+  "text": "Until the next round, whenever {player1} says \"babe,\" {player2} drinks 1. {player1} may abuse this.",
+  "src": "rules.json",
+  "id": "B1-06-013"
+ },
+ {
+  "round": 1,
+  "format": "Confession",
+  "text": "Neighbor files: {player1}, tell us about the strangest neighbor you ever had. Tell it or drink 2.",
+  "src": "confessions_hotseat.json",
+  "id": "B1-06-015"
+ },
+ {
+  "round": 1,
+  "format": "Vote",
+  "text": "Who here gives the most specific restaurant recommendations? Vote on 3. Winner gives out 2.",
+  "src": "mlt_votes.json",
+  "id": "B1-06-016"
+ },
+ {
+  "round": 1,
+  "format": "Pair",
+  "text": "{player1}, your lawyer is {player2} for 10 cards. You cannot answer anything until they say \"You may answer.\" Each slip = drink 1.",
+  "src": "curses_pairs.json",
+  "id": "B1-06-017"
+ },
+ {
+  "round": 1,
+  "format": "Pair",
+  "text": "Tag team for 10 cards: {player1} and {player2} can each tag in once to take the other's penalty. Tagging in costs 1 extra sip.",
+  "src": "curses_pairs.json",
+  "id": "B1-06-018"
+ },
+ {
+  "round": 1,
+  "format": "Confession",
+  "text": "{player1}, what was the worst trophy or award you ever won? Answer or drink 1.",
+  "src": "confessions_hotseat.json",
+  "id": "B1-06-019"
+ },
+ {
+  "round": 1,
+  "format": "Curse",
+  "text": "Frog curse: {player1} ends every sentence with \"allegedly\" for 10 cards. Each miss = drink 1.",
+  "src": "curses_pairs.json",
+  "id": "B1-06-020"
+ },
+ {
+  "round": 1,
+  "format": "Rule",
+  "text": "Nobody says \"drink\" until the next round. Call it \"hydrating.\" Reading a card out loud doesn't count. Each slip = 1 sip.",
+  "src": "rules.json",
+  "id": "B1-06-021"
+ },
+ {
+  "round": 1,
+  "format": "Rule",
+  "text": "Until the next round, your drink is called \"pond water.\" Any other name = 1 sip.",
+  "src": "rules.json",
+  "id": "B1-06-022"
+ },
+ {
+  "round": 1,
+  "format": "Curse",
+  "text": "Toad curse: {player1} calls their drink \"my potion\" for 10 cards. Each slip = drink 1.",
+  "src": "curses_pairs.json",
+  "id": "B1-06-023"
+ },
+ {
+  "round": 1,
+  "format": "Ranking",
+  "text": "{player1}, rank everyone by who would last longest without their phone. Last place drinks 2.",
+  "src": "power.json",
+  "id": "B1-06-024"
+ },
+ {
+  "round": 1,
+  "format": "Most likely to",
+  "text": "Who is most likely to have 60 browser tabs open right now? Point on 3. Most points drinks 2.",
+  "src": "mlt_votes.json",
+  "id": "B1-06-025"
+ },
+ {
+  "round": 2,
+  "format": "Confession",
+  "text": "{player1}, tell us about the worst trip you ever planned for other people. Tell it or drink 3.",
+  "src": "confessions_hotseat.json",
+  "id": "B1-06-026"
+ },
+ {
+  "round": 2,
+  "format": "Rule",
+  "text": "{player1} becomes everyone's publicist for 10 cards. Anyone can answer a question with \"no comment.\" Their publicist drinks 2.",
+  "src": "rules.json",
+  "id": "B1-06-027"
+ },
+ {
+  "round": 2,
+  "format": "Ranking",
+  "text": "{player1}, rank everyone by who you would let pick your outfit for a big day. Last place drinks 2.",
+  "src": "power.json",
+  "id": "B1-06-028"
+ },
+ {
+  "round": 2,
+  "format": "Hot seat",
+  "text": "{player1}, pick one player. They ask you three questions about anything. Each skip = drink 3.",
+  "src": "confessions_hotseat.json",
+  "id": "B1-06-029"
+ },
+ {
+  "round": 2,
+  "format": "Most likely to",
+  "text": "Who is most likely to land a dream job with zero preparation? Point on 3. Most points gives out 2.",
+  "src": "mlt_votes.json",
+  "id": "B1-06-030"
+ },
+ {
+  "round": 2,
+  "format": "Vote",
+  "text": "Who here would flip the board at game night? Vote on 3. Winner drinks 3.",
+  "src": "mlt_votes.json",
+  "id": "B1-06-031"
+ },
+ {
+  "round": 2,
+  "format": "Confession",
+  "text": "Sports confession: {player1}, what is the most dramatic thing you did over a game? Answer or drink 2.",
+  "src": "confessions_hotseat.json",
+  "id": "B1-06-032"
+ },
+ {
+  "round": 2,
+  "format": "Most likely to",
+  "text": "Who here would get more texts from a friend's mom than their own? Point on 3. Most points drinks 3.",
+  "src": "mlt_votes.json",
+  "id": "B1-06-033"
+ },
+ {
+  "round": 2,
+  "format": "Rule",
+  "text": "{player1} owns the place until the next round. Anyone who leaves the room pays rent: drink 2 on return.",
+  "src": "rules.json",
+  "id": "B1-06-034"
+ },
+ {
+  "round": 2,
+  "format": "Curse",
+  "text": "Curse: {player1} picks two players. Until the next round, they call each other \"colleague.\" Each miss = drink 2.",
+  "src": "curses_pairs.json",
+  "id": "B1-06-035"
+ },
+ {
+  "round": 2,
+  "format": "Rule",
+  "text": "For 10 cards, anyone who changes their vote after the count drinks 2.",
+  "src": "rules.json",
+  "id": "B1-06-036"
+ },
+ {
+  "round": 2,
+  "format": "Vote",
+  "text": "Vote on 3: who reacts the most to every plot twist? Winner drinks 2.",
+  "src": "mlt_votes.json",
+  "id": "B1-06-037"
+ },
+ {
+  "round": 2,
+  "format": "Confession",
+  "text": "Late fee story: {player1}, what dumb thing cost you the most in late fees? Answer or drink 2.",
+  "src": "confessions_hotseat.json",
+  "id": "B1-06-038"
+ },
+ {
+  "round": 2,
+  "format": "Most likely to",
+  "text": "Who is most likely to say \"one more drink\" four separate times tonight? Point on 3. Most points drinks 3.",
+  "src": "mlt_votes.json",
+  "id": "B1-06-039"
+ },
+ {
+  "round": 2,
+  "format": "Confession",
+  "text": "Work trip confession: {player1}, what happened on your worst business trip? Tell it or drink 3.",
+  "src": "confessions_hotseat.json",
+  "id": "B1-06-040"
+ },
+ {
+  "round": 2,
+  "format": "Most likely to",
+  "text": "Who is most likely to get thanked in someone's award speech? Point on 3. Most points gives out 3.",
+  "src": "mlt_votes.json",
+  "id": "B1-06-041"
+ },
+ {
+  "round": 2,
+  "format": "Rule",
+  "text": "{player1} wins class president for 10 cards. Before each vote, they can veto one nominee. Each veto = they drink 2.",
+  "src": "rules.json",
+  "id": "B1-06-042"
+ },
+ {
+  "round": 2,
+  "format": "Give out",
+  "text": "{player1}, give 3 sips to the player whose advice you ignored most recently.",
+  "src": "power.json",
+  "id": "B1-06-044"
+ },
+ {
+  "round": 2,
+  "format": "Rule",
+  "text": "Interrupting costs 2 sips until the next round. The interrupted person decides what counts.",
+  "src": "rules.json",
+  "id": "B1-06-045"
+ },
+ {
+  "round": 2,
+  "format": "Most likely to",
+  "text": "Who is most likely to know a bartender's name in three different cities? Point on 3. Most points drinks 2.",
+  "src": "mlt_votes.json",
+  "id": "B1-06-046"
+ },
+ {
+  "round": 2,
+  "format": "Vote",
+  "text": "Group vote: who has brought the best snacks tonight? Winner skips their next drink.",
+  "src": "mlt_votes.json",
+  "id": "B1-06-047"
+ },
+ {
+  "round": 2,
+  "format": "Rule",
+  "text": "{player1} takes the meeting minutes for 10 cards. They can read back anything someone said. Deny saying it = drink 2.",
+  "src": "rules.json",
+  "id": "B1-06-048"
+ },
+ {
+  "round": 2,
+  "format": "Rule",
+  "text": "Promotion: {player1} is the referee until the next round. Twice, they can show someone a red card. Red card = drink 3.",
+  "src": "rules.json",
+  "id": "B1-06-049"
+ },
+ {
+  "round": 2,
+  "format": "Double or nothing",
+  "text": "{player1}, drink 2, or name who here you want beside you on a twelve-hour flight.",
+  "src": "power.json",
+  "id": "B1-06-050"
+ },
+ {
+  "round": 2,
+  "format": "Vote",
+  "text": "Group vote: who has the best taste in music here? Winner picks the music until the next round.",
+  "src": "mlt_votes.json",
+  "id": "B1-06-051"
+ },
+ {
+  "round": 2,
+  "format": "Confession",
+  "text": "{player1}, what is the sneakiest thing you ever did during a school exam? Answer or drink 2.",
+  "src": "confessions_hotseat.json",
+  "id": "B1-06-052"
+ },
+ {
+  "round": 2,
+  "format": "Categories",
+  "text": "Categories: phrases that mean someone is about to ask for a favor. {player1} starts. Freeze or repeat = drink 3.",
+  "src": "categories_group.json",
+  "id": "B1-06-054"
+ },
+ {
+  "round": 2,
+  "format": "Curse",
+  "text": "Frog curse: {player1} cannot laugh for 10 cards. They must say \"That's hilarious\" with a straight face instead. Each laugh = drink 2.",
+  "src": "curses_pairs.json",
+  "id": "B1-06-055"
+ },
+ {
+  "round": 2,
+  "format": "Give out",
+  "text": "{player1}, give out 3 sips. Each reason must start with \"Remember when...\"",
+  "src": "power.json",
+  "id": "B1-06-056"
+ },
+ {
+  "round": 2,
+  "format": "Curse",
+  "text": "Lily pad curse: {player1} says \"My lawyer advised me not to answer,\" then answers anyway, for 10 cards. Each miss = drink 2.",
+  "src": "curses_pairs.json",
+  "id": "B1-06-057"
+ },
+ {
+  "round": 2,
+  "format": "Curse",
+  "text": "Curse: {player1} speaks only in sentences of exactly five words, for 5 cards. Each miss = drink 3.",
+  "src": "curses_pairs.json",
+  "id": "B1-06-058"
+ },
+ {
+  "round": 3,
+  "format": "Hot seat",
+  "text": "Receipts hot seat: {player1} answers three questions about their worst purchases. Each skip = drink 4.",
+  "src": "confessions_hotseat.json",
+  "id": "B1-06-059"
+ },
+ {
+  "round": 3,
+  "format": "Pair",
+  "text": "Seesaw: until the end of the game, whenever {player1} drinks, {player2} gives out 3, and the other way around.",
+  "src": "curses_pairs.json",
+  "id": "B1-06-060"
+ },
+ {
+  "round": 3,
+  "format": "Pair",
+  "text": "Secret signal: {player1} and {player2} pick one. Until the end of the game, they get three flashes. Each flash = everyone else drinks 3.",
+  "src": "curses_pairs.json",
+  "id": "B1-06-062"
+ },
+ {
+  "round": 3,
+  "format": "Categories",
+  "text": "Categories: things you would do with total power over this group. {player1} starts. Freeze or repeat = drink 4.",
+  "src": "categories_group.json",
+  "id": "B1-06-063"
+ },
+ {
+  "round": 3,
+  "format": "Categories",
+  "text": "Categories: rules you would make if you ran this friend group. {player1} starts. Freeze or repeat = drink 4.",
+  "src": "categories_group.json",
+  "id": "B1-06-064"
+ },
+ {
+  "round": 3,
+  "format": "Most likely to",
+  "text": "Who is most likely to quit their job dramatically and come back Monday? Point on 3. Most points drinks 4.",
+  "src": "mlt_votes.json",
+  "id": "B1-06-065"
+ },
+ {
+  "round": 3,
+  "format": "Double or nothing",
+  "text": "{player1}, drink 3, or make {player2} drink 3, then let them ask you anything.",
+  "src": "power.json",
+  "id": "B1-06-066"
+ },
+ {
+  "round": 3,
+  "format": "Give out",
+  "text": "{player1}, give out 5 sips. Your oldest friend here can change one target.",
+  "src": "power.json",
+  "id": "B1-06-067"
+ },
+ {
+  "round": 3,
+  "format": "Rule",
+  "text": "New rule until the end of the game: when {player1} drinks, whoever sits on their right gives out 3.",
+  "src": "rules.json",
+  "id": "B1-06-068"
+ },
+ {
+  "round": 3,
+  "format": "Categories",
+  "text": "Categories: worst opening lines for a breakup text. {player1} starts. Freeze or repeat = drink 4.",
+  "src": "categories_group.json",
+  "id": "B1-06-069"
+ },
+ {
+  "round": 3,
+  "format": "Confession",
+  "text": "{player1}, what is the most someone ever paid you to do something embarrassing? Answer or drink 3.",
+  "src": "confessions_hotseat.json",
+  "id": "B1-06-070"
+ },
+ {
+  "round": 3,
+  "format": "Vote",
+  "text": "Who here would get elected mayor? Vote on 3. Winner makes a rule for 5 cards.",
+  "src": "mlt_votes.json",
+  "id": "B1-06-071"
+ },
+ {
+  "round": 3,
+  "format": "Vote",
+  "text": "Who here would win if this game had a prize? Vote on 3. Winner gives out 5.",
+  "src": "mlt_votes.json",
+  "id": "B1-06-072"
+ },
+ {
+  "round": 3,
+  "format": "Curse",
+  "text": "Gavel curse: for 10 cards, {player1} claps once before they speak. Each miss = drink 3.",
+  "src": "curses_pairs.json",
+  "id": "B1-06-073"
+ },
+ {
+  "round": 3,
+  "format": "Rule",
+  "text": "Anyone who suggests \"one more game\" must give a reason until the end of the game. No reason = drink 3.",
+  "src": "rules.json",
+  "id": "B1-06-074"
+ },
+ {
+  "round": 3,
+  "format": "Rule",
+  "text": "{player1} is the showrunner until the end of the game. Once, they can rewrite any card's penalty, up to 5. Complaining = drink 3.",
+  "src": "rules.json",
+  "id": "B1-06-075"
+ },
+ {
+  "round": 3,
+  "format": "Rule",
+  "text": "Hall monitor {player1} can send two people to the doorway for one card each, until the end of the game. Refuse = drink 4.",
+  "src": "rules.json",
+  "id": "B1-06-076"
+ },
+ {
+  "round": 3,
+  "format": "Group",
+  "text": "Everyone who has signed a group birthday card without chipping in for the gift drinks 3.",
+  "src": "categories_group.json",
+  "id": "B1-06-077"
+ },
+ {
+  "round": 3,
+  "format": "Rule",
+  "text": "Until the end of the game, {player1} holds the final say: they can double any give-out up to 5. Each use = drink 3.",
+  "src": "rules.json",
+  "id": "B1-06-078"
+ },
+ {
+  "round": 3,
+  "format": "Confession",
+  "text": "Mic confession: {player1}, what did you say into a live microphone that you regret? Tell it or drink 4.",
+  "src": "confessions_hotseat.json",
+  "id": "B1-06-079"
+ },
+ {
+  "round": 3,
+  "format": "Most likely to",
+  "text": "Who is most likely to start a government while stranded on an island? Point on 3. Most points drinks 4.",
+  "src": "mlt_votes.json",
+  "id": "B1-06-080"
+ },
+ {
+  "round": 3,
+  "format": "Give out",
+  "text": "{player1}, give out 5 sips, each with a reason you have been saving since you arrived.",
+  "src": "power.json",
+  "id": "B1-06-082"
+ },
+ {
+  "round": 3,
+  "format": "Double or nothing",
+  "text": "{player1}, drink 3, or let {player2} make one decision for you before the night ends.",
+  "src": "power.json",
+  "id": "B1-06-083"
+ },
+ {
+  "round": 3,
+  "format": "Pair",
+  "text": "The jury: until the end of the game, {player1} and {player2} decide if answers on answer-or-drink cards count. No = drink 3.",
+  "src": "curses_pairs.json",
+  "id": "B1-06-084"
+ },
+ {
+  "round": 3,
+  "format": "Vote",
+  "text": "Group vote: who has the best comeback lines? Winner gives out 4 and picks who reads the next card.",
+  "src": "mlt_votes.json",
+  "id": "B1-06-085"
+ },
+ {
+  "round": 3,
+  "format": "Double or nothing",
+  "text": "{player1}, take 5 yourself, or everyone else drinks 2 and is allowed to boo you.",
+  "src": "power.json",
+  "id": "B1-06-086"
+ },
+ {
+  "round": 3,
+  "format": "Curse",
+  "text": "Toad curse: {player1} invents their own curse until the end of the game. If the group says it is too easy, drink 4.",
+  "src": "curses_pairs.json",
+  "id": "B1-06-087"
+ },
+ {
+  "round": 3,
+  "format": "Double or nothing",
+  "text": "{player1}, drink 3, or give {player2} veto power over your next answer.",
+  "src": "power.json",
+  "id": "B1-06-088"
+ },
+ {
+  "round": 3,
+  "format": "Rule",
+  "text": "For 10 cards, every penalty can be traded for a truth: answer {player1}'s question or drink 4.",
+  "src": "rules.json",
+  "id": "B1-06-089"
+ },
+ {
+  "round": 3,
+  "format": "Double or nothing",
+  "text": "{player1}, drink 4, or name who here gets a spare key to your place, and why.",
+  "src": "power.json",
+  "id": "B1-06-090"
+ },
+ {
+  "round": 3,
+  "format": "Categories",
+  "text": "Categories: things to never admit at a 30th birthday dinner. {player1} starts. Freeze or repeat = drink 4.",
+  "src": "categories_group.json",
+  "id": "B1-06-091"
+ },
+ {
+  "round": 3,
+  "format": "Pair",
+  "text": "Vow of silence: {player1} and {player2} cannot speak to each other until the end of the game. Each slip = drink 3.",
+  "src": "curses_pairs.json",
+  "id": "B1-06-092"
+ },
+ {
+  "round": 3,
+  "format": "Group",
+  "text": "Everyone who has dated two people with the same first name drinks 3.",
+  "src": "categories_group.json",
+  "id": "B1-06-093"
+ },
+ {
+  "round": 3,
+  "format": "Confession",
+  "text": "Point to prove: {player1}, what is the most you ever spent just to win an argument? Answer or drink 4.",
+  "src": "confessions_hotseat.json",
+  "id": "B1-06-094"
+ },
+ {
+  "round": 3,
+  "format": "Pair",
+  "text": "Swap: until the end of the game, when {player1} is told to drink, {player2} drinks, and the other way around. Refuse = drink 4.",
+  "src": "curses_pairs.json",
+  "id": "B1-06-095"
+ },
+ {
+  "round": 3,
+  "format": "Most likely to",
+  "text": "Who is most likely to get elected president of their high school reunion? Point on 3. Most points drinks 3.",
+  "src": "mlt_votes.json",
+  "id": "B1-06-096"
+ },
+ {
+  "round": 1,
+  "format": "Double or nothing",
+  "text": "Your call, {player1}: drink 2, or tell the story of your worst roommate ever.",
+  "src": "power.json",
+  "id": "B1-07-002"
+ },
+ {
+  "round": 1,
+  "format": "Rule",
+  "text": "For 5 cards, every time {player1} drinks, the last person who talked to them sips 1 too.",
+  "src": "rules.json",
+  "id": "B1-07-003"
+ },
+ {
+  "round": 1,
+  "format": "Rule",
+  "text": "Yawning costs 1 sip for 10 cards. Contagious yawns count.",
+  "src": "rules.json",
+  "id": "B1-07-004"
+ },
+ {
+  "round": 1,
+  "format": "Most likely to",
+  "text": "Who is most likely to win a raffle they forgot they entered? Point on 3. Most points gives out 1.",
+  "src": "mlt_votes.json",
+  "id": "B1-07-005"
+ },
+ {
+  "round": 1,
+  "format": "Rule",
+  "text": "{player1} is the lifeguard for 10 cards. Twice, they can rescue someone from a penalty by drinking 1 for them.",
+  "src": "rules.json",
+  "id": "B1-07-006"
+ },
+ {
+  "round": 1,
+  "format": "Curse",
+  "text": "Curse: {player1} adds \"in this economy\" to the end of every sentence for 5 cards. Each miss = drink 1.",
+  "src": "curses_pairs.json",
+  "id": "B1-07-007"
+ },
+ {
+  "round": 1,
+  "format": "Most likely to",
+  "text": "Who is most likely to own five water bottles and use none? Point on 3. Most points drinks 1.",
+  "src": "mlt_votes.json",
+  "id": "B1-07-008"
+ },
+ {
+  "round": 1,
+  "format": "Group",
+  "text": "Everyone who has said \"you too\" when a waiter said \"enjoy your meal\" drinks 1.",
+  "src": "categories_group.json",
+  "id": "B1-07-009"
+ },
+ {
+  "round": 1,
+  "format": "Double or nothing",
+  "text": "{player1}, drink 1, or name the song you would be most embarrassed to have on repeat.",
+  "src": "power.json",
+  "id": "B1-07-010"
+ },
+ {
+  "round": 1,
+  "format": "Curse",
+  "text": "Curse: {player1} cannot say any number out loud for 10 cards. Each slip = drink 1.",
+  "src": "curses_pairs.json",
+  "id": "B1-07-011"
+ },
+ {
+  "round": 1,
+  "format": "Group",
+  "text": "Everyone who has practiced a food order out loud before calling a restaurant drinks 1.",
+  "src": "categories_group.json",
+  "id": "B1-07-012"
+ },
+ {
+  "round": 1,
+  "format": "Curse",
+  "text": "{player1} is cursed for 5 cards: raise your hand and wait to be called on before you speak. Each miss = drink 1.",
+  "src": "curses_pairs.json",
+  "id": "B1-07-013"
+ },
+ {
+  "round": 1,
+  "format": "Confession",
+  "text": "{player1}, whose name did you get wrong for way too long? Tell it or drink 1.",
+  "src": "confessions_hotseat.json",
+  "id": "B1-07-014"
+ },
+ {
+  "round": 1,
+  "format": "Most likely to",
+  "text": "Who is most likely to set nine alarms and sleep through every one? Point on 3. Most points drinks 2.",
+  "src": "mlt_votes.json",
+  "id": "B1-07-016"
+ },
+ {
+  "round": 1,
+  "format": "Hot seat",
+  "text": "{player1} is in the hot seat. Questions only about their guilty pleasures. Each skip = drink 2.",
+  "src": "confessions_hotseat.json",
+  "id": "B1-07-017"
+ },
+ {
+  "round": 1,
+  "format": "Would you rather",
+  "text": "Would you rather sneeze every time you lie or hiccup every time you flirt? Minority drinks 2.",
+  "src": "categories_group.json",
+  "id": "B1-07-018"
+ },
+ {
+  "round": 1,
+  "format": "Give out",
+  "text": "{player1}, give 2 sips to whoever arrived last tonight.",
+  "src": "power.json",
+  "id": "B1-07-019"
+ },
+ {
+  "round": 1,
+  "format": "Would you rather",
+  "text": "Would you rather eat only airport food or only gas station food for a month? Minority drinks 2.",
+  "src": "categories_group.json",
+  "id": "B1-07-020"
+ },
+ {
+  "round": 1,
+  "format": "Confession",
+  "text": "Checkout story: {player1}, what is the most awkward thing you ever said to a cashier? Answer or drink 1.",
+  "src": "confessions_hotseat.json",
+  "id": "B1-07-021"
+ },
+ {
+  "round": 1,
+  "format": "Double or nothing",
+  "text": "{player1}, drink 2, or tell the story of the worst gift you ever pretended to love.",
+  "src": "power.json",
+  "id": "B1-07-022"
+ },
+ {
+  "round": 1,
+  "format": "Vote",
+  "text": "Who here would win a karaoke contest? Vote on 3. Winner picks the music for 10 cards.",
+  "src": "mlt_votes.json",
+  "id": "B1-07-023"
+ },
+ {
+  "round": 1,
+  "format": "Most likely to",
+  "text": "Who is most likely to argue with a smart speaker out loud? Point on 3. Most points drinks 1.",
+  "src": "mlt_votes.json",
+  "id": "B1-07-024"
+ },
+ {
+  "round": 1,
+  "format": "Pair",
+  "text": "{player1} and {player2} pick a secret code word for 10 cards. When one says it, the other drinks 1.",
+  "src": "curses_pairs.json",
+  "id": "B1-07-025"
+ },
+ {
+  "round": 1,
+  "format": "Hot seat",
+  "text": "This or that: the group asks {player1} five either-or questions. Each hesitation or skip = drink 1.",
+  "src": "confessions_hotseat.json",
+  "id": "B1-07-026"
+ },
+ {
+  "round": 1,
+  "format": "Confession",
+  "text": "Collector confession: {player1}, what is the strangest thing you collected as a kid? Answer or drink 1.",
+  "src": "confessions_hotseat.json",
+  "id": "B1-07-027"
+ },
+ {
+  "round": 1,
+  "format": "Hot seat",
+  "text": "{player2} gets three questions for {player1} about their first job. Each skip = drink 2.",
+  "src": "confessions_hotseat.json",
+  "id": "B1-07-028"
+ },
+ {
+  "round": 1,
+  "format": "Confession",
+  "text": "{player1}, what is the most embarrassing thing you did at a concert? Answer or drink 2.",
+  "src": "confessions_hotseat.json",
+  "id": "B1-07-029"
+ },
+ {
+  "round": 1,
+  "format": "Confession",
+  "text": "{player1}, where is the dumbest place you ever got lost on a trip? Answer or drink 2.",
+  "src": "confessions_hotseat.json",
+  "id": "B1-07-030"
+ },
+ {
+  "round": 1,
+  "format": "Confession",
+  "text": "{player1}, tell the story of your worst moment in youth sports. Tell it or drink 2.",
+  "src": "confessions_hotseat.json",
+  "id": "B1-07-032"
+ },
+ {
+  "round": 1,
+  "format": "Hot seat",
+  "text": "{player1}, answer one question about your hometown from each player. Each skip = drink 1.",
+  "src": "confessions_hotseat.json",
+  "id": "B1-07-033"
+ },
+ {
+  "round": 1,
+  "format": "Rule",
+  "text": "Until the next round, the reader picks who reads next. Nobody reads twice until everyone has. Break it = drink 1.",
+  "src": "rules.json",
+  "id": "B1-07-034"
+ },
+ {
+  "round": 1,
+  "format": "Most likely to",
+  "text": "Who here would leave without saying bye and text \"home!\" later? Point on 3. Most points drinks 2.",
+  "src": "mlt_votes.json",
+  "id": "B1-07-035"
+ },
+ {
+  "round": 1,
+  "format": "Vote",
+  "text": "Who here has the strongest opinions about coffee? Vote on 3. Winner drinks 1.",
+  "src": "mlt_votes.json",
+  "id": "B1-07-036"
+ },
+ {
+  "round": 1,
+  "format": "Pair",
+  "text": "Roommates: {player1} and {player2} split every penalty for 10 cards, rounding up. Each argument over the math = both drink 1.",
+  "src": "curses_pairs.json",
+  "id": "B1-07-037"
+ },
+ {
+  "round": 1,
+  "format": "Categories",
+  "text": "Categories: Halloween costumes that need a long explanation. {player1} starts. Freeze or repeat = drink 2.",
+  "src": "categories_group.json",
+  "id": "B1-07-039"
+ },
+ {
+  "round": 1,
+  "format": "Pair",
+  "text": "For 10 cards, {player1} hands their drink to {player2} to hold. Say \"please\" to get it back. Forget = drink 1.",
+  "src": "curses_pairs.json",
+  "id": "B1-07-040"
+ },
+ {
+  "round": 1,
+  "format": "Confession",
+  "text": "{player1}, what did the most passive-aggressive note you ever left say? Quote it or drink 2.",
+  "src": "confessions_hotseat.json",
+  "id": "B1-07-041"
+ },
+ {
+  "round": 1,
+  "format": "Curse",
+  "text": "Toad curse: {player1} starts every sentence with \"Not to brag, but\" for 10 cards. Each miss = drink 1.",
+  "src": "curses_pairs.json",
+  "id": "B1-07-042"
+ },
+ {
+  "round": 2,
+  "format": "Ranking",
+  "text": "{player1}, rank everyone by who would get you out of an escape room fastest. Last place drinks 2.",
+  "src": "power.json",
+  "id": "B1-07-043"
+ },
+ {
+  "round": 2,
+  "format": "Double or nothing",
+  "text": "{player1}, pick one: drink 3, or give {player2} full control of the music for 10 cards.",
+  "src": "power.json",
+  "id": "B1-07-044"
+ },
+ {
+  "round": 2,
+  "format": "Confession",
+  "text": "{player1}, tell the story of the worst bill split you ever survived. Tell it or drink 2.",
+  "src": "confessions_hotseat.json",
+  "id": "B1-07-045"
+ },
+ {
+  "round": 2,
+  "format": "Pair",
+  "text": "{player1} and {player2} are twins until the next round. On every vote, they point at the same person. Mismatch = both drink 2.",
+  "src": "curses_pairs.json",
+  "id": "B1-07-046"
+ },
+ {
+  "round": 2,
+  "format": "Rule",
+  "text": "Side conversations are banned for 10 cards. Two people chatting during a card both drink 2.",
+  "src": "rules.json",
+  "id": "B1-07-047"
+ },
+ {
+  "round": 2,
+  "format": "Categories",
+  "text": "Categories: fictional characters you would trust to babysit. {player1} starts. Freeze or repeat = drink 2.",
+  "src": "categories_group.json",
+  "id": "B1-07-048"
+ },
+ {
+  "round": 2,
+  "format": "Double or nothing",
+  "text": "{player1}, drink 2, or name the player you would pick as your partner on a game show.",
+  "src": "power.json",
+  "id": "B1-07-049"
+ },
+ {
+  "round": 2,
+  "format": "Curse",
+  "text": "Curse: {player1} says \"Hear me out\" before every opinion, for 10 cards. Each miss = drink 2.",
+  "src": "curses_pairs.json",
+  "id": "B1-07-050"
+ },
+ {
+  "round": 2,
+  "format": "Rule",
+  "text": "Pass the gavel (any object) for 10 cards. The holder settles the next argument, then passes it left. Overrule the holder = drink 2.",
+  "src": "rules.json",
+  "id": "B1-07-051"
+ },
+ {
+  "round": 2,
+  "format": "Most likely to",
+  "text": "Who is most likely to adopt a pet on a random Tuesday? Point on 3. Most points drinks 3.",
+  "src": "mlt_votes.json",
+  "id": "B1-07-052"
+ },
+ {
+  "round": 2,
+  "format": "Most likely to",
+  "text": "Who is most likely to return from vacation with a new personality? Point on 3. Most points drinks 3.",
+  "src": "mlt_votes.json",
+  "id": "B1-07-053"
+ },
+ {
+  "round": 2,
+  "format": "Rule",
+  "text": "Until the next round, anyone who gives out sips must split them between at least two people. One target = drink 2.",
+  "src": "rules.json",
+  "id": "B1-07-054"
+ },
+ {
+  "round": 2,
+  "format": "Give out",
+  "text": "{player1}, give 3 sips to whoever has said \"honestly\" the most tonight.",
+  "src": "power.json",
+  "id": "B1-07-055"
+ },
+ {
+  "round": 2,
+  "format": "Pair",
+  "text": "Frenemies: until the next round, {player1} and {player2} start every sentence to each other with \"No offense, but.\" Each miss = drink 2.",
+  "src": "curses_pairs.json",
+  "id": "B1-07-056"
+ },
+ {
+  "round": 2,
+  "format": "Curse",
+  "text": "Curse: {player1} spells out the last word of every sentence for 5 cards. Each miss = drink 3.",
+  "src": "curses_pairs.json",
+  "id": "B1-07-057"
+ },
+ {
+  "round": 2,
+  "format": "Double or nothing",
+  "text": "{player1}, either drink 2 or name the player you would want as your podcast co-host.",
+  "src": "power.json",
+  "id": "B1-07-058"
+ },
+ {
+  "round": 2,
+  "format": "Most likely to",
+  "text": "Who is most likely to get roped into a stranger's family photo? Point on 3. Most points drinks 2.",
+  "src": "mlt_votes.json",
+  "id": "B1-07-059"
+ },
+ {
+  "round": 2,
+  "format": "Confession",
+  "text": "{player1}, what is the worst thing you ever said on a first date? Answer or drink 2.",
+  "src": "confessions_hotseat.json",
+  "id": "B1-07-060"
+ },
+ {
+  "round": 2,
+  "format": "Ranking",
+  "text": "{player1}, rank the group by who would make the best alibi. Last place drinks 3.",
+  "src": "power.json",
+  "id": "B1-07-061"
+ },
+ {
+  "round": 2,
+  "format": "Rule",
+  "text": "\"Bro,\" \"dude,\" and \"girl\" are banned until the next round. Each slip = drink 2.",
+  "src": "rules.json",
+  "id": "B1-07-062"
+ },
+ {
+  "round": 2,
+  "format": "Pair",
+  "text": "{player1} and {player2} are freshly divorced until the next round. They only talk to each other through {player3}. Each slip = drink 2.",
+  "src": "curses_pairs.json",
+  "id": "B1-07-063"
+ },
+ {
+  "round": 2,
+  "format": "Categories",
+  "text": "Categories: jobs {player1} would get fired from on day one. {player2} starts. Freeze or repeat = drink 3.",
+  "src": "categories_group.json",
+  "id": "B1-07-064"
+ },
+ {
+  "round": 2,
+  "format": "Most likely to",
+  "text": "Who here would be the friend everyone calls in a real emergency? Point on 3. Most points gives out 3.",
+  "src": "mlt_votes.json",
+  "id": "B1-07-065"
+ },
+ {
+  "round": 2,
+  "format": "Most likely to",
+  "text": "Who is most likely to make a pros-and-cons spreadsheet about a second date? Point on 3. Most points drinks 3.",
+  "src": "mlt_votes.json",
+  "id": "B1-07-066"
+ },
+ {
+  "round": 2,
+  "format": "Rule",
+  "text": "{player1} gets the mic (any object) for 10 cards. Only the mic holder can argue about a vote. Talk out of turn = drink 2.",
+  "src": "rules.json",
+  "id": "B1-07-067"
+ },
+ {
+  "round": 2,
+  "format": "Double or nothing",
+  "text": "{player1}, drink 2, or name the player whose taste in music you have quietly copied.",
+  "src": "power.json",
+  "id": "B1-07-068"
+ },
+ {
+  "round": 3,
+  "format": "Curse",
+  "text": "Curse: {player1} says \"I regret nothing\" after every sip until the end of the game. Each miss = drink 3.",
+  "src": "curses_pairs.json",
+  "id": "B1-07-069"
+ },
+ {
+  "round": 3,
+  "format": "Rule",
+  "text": "{player1} is the reunion host until the end of the game. Before each vote, they ask one follow-up question. Dodge it = drink 3.",
+  "src": "rules.json",
+  "id": "B1-07-070"
+ },
+ {
+  "round": 3,
+  "format": "Curse",
+  "text": "Curse: {player1} must say \"Love that for me\" whenever they get a penalty, until the end of the game. Each miss = drink 3.",
+  "src": "curses_pairs.json",
+  "id": "B1-07-072"
+ },
+ {
+  "round": 3,
+  "format": "Rule",
+  "text": "House rule until the end of the game: anyone who forgets an active rule when asked drinks 3.",
+  "src": "rules.json",
+  "id": "B1-07-074"
+ },
+ {
+  "round": 3,
+  "format": "Vote",
+  "text": "Vote on 3: who had the worst luck tonight? Winner gives out 4 as a comeback.",
+  "src": "mlt_votes.json",
+  "id": "B1-07-075"
+ },
+ {
+  "round": 3,
+  "format": "Vote",
+  "text": "Vote on 3: who should be this group's lawyer? Winner can cancel one penalty until the end of the game.",
+  "src": "mlt_votes.json",
+  "id": "B1-07-076"
+ },
+ {
+  "round": 3,
+  "format": "Rule",
+  "text": "Scorekeeper {player1} names a winner after every card until the end of the game. The winner gives out 3.",
+  "src": "rules.json",
+  "id": "B1-07-077"
+ },
+ {
+  "round": 3,
+  "format": "Confession",
+  "text": "{player1}, tell the story of the worst money decision you ever made. Tell it or drink 5.",
+  "src": "confessions_hotseat.json",
+  "id": "B1-07-078"
+ },
+ {
+  "round": 3,
+  "format": "Rule",
+  "text": "Oracle {player1} predicts every vote winner until the end of the game. Wrong = drink 3. Right = give out 3.",
+  "src": "rules.json",
+  "id": "B1-07-079"
+ },
+ {
+  "round": 3,
+  "format": "Vote",
+  "text": "Vote on 3: who would win hide-and-seek? Winner skips the next card's penalty.",
+  "src": "mlt_votes.json",
+  "id": "B1-07-080"
+ },
+ {
+  "round": 3,
+  "format": "Rule",
+  "text": "{player1} becomes the auditor until the end of the game. They can demand anyone recount their sips. Any mistake = drink 3.",
+  "src": "rules.json",
+  "id": "B1-07-081"
+ },
+ {
+  "round": 3,
+  "format": "Curse",
+  "text": "Honesty curse: {player1} cannot pick \"drink\" on any answer-or-drink card until the end of the game. Refuse = drink 5.",
+  "src": "curses_pairs.json",
+  "id": "B1-07-082"
+ },
+ {
+  "round": 3,
+  "format": "Pair",
+  "text": "Loan shark: {player1} skips one penalty now but owes {player2} 5 sips, collected whenever {player2} says, until the end of the game.",
+  "src": "curses_pairs.json",
+  "id": "B1-07-083"
+ },
+ {
+  "round": 3,
+  "format": "Rule",
+  "text": "Nobody says \"drunk\" until the end of the game. Say \"emotionally available\" instead. Each slip = drink 3.",
+  "src": "rules.json",
+  "id": "B1-07-084"
+ },
+ {
+  "round": 3,
+  "format": "Double or nothing",
+  "text": "{player1}, drink 4 alone, or drink 2 and pick someone else to drink 4.",
+  "src": "power.json",
+  "id": "B1-07-085"
+ },
+ {
+  "round": 3,
+  "format": "Categories",
+  "text": "Categories: famous fictional bosses you would hate to work for. {player1} starts. Freeze or repeat = drink 3.",
+  "src": "categories_group.json",
+  "id": "B1-07-086"
+ },
+ {
+  "round": 3,
+  "format": "Rule",
+  "text": "Skips are for sale until the end of the game: drink 3 now to skip any one question later.",
+  "src": "rules.json",
+  "id": "B1-07-087"
+ },
+ {
+  "round": 3,
+  "format": "Most likely to",
+  "text": "Who is most likely to win the lottery and actually share it? Point on 3. Most points gives out 5.",
+  "src": "mlt_votes.json",
+  "id": "B1-07-088"
+ },
+ {
+  "round": 3,
+  "format": "Categories",
+  "text": "Categories: worst things to hear from the pilot mid-flight. {player1} starts. Freeze or repeat = drink 4.",
+  "src": "categories_group.json",
+  "id": "B1-07-089"
+ },
+ {
+  "round": 3,
+  "format": "Hot seat",
+  "text": "Sudden death: {player1} answers the group's questions until they skip one. That skip = drink 4.",
+  "src": "confessions_hotseat.json",
+  "id": "B1-07-090"
+ },
+ {
+  "round": 3,
+  "format": "Categories",
+  "text": "Categories: things your parents said to make you behave. {player1} starts. Freeze or repeat = drink 3.",
+  "src": "categories_group.json",
+  "id": "B1-07-091"
+ },
+ {
+  "round": 3,
+  "format": "Give out",
+  "text": "{player1}, give out 5 sips. Anyone who complains takes 1 more.",
+  "src": "power.json",
+  "id": "B1-07-092"
+ },
+ {
+  "round": 3,
+  "format": "Vote",
+  "text": "Who here would make the best movie villain? Vote on 3. Winner drinks 3 and gives out 3.",
+  "src": "mlt_votes.json",
+  "id": "B1-07-093"
+ },
+ {
+  "round": 3,
+  "format": "Confession",
+  "text": "{player1}, tell us the meanest thing you ever said to a customer service rep. Tell it or drink 4.",
+  "src": "confessions_hotseat.json",
+  "id": "B1-07-094"
+ },
+ {
+  "round": 3,
+  "format": "Rule",
+  "text": "{player1} becomes sheriff until the end of the game and picks a deputy now. Either one catches a rule-breaker = that player drinks 4.",
+  "src": "rules.json",
+  "id": "B1-07-095"
+ },
+ {
+  "round": 1,
+  "format": "Pair",
+  "text": "{player1} and {player2} swap names for 10 cards. Anyone who uses their real names drinks 1.",
+  "src": "curses_pairs.json",
+  "id": "B1-08-002"
+ },
+ {
+  "round": 1,
+  "format": "Rule",
+  "text": "Every \"fun fact\" must actually be fun for 10 cards. The group can veto one. Vetoed = drink 1.",
+  "src": "rules.json",
+  "id": "B1-08-003"
+ },
+ {
+  "round": 1,
+  "format": "Ranking",
+  "text": "{player1}, rank everyone by who would get famous by accident first. First place drinks 2.",
+  "src": "power.json",
+  "id": "B1-08-004"
+ },
+ {
+  "round": 1,
+  "format": "Rule",
+  "text": "Every time {player1} laughs for 10 cards, {player2} drinks 1.",
+  "src": "rules.json",
+  "id": "B1-08-005"
+ },
+ {
+  "round": 1,
+  "format": "Categories",
+  "text": "Categories: movie villains who honestly had a point. {player1} starts. Freeze or repeat = drink 2.",
+  "src": "categories_group.json",
+  "id": "B1-08-006"
+ },
+ {
+  "round": 1,
+  "format": "Confession",
+  "text": "{player1}, describe the worst meal you ever cooked for guests. Answer or drink 1.",
+  "src": "confessions_hotseat.json",
+  "id": "B1-08-007"
+ },
+ {
+  "round": 1,
+  "format": "Confession",
+  "text": "{player1}, describe the worst outfit you ever wore with full confidence. Answer or drink 2.",
+  "src": "confessions_hotseat.json",
+  "id": "B1-08-008"
+ },
+ {
+  "round": 1,
+  "format": "Rule",
+  "text": "{player1} is tonight's guest of honor for 10 cards. Every toast must mention them. Forget = 1 sip.",
+  "src": "rules.json",
+  "id": "B1-08-009"
+ },
+ {
+  "round": 1,
+  "format": "Vote",
+  "text": "Group vote: who would win a cooking competition? Winner gives out 2.",
+  "src": "mlt_votes.json",
+  "id": "B1-08-010"
+ },
+ {
+  "round": 1,
+  "format": "Rule",
+  "text": "{player1} becomes the fact-checker for 10 cards. They can say \"source?\" after any claim. No source = drink 1.",
+  "src": "rules.json",
+  "id": "B1-08-011"
+ },
+ {
+  "round": 1,
+  "format": "Rule",
+  "text": "Every story starts with \"So, funny story\" for 10 cards. Each miss = 1 sip.",
+  "src": "rules.json",
+  "id": "B1-08-012"
+ },
+ {
+  "round": 1,
+  "format": "Most likely to",
+  "text": "Who is most likely to get a free upgrade purely from charm? Point on 3. Most points gives out 2.",
+  "src": "mlt_votes.json",
+  "id": "B1-08-013"
+ },
+ {
+  "round": 1,
+  "format": "Rule",
+  "text": "For 10 cards, when anyone says \"wait,\" the whole table freezes. Last to freeze drinks 1.",
+  "src": "rules.json",
+  "id": "B1-08-014"
+ },
+ {
+  "round": 1,
+  "format": "Confession",
+  "text": "Moving day: {player1}, what is the weirdest thing you lost in a move? Answer or drink 1.",
+  "src": "confessions_hotseat.json",
+  "id": "B1-08-015"
+ },
+ {
+  "round": 1,
+  "format": "Curse",
+  "text": "For 10 cards, every sentence {player1} says is a \"Fun fact:\" even the opinions. Each miss = drink 1.",
+  "src": "curses_pairs.json",
+  "id": "B1-08-016"
+ },
+ {
+  "round": 1,
+  "format": "Rule",
+  "text": "Coaster rule for 10 cards: any drink set down without a coaster or napkin costs 1 sip.",
+  "src": "rules.json",
+  "id": "B1-08-017"
+ },
+ {
+  "round": 1,
+  "format": "Curse",
+  "text": "Curse: {player1} answers every yes-or-no question with a percentage (\"70% yes\") for 10 cards. Each miss = drink 1.",
+  "src": "curses_pairs.json",
+  "id": "B1-08-018"
+ },
+ {
+  "round": 1,
+  "format": "Vote",
+  "text": "Who here would have the best time at a theme park alone? Vote on 3. Winner gives out 1.",
+  "src": "mlt_votes.json",
+  "id": "B1-08-019"
+ },
+ {
+  "round": 1,
+  "format": "Categories",
+  "text": "Categories: things a landlord says to avoid fixing anything. {player1} starts. Freeze or repeat = drink 2.",
+  "src": "categories_group.json",
+  "id": "B1-08-020"
+ },
+ {
+  "round": 1,
+  "format": "Curse",
+  "text": "Lily pad curse: {player1}'s drink is now their \"emotional support beverage.\" Call it that for 10 cards. Each slip = drink 1.",
+  "src": "curses_pairs.json",
+  "id": "B1-08-021"
+ },
+ {
+  "round": 1,
+  "format": "Double or nothing",
+  "text": "{player1}, drink 1, or tell us which childhood rule you still secretly follow.",
+  "src": "power.json",
+  "id": "B1-08-022"
+ },
+ {
+  "round": 1,
+  "format": "Vote",
+  "text": "Who here is best dressed tonight? Vote on 3. Winner gives out 2.",
+  "src": "mlt_votes.json",
+  "id": "B1-08-023"
+ },
+ {
+  "round": 1,
+  "format": "Confession",
+  "text": "{player1}, what went wrong at your school play or recital? Tell it or drink 2.",
+  "src": "confessions_hotseat.json",
+  "id": "B1-08-024"
+ },
+ {
+  "round": 1,
+  "format": "Hot seat",
+  "text": "{player1} picks a topic. Everyone asks them one question about it. Each skip = drink 2.",
+  "src": "confessions_hotseat.json",
+  "id": "B1-08-025"
+ },
+ {
+  "round": 1,
+  "format": "Group",
+  "text": "Everyone with a closet at home that nobody is allowed to open drinks 1.",
+  "src": "categories_group.json",
+  "id": "B1-08-026"
+ },
+ {
+  "round": 1,
+  "format": "Vote",
+  "text": "Vote on 3: who still has their middle school email? Winner drinks 2.",
+  "src": "mlt_votes.json",
+  "id": "B1-08-027"
+ },
+ {
+  "round": 1,
+  "format": "Double or nothing",
+  "text": "{player1}, drink 2, or tell us the strangest thing you ever bought at an airport.",
+  "src": "power.json",
+  "id": "B1-08-028"
+ },
+ {
+  "round": 1,
+  "format": "Curse",
+  "text": "Lily pad curse: {player1} only answers to \"Tadpole\" for 10 cards. Answer to your real name = drink 1.",
+  "src": "curses_pairs.json",
+  "id": "B1-08-029"
+ },
+ {
+  "round": 1,
+  "format": "Double or nothing",
+  "text": "{player1}, pick one: drink 2, or tell us what you spent your first real paycheck on.",
+  "src": "power.json",
+  "id": "B1-08-030"
+ },
+ {
+  "round": 1,
+  "format": "Vote",
+  "text": "Who here has the most screenshots saved right now? Vote on 3. Winner drinks 1.",
+  "src": "mlt_votes.json",
+  "id": "B1-08-031"
+ },
+ {
+  "round": 1,
+  "format": "Rule",
+  "text": "Matching rule for 10 cards: when {player1} drinks, everyone wearing their shirt color drinks 1.",
+  "src": "rules.json",
+  "id": "B1-08-032"
+ },
+ {
+  "round": 1,
+  "format": "Most likely to",
+  "text": "Who is most likely to keep a gift receipt for three years? Point on 3. Most points drinks 1.",
+  "src": "mlt_votes.json",
+  "id": "B1-08-033"
+ },
+ {
+  "round": 1,
+  "format": "Vote",
+  "text": "Group vote: who would get the most out of a free museum day? Winner gives out 1.",
+  "src": "mlt_votes.json",
+  "id": "B1-08-034"
+ },
+ {
+  "round": 2,
+  "format": "Confession",
+  "text": "Game night confession: {player1}, what is the most competitive thing you ever did at board games? Answer or drink 2.",
+  "src": "confessions_hotseat.json",
+  "id": "B1-08-036"
+ },
+ {
+  "round": 2,
+  "format": "Give out",
+  "text": "{player1}, give out 4 sips. Every player who gets one owes you a compliment.",
+  "src": "power.json",
+  "id": "B1-08-037"
+ },
+ {
+  "round": 2,
+  "format": "Group",
+  "text": "Everyone who has hidden in their car for ten minutes before going inside somewhere drinks 2.",
+  "src": "categories_group.json",
+  "id": "B1-08-038"
+ },
+ {
+  "round": 2,
+  "format": "Most likely to",
+  "text": "Who is most likely to return from two weeks abroad with an accent? Point on 3. Most points drinks 2.",
+  "src": "mlt_votes.json",
+  "id": "B1-08-039"
+ },
+ {
+  "round": 2,
+  "format": "Most likely to",
+  "text": "Who is most likely to turn a yes-or-no question into a TED talk? Point on 3. Most points drinks 2.",
+  "src": "mlt_votes.json",
+  "id": "B1-08-040"
+ },
+ {
+  "round": 2,
+  "format": "Most likely to",
+  "text": "Who is most likely to become the godparent of everyone's kids? Point on 3. Most points gives out 3.",
+  "src": "mlt_votes.json",
+  "id": "B1-08-041"
+ },
+ {
+  "round": 2,
+  "format": "Confession",
+  "text": "{player1}, what did you borrow and return in worse shape without saying anything? Answer or drink 3.",
+  "src": "confessions_hotseat.json",
+  "id": "B1-08-042"
+ },
+ {
+  "round": 2,
+  "format": "Rule",
+  "text": "Whispering is banned for 10 cards. Alliances are public now. Caught whispering = drink 2.",
+  "src": "rules.json",
+  "id": "B1-08-043"
+ },
+ {
+  "round": 2,
+  "format": "Most likely to",
+  "text": "Who is most likely to bring a charcuterie board to a casual hang? Point on 3. Most points drinks 2.",
+  "src": "mlt_votes.json",
+  "id": "B1-08-044"
+ },
+ {
+  "round": 2,
+  "format": "Confession",
+  "text": "Roommate files: {player1}, what was your worst fight with a roommate about? Tell it or drink 3.",
+  "src": "confessions_hotseat.json",
+  "id": "B1-08-045"
+ },
+ {
+  "round": 2,
+  "format": "Curse",
+  "text": "Meeting curse: for 10 cards, {player1} kicks off every sentence with \"Building on that,\" Each miss = drink 2.",
+  "src": "curses_pairs.json",
+  "id": "B1-08-046"
+ },
+ {
+  "round": 2,
+  "format": "Double or nothing",
+  "text": "{player1}, pick one: drink 3, or tell us the moment you knew {player2} was your kind of person.",
+  "src": "power.json",
+  "id": "B1-08-047"
+ },
+ {
+  "round": 2,
+  "format": "Rule",
+  "text": "Whoever loses a vote thanks the voters by name for 10 cards. Forget = drink 2.",
+  "src": "rules.json",
+  "id": "B1-08-048"
+ },
+ {
+  "round": 2,
+  "format": "Give out",
+  "text": "{player1}, give out 3 sips to anyone who borrowed something from you and never gave it back.",
+  "src": "power.json",
+  "id": "B1-08-049"
+ },
+ {
+  "round": 2,
+  "format": "Would you rather",
+  "text": "Would you rather always arrive first or always be the one who books the table? Minority drinks 2.",
+  "src": "categories_group.json",
+  "id": "B1-08-050"
+ },
+ {
+  "round": 2,
+  "format": "Categories",
+  "text": "Categories: things someone here borrowed and never gave back. {player1} starts. Freeze or repeat = drink 3.",
+  "src": "categories_group.json",
+  "id": "B1-08-051"
+ },
+ {
+  "round": 2,
+  "format": "Pair",
+  "text": "{player1}, pick a heckler. For 10 cards, they say \"Boo\" after each of your answers. Talk back = drink 2.",
+  "src": "curses_pairs.json",
+  "id": "B1-08-052"
+ },
+ {
+  "round": 2,
+  "format": "Double or nothing",
+  "text": "{player1}, drink 2, or say who here wins best dressed tonight, and defend your pick.",
+  "src": "power.json",
+  "id": "B1-08-053"
+ },
+ {
+  "round": 2,
+  "format": "Pair",
+  "text": "Debate partners for 10 cards: {player1} and {player2} must disagree with everything the other says. Each agreement = drink 2.",
+  "src": "curses_pairs.json",
+  "id": "B1-08-054"
+ },
+ {
+  "round": 2,
+  "format": "Give out",
+  "text": "{player1}, give 1 sip each to the three best-dressed players tonight.",
+  "src": "power.json",
+  "id": "B1-08-055"
+ },
+ {
+  "round": 2,
+  "format": "Most likely to",
+  "text": "Who is most likely to win an argument they were completely wrong about? Point on 3. Most points drinks 3.",
+  "src": "mlt_votes.json",
+  "id": "B1-08-056"
+ },
+ {
+  "round": 2,
+  "format": "Categories",
+  "text": "Categories: topics to avoid when meeting a partner's parents. {player1} starts. Freeze or repeat = drink 3.",
+  "src": "categories_group.json",
+  "id": "B1-08-057"
+ },
+ {
+  "round": 2,
+  "format": "Vote",
+  "text": "Who here would get the most roses on a dating show? Vote on 3. Winner gives out 3.",
+  "src": "mlt_votes.json",
+  "id": "B1-08-058"
+ },
+ {
+  "round": 2,
+  "format": "Rule",
+  "text": "{player1} is {player2}'s bodyguard for 10 cards. Every sip given out to {player2} goes to the bodyguard instead.",
+  "src": "rules.json",
+  "id": "B1-08-059"
+ },
+ {
+  "round": 2,
+  "format": "Categories",
+  "text": "Categories: dishes that get you uninvited from a potluck. {player1} starts. Freeze or repeat = drink 2.",
+  "src": "categories_group.json",
+  "id": "B1-08-060"
+ },
+ {
+  "round": 2,
+  "format": "Hot seat",
+  "text": "Two truths: {player1} answers three group questions and lies once. Guess wrong, group drinks 2. Guess right, {player1} drinks 3.",
+  "src": "confessions_hotseat.json",
+  "id": "B1-08-061"
+ },
+ {
+  "round": 2,
+  "format": "Most likely to",
+  "text": "Who is most likely to answer a year-old email like nothing happened? Point on 3. Most points drinks 2.",
+  "src": "mlt_votes.json",
+  "id": "B1-08-062"
+ },
+ {
+  "round": 2,
+  "format": "Curse",
+  "text": "Curse: {player1} gives a one-word mood forecast (\"sunny,\" \"storms\") before every sip, for 10 cards. Each miss = drink 2.",
+  "src": "curses_pairs.json",
+  "id": "B1-08-063"
+ },
+ {
+  "round": 2,
+  "format": "Categories",
+  "text": "Categories: songs that clear a dance floor in ten seconds. {player1} starts. Freeze or repeat = drink 3.",
+  "src": "categories_group.json",
+  "id": "B1-08-064"
+ },
+ {
+  "round": 2,
+  "format": "Double or nothing",
+  "text": "{player1}, drink 2, or tell us the last thing you asked another player here to help with.",
+  "src": "power.json",
+  "id": "B1-08-065"
+ },
+ {
+  "round": 3,
+  "format": "Pair",
+  "text": "Butler service: until the end of the game, {player1} gets {player2} to fetch every refill. Refuse = drink 4.",
+  "src": "curses_pairs.json",
+  "id": "B1-08-066"
+ },
+ {
+  "round": 3,
+  "format": "Confession",
+  "text": "Spoiler confession: {player1}, what is the biggest surprise you ever ruined by accident? Answer or drink 4.",
+  "src": "confessions_hotseat.json",
+  "id": "B1-08-067"
+ },
+ {
+  "round": 3,
+  "format": "Curse",
+  "text": "Curse: {player1} cannot talk with their hands until the end of the game. Each gesture = drink 3.",
+  "src": "curses_pairs.json",
+  "id": "B1-08-068"
+ },
+ {
+  "round": 3,
+  "format": "Rule",
+  "text": "{player1}, {player2}, and {player3} are one team until the end of the game. When any of them loses, all three drink 3.",
+  "src": "rules.json",
+  "id": "B1-08-069"
+ },
+ {
+  "round": 3,
+  "format": "Hot seat",
+  "text": "Press conference: {player1} takes one question from each player. Each \"no comment\" = drink 3.",
+  "src": "confessions_hotseat.json",
+  "id": "B1-08-070"
+ },
+ {
+  "round": 3,
+  "format": "Give out",
+  "text": "{player1}, give out 5 sips to the players you think are winning tonight.",
+  "src": "power.json",
+  "id": "B1-08-072"
+ },
+ {
+  "round": 3,
+  "format": "Hot seat",
+  "text": "No limits: everyone asks {player1} one question about anything. Each skip = drink 5.",
+  "src": "confessions_hotseat.json",
+  "id": "B1-08-073"
+ },
+ {
+  "round": 3,
+  "format": "Curse",
+  "text": "Toad curse: {player1} says \"Thank you for this opportunity\" before every sip until the end of the game. Each miss = drink 3.",
+  "src": "curses_pairs.json",
+  "id": "B1-08-074"
+ },
+ {
+  "round": 3,
+  "format": "Categories",
+  "text": "Categories: plot twists for a documentary about this group. {player1} starts. Freeze or repeat = drink 4.",
+  "src": "categories_group.json",
+  "id": "B1-08-075"
+ },
+ {
+  "round": 3,
+  "format": "Rule",
+  "text": "{player1} takes the villain edit until the end of the game. Every time they drink, they also give out 3.",
+  "src": "rules.json",
+  "id": "B1-08-076"
+ },
+ {
+  "round": 3,
+  "format": "Most likely to",
+  "text": "Who is most likely to get engaged after a two-week romance? Point on 3. Most points drinks 4.",
+  "src": "mlt_votes.json",
+  "id": "B1-08-077"
+ },
+ {
+  "round": 3,
+  "format": "Would you rather",
+  "text": "Would you rather say yes to every invitation for a year or no to every one? Minority drinks 4.",
+  "src": "categories_group.json",
+  "id": "B1-08-078"
+ },
+ {
+  "round": 3,
+  "format": "Rule",
+  "text": "{player1} is the notary until the end of the game. Any claim they stamp \"notarized\" becomes fact. Dispute it = drink 3.",
+  "src": "rules.json",
+  "id": "B1-08-079"
+ },
+ {
+  "round": 3,
+  "format": "Confession",
+  "text": "Wedding confession: {player1}, what did you do at a wedding that nobody found out about? Tell it or drink 5.",
+  "src": "confessions_hotseat.json",
+  "id": "B1-08-080"
+ },
+ {
+  "round": 3,
+  "format": "Ranking",
+  "text": "{player1}, rank everyone by who would be the last one standing on a desert island. Last place drinks 3.",
+  "src": "power.json",
+  "id": "B1-08-081"
+ },
+ {
+  "round": 3,
+  "format": "Rule",
+  "text": "Dealer {player1} can bet, until the end of the game, that nobody drinks on a card. Win = give out 3. Lose = drink 3.",
+  "src": "rules.json",
+  "id": "B1-08-082"
+ },
+ {
+  "round": 3,
+  "format": "Most likely to",
+  "text": "Who is most likely to lead us if we got stranded? Point on 3. Most points gives out 4.",
+  "src": "mlt_votes.json",
+  "id": "B1-08-083"
+ },
+ {
+  "round": 3,
+  "format": "Curse",
+  "text": "Frog curse: {player1} curses two players to end every sentence with \"No further questions\" until the end of the game. Each miss = drink 3.",
+  "src": "curses_pairs.json",
+  "id": "B1-08-084"
+ },
+ {
+  "round": 3,
+  "format": "Pair",
+  "text": "Prenup: until the end of the game, if {player1} gives {player2} sips, or the other way around, the giver drinks 3 too.",
+  "src": "curses_pairs.json",
+  "id": "B1-08-085"
+ },
+ {
+  "round": 3,
+  "format": "Curse",
+  "text": "Curse: {player1} curses someone to clink glasses with them before every sip until the end of the game. Each miss = drink 3.",
+  "src": "curses_pairs.json",
+  "id": "B1-08-086"
+ },
+ {
+  "round": 3,
+  "format": "Rule",
+  "text": "{player1} is the Frog Prince until the end of the game. Anyone drinking with them says \"ribbit\" first. Forget = drink 3.",
+  "src": "rules.json",
+  "id": "B1-08-087"
+ },
+ {
+  "round": 3,
+  "format": "Confession",
+  "text": "Work disaster: {player1}, what is the most expensive mistake you ever made at work? Answer or drink 4.",
+  "src": "confessions_hotseat.json",
+  "id": "B1-08-088"
+ },
+ {
+  "round": 3,
+  "format": "Most likely to",
+  "text": "Who is most likely to change careers completely after one bad week? Point on 3. Most points drinks 4.",
+  "src": "mlt_votes.json",
+  "id": "B1-08-089"
+ },
+ {
+  "round": 3,
+  "format": "Rule",
+  "text": "Everyone gets one \"objection!\" until the end of the game. The group votes. Win = penalty cancelled. Lose = drink 4.",
+  "src": "rules.json",
+  "id": "B1-08-090"
+ },
+ {
+  "round": 3,
+  "format": "Pair",
+  "text": "{player1}, pick a protege. Until the end of the game, when your protege gets a penalty, you choose: you drink 3, or they drink 5.",
+  "src": "curses_pairs.json",
+  "id": "B1-08-091"
+ },
+ {
+  "round": 3,
+  "format": "Confession",
+  "text": "{player1}, what did you say yes to that you had no idea how to do? Tell it or drink 4.",
+  "src": "confessions_hotseat.json",
+  "id": "B1-08-092"
+ },
+ {
+  "round": 3,
+  "format": "Pair",
+  "text": "{player1}'s puppet master is {player2} for 10 cards. {player2} decides every answer and vote {player1} gives. Refuse = drink 4.",
+  "src": "curses_pairs.json",
+  "id": "B1-08-093"
+ },
+ {
+  "round": 3,
+  "format": "Most likely to",
+  "text": "Who is most likely to get a statue in their hometown? Point on 3. Most points gives out 5.",
+  "src": "mlt_votes.json",
+  "id": "B1-08-094"
+ },
+ {
+  "round": 3,
+  "format": "Group",
+  "text": "Everyone who has bought an outfit to wear once and return drinks 3.",
+  "src": "categories_group.json",
+  "id": "B1-08-095"
+ },
+ {
+  "round": 1,
+  "format": "Give out",
+  "text": "{player1}, give out 2 sips to anyone who has been to a concert this year.",
+  "src": "power.json",
+  "id": "B1-09-001"
+ },
+ {
+  "round": 1,
+  "format": "Vote",
+  "text": "Who here would get lost first in a new city? Vote on 3. Winner drinks 2.",
+  "src": "mlt_votes.json",
+  "id": "B1-09-002"
+ },
+ {
+  "round": 1,
+  "format": "Rule",
+  "text": "New rule for 10 cards: the reader says \"Hoppy Hour presents\" before each card. Forget = 1 sip.",
+  "src": "rules.json",
+  "id": "B1-09-003"
+ },
+ {
+  "round": 1,
+  "format": "Most likely to",
+  "text": "Who is most likely to open with \"fun fact\" and share nothing fun? Point on 3. Most points drinks 2.",
+  "src": "mlt_votes.json",
+  "id": "B1-09-004"
+ },
+ {
+  "round": 1,
+  "format": "Most likely to",
+  "text": "Who is most likely to accidentally like a photo from 2014? Point on 3. Most points drinks 2.",
+  "src": "mlt_votes.json",
+  "id": "B1-09-005"
+ },
+ {
+  "round": 1,
+  "format": "Categories",
+  "text": "Categories: passive-aggressive phrases in a work email. {player1} starts. Freeze or repeat = drink 1.",
+  "src": "categories_group.json",
+  "id": "B1-09-006"
+ },
+ {
+  "round": 1,
+  "format": "Confession",
+  "text": "{player1}, what was your best fake excuse for missing class? Answer or drink 1.",
+  "src": "confessions_hotseat.json",
+  "id": "B1-09-007"
+ },
+ {
+  "round": 1,
+  "format": "Group",
+  "text": "Everyone who owns a candle that is too nice to light drinks 1.",
+  "src": "categories_group.json",
+  "id": "B1-09-008"
+ },
+ {
+  "round": 1,
+  "format": "Hot seat",
+  "text": "{player1}, name your celebrity crush. Everyone asks one follow-up question. Each skip = drink 1.",
+  "src": "confessions_hotseat.json",
+  "id": "B1-09-009"
+ },
+ {
+  "round": 1,
+  "format": "Most likely to",
+  "text": "Who is most likely to lose a debate to a toddler? Point on 3. Most points drinks 2.",
+  "src": "mlt_votes.json",
+  "id": "B1-09-010"
+ },
+ {
+  "round": 1,
+  "format": "Rule",
+  "text": "For 10 cards, when {player1} drinks, the person on their left drinks too.",
+  "src": "rules.json",
+  "id": "B1-09-011"
+ },
+ {
+  "round": 1,
+  "format": "Rule",
+  "text": "New rule for 10 cards: say \"per my last email\" before you repeat anything. Each miss = 1 sip.",
+  "src": "rules.json",
+  "id": "B1-09-012"
+ },
+ {
+  "round": 1,
+  "format": "Pair",
+  "text": "{player1} names {player2} their emergency contact for 10 cards. Every time {player1} drinks, {player2} asks \"Are you hydrated?\" Each miss = drink 1.",
+  "src": "curses_pairs.json",
+  "id": "B1-09-013"
+ },
+ {
+  "round": 1,
+  "format": "Curse",
+  "text": "Curse: for 10 cards, any story from someone else gets a \"Big if true\" from {player1}. Each miss = drink 1.",
+  "src": "curses_pairs.json",
+  "id": "B1-09-014"
+ },
+ {
+  "round": 1,
+  "format": "Rule",
+  "text": "For 10 cards, the phone only travels counterclockwise. Pass it the wrong way = drink 1.",
+  "src": "rules.json",
+  "id": "B1-09-015"
+ },
+ {
+  "round": 1,
+  "format": "Pair",
+  "text": "{player1} and {player2} are synchronized swimmers for 10 cards. They sip at the same time. Off-beat sippers drink 1 more.",
+  "src": "curses_pairs.json",
+  "id": "B1-09-016"
+ },
+ {
+  "round": 1,
+  "format": "Rule",
+  "text": "Until the next round, set your drink down after every sip. Caught holding it = drink 1.",
+  "src": "rules.json",
+  "id": "B1-09-017"
+ },
+ {
+  "round": 1,
+  "format": "Categories",
+  "text": "Categories: worst names for a Wi-Fi network. {player1} starts. Freeze or repeat = drink 1.",
+  "src": "categories_group.json",
+  "id": "B1-09-018"
+ },
+ {
+  "round": 1,
+  "format": "Would you rather",
+  "text": "Would you rather always have a pebble in your shoe or a slightly wet sock? Minority drinks 1.",
+  "src": "categories_group.json",
+  "id": "B1-09-019"
+ },
+ {
+  "round": 1,
+  "format": "Hot seat",
+  "text": "The player on {player1}'s left asks three questions about their kitchen skills. Each skip = drink 1.",
+  "src": "confessions_hotseat.json",
+  "id": "B1-09-020"
+ },
+ {
+  "round": 1,
+  "format": "Most likely to",
+  "text": "Who is most likely to know the perfect song for every moment? Point on 3. Most points gives out 2.",
+  "src": "mlt_votes.json",
+  "id": "B1-09-021"
+ },
+ {
+  "round": 1,
+  "format": "Most likely to",
+  "text": "Who is most likely to get lost in IKEA for two hours? Point on 3. Most points drinks 2.",
+  "src": "mlt_votes.json",
+  "id": "B1-09-022"
+ },
+ {
+  "round": 1,
+  "format": "Most likely to",
+  "text": "Who is most likely to talk to their car like it has feelings? Point on 3. Most points drinks 1.",
+  "src": "mlt_votes.json",
+  "id": "B1-09-023"
+ },
+ {
+  "round": 1,
+  "format": "Most likely to",
+  "text": "Who is most likely to reheat the same coffee three times before noon? Point on 3. Most points drinks 2.",
+  "src": "mlt_votes.json",
+  "id": "B1-09-024"
+ },
+ {
+  "round": 1,
+  "format": "Double or nothing",
+  "text": "{player1}, pick one: drink 2, or let {player2} choose which hand you drink with until the next round.",
+  "src": "power.json",
+  "id": "B1-09-026"
+ },
+ {
+  "round": 1,
+  "format": "Double or nothing",
+  "text": "{player1}, drink 1, or tell us about your most dramatic complaint at a restaurant.",
+  "src": "power.json",
+  "id": "B1-09-028"
+ },
+ {
+  "round": 1,
+  "format": "Categories",
+  "text": "Categories: worst themes for a kid's birthday party. {player1} starts. Freeze or repeat = drink 1.",
+  "src": "categories_group.json",
+  "id": "B1-09-029"
+ },
+ {
+  "round": 1,
+  "format": "Confession",
+  "text": "{player1}, what is the weirdest job you ever applied for? Answer or drink 1.",
+  "src": "confessions_hotseat.json",
+  "id": "B1-09-030"
+ },
+ {
+  "round": 1,
+  "format": "Curse",
+  "text": "Curse for 10 cards: {player1} says \"sip incoming\" before every sip. Forget = 1 more sip.",
+  "src": "curses_pairs.json",
+  "id": "B1-09-031"
+ },
+ {
+  "round": 2,
+  "format": "Curse",
+  "text": "Curse: {player1} cannot point for 10 cards. On votes, they describe their pick without a name. Each slip = drink 2.",
+  "src": "curses_pairs.json",
+  "id": "B1-09-032"
+ },
+ {
+  "round": 2,
+  "format": "Vote",
+  "text": "Who here could talk to a wall for an hour? Vote on 3. Winner drinks 2.",
+  "src": "mlt_votes.json",
+  "id": "B1-09-033"
+ },
+ {
+  "round": 2,
+  "format": "Group",
+  "text": "Everyone who has read the last page of a book first drinks 2.",
+  "src": "categories_group.json",
+  "id": "B1-09-034"
+ },
+ {
+  "round": 2,
+  "format": "Rule",
+  "text": "{player1} is the pond warden for 10 cards. They can catch anyone breaking an active rule the group missed. Caught = drink 2.",
+  "src": "rules.json",
+  "id": "B1-09-035"
+ },
+ {
+  "round": 2,
+  "format": "Confession",
+  "text": "Work slip: {player1}, what is the worst thing you ever said to a coworker by accident? Answer or drink 3.",
+  "src": "confessions_hotseat.json",
+  "id": "B1-09-036"
+ },
+ {
+  "round": 2,
+  "format": "Pair",
+  "text": "Package deal: until the next round, {player1} and {player2} must agree out loud before either answers anything. Each solo answer = drink 2.",
+  "src": "curses_pairs.json",
+  "id": "B1-09-037"
+ },
+ {
+  "round": 2,
+  "format": "Pair",
+  "text": "{player1} signs {player2} as their agent for 10 cards. Whenever {player1} gives out sips, {player2} gives out 2 more as a fee.",
+  "src": "curses_pairs.json",
+  "id": "B1-09-038"
+ },
+ {
+  "round": 2,
+  "format": "Rule",
+  "text": "Talent agent {player1} takes a cut for 10 cards. Whenever anyone wins a vote, the agent gives out 2.",
+  "src": "rules.json",
+  "id": "B1-09-040"
+ },
+ {
+  "round": 2,
+  "format": "Vote",
+  "text": "Who here would get this group kicked out of a museum? Vote on 3. Winner drinks 3.",
+  "src": "mlt_votes.json",
+  "id": "B1-09-041"
+ },
+ {
+  "round": 2,
+  "format": "Rule",
+  "text": "For 10 cards, {player1} drinks whenever {player2} wins anything. {player2} will try hard.",
+  "src": "rules.json",
+  "id": "B1-09-042"
+ },
+ {
+  "round": 2,
+  "format": "Vote",
+  "text": "Who here is the unpaid therapist of this group? Vote on 3. Winner gives out 3.",
+  "src": "mlt_votes.json",
+  "id": "B1-09-043"
+ },
+ {
+  "round": 2,
+  "format": "Rule",
+  "text": "Until the next round, {player1} always votes last. Voting with the majority = drink 2.",
+  "src": "rules.json",
+  "id": "B1-09-044"
+ },
+ {
+  "round": 2,
+  "format": "Rule",
+  "text": "Until the next round, every answer about another player needs one fact about them first. Skip it = drink 2.",
+  "src": "rules.json",
+  "id": "B1-09-045"
+ },
+ {
+  "round": 2,
+  "format": "Confession",
+  "text": "Interview confession: {player1}, what is the worst answer you ever gave in a job interview? Answer or drink 2.",
+  "src": "confessions_hotseat.json",
+  "id": "B1-09-046"
+ },
+ {
+  "round": 2,
+  "format": "Most likely to",
+  "text": "Who is most likely to send a calendar invite for a casual hangout? Point on 3. Most points drinks 2.",
+  "src": "mlt_votes.json",
+  "id": "B1-09-047"
+ },
+ {
+  "round": 2,
+  "format": "Categories",
+  "text": "Categories: reasons a first date is over by 8:15. {player1} starts. Freeze or repeat = drink 3.",
+  "src": "categories_group.json",
+  "id": "B1-09-048"
+ },
+ {
+  "round": 2,
+  "format": "Confession",
+  "text": "{player1}, what is the worst pickup line you ever used for real? Say it or drink 3.",
+  "src": "confessions_hotseat.json",
+  "id": "B1-09-049"
+ },
+ {
+  "round": 2,
+  "format": "Vote",
+  "text": "Group vote: who gives the best pep talks? Winner gives out 3.",
+  "src": "mlt_votes.json",
+  "id": "B1-09-050"
+ },
+ {
+  "round": 2,
+  "format": "Most likely to",
+  "text": "Who here would turn a disaster vacation into the best story? Point on 3. Most points gives out 2.",
+  "src": "mlt_votes.json",
+  "id": "B1-09-051"
+ },
+ {
+  "round": 2,
+  "format": "Rule",
+  "text": "Pick any object: it's the cursed coaster for 10 cards. You can pass it only to someone who just drank. Final holder drinks 3.",
+  "src": "rules.json",
+  "id": "B1-09-052"
+ },
+ {
+  "round": 2,
+  "format": "Hot seat",
+  "text": "{player1}, pick a relative. The group asks three questions about them. Each skip = drink 2.",
+  "src": "confessions_hotseat.json",
+  "id": "B1-09-053"
+ },
+ {
+  "round": 2,
+  "format": "Pair",
+  "text": "Winning streak: until the next round, if {player1} or {player2} wins a vote, the other gives out 2.",
+  "src": "curses_pairs.json",
+  "id": "B1-09-054"
+ },
+ {
+  "round": 2,
+  "format": "Vote",
+  "text": "Vote on 3: who would plan the best birthday dinner? Winner gives out 2.",
+  "src": "mlt_votes.json",
+  "id": "B1-09-055"
+ },
+ {
+  "round": 2,
+  "format": "Pair",
+  "text": "{player1} picks {player2} as a mentor for 10 cards. Before answering anything, {player1} asks, \"What would you do?\" Each miss = drink 2.",
+  "src": "curses_pairs.json",
+  "id": "B1-09-056"
+ },
+ {
+  "round": 2,
+  "format": "Rule",
+  "text": "Bribery is legal for 10 cards: drink 2 to make someone else answer your question. They can refuse and drink 3.",
+  "src": "rules.json",
+  "id": "B1-09-057"
+ },
+ {
+  "round": 2,
+  "format": "Curse",
+  "text": "Job curse: until the next round, {player1} starts every sentence with \"As a [their job title],\" Each miss = drink 2.",
+  "src": "curses_pairs.json",
+  "id": "B1-09-058"
+ },
+ {
+  "round": 2,
+  "format": "Pair",
+  "text": "Stunt double: for 10 cards, {player1} can twice send a penalty to {player2}, who drinks it plus 2.",
+  "src": "curses_pairs.json",
+  "id": "B1-09-059"
+ },
+ {
+  "round": 2,
+  "format": "Confession",
+  "text": "{player1}, how much did you ever spend to impress a date, and did it work? Answer or drink 2.",
+  "src": "confessions_hotseat.json",
+  "id": "B1-09-061"
+ },
+ {
+  "round": 2,
+  "format": "Rule",
+  "text": "{player1} is the swing vote for 10 cards. Every tie goes their way, but they drink 2 each time they break one.",
+  "src": "rules.json",
+  "id": "B1-09-062"
+ },
+ {
+  "round": 2,
+  "format": "Group",
+  "text": "Everyone who knows their ex's new partner's full name drinks 3.",
+  "src": "categories_group.json",
+  "id": "B1-09-063"
+ },
+ {
+  "round": 3,
+  "format": "Rule",
+  "text": "Rebound rule until the end of the game: anyone who drinks 4 or more at once gives out 3.",
+  "src": "rules.json",
+  "id": "B1-09-064"
+ },
+ {
+  "round": 3,
+  "format": "Double or nothing",
+  "text": "{player1}, drink 5, or let each player ask you one question about your celebrity crush list.",
+  "src": "power.json",
+  "id": "B1-09-065"
+ },
+ {
+  "round": 3,
+  "format": "Would you rather",
+  "text": "Would you rather your autocorrect pick your words or your mom pick your outfits for a year? Minority drinks 3.",
+  "src": "categories_group.json",
+  "id": "B1-09-066"
+ },
+ {
+  "round": 3,
+  "format": "Double or nothing",
+  "text": "{player1}, drink 5, or split 6 sips between any two players.",
+  "src": "power.json",
+  "id": "B1-09-067"
+ },
+ {
+  "round": 3,
+  "format": "Categories",
+  "text": "Categories: bad reasons to get back together with someone. {player1} starts. Freeze or repeat = drink 4.",
+  "src": "categories_group.json",
+  "id": "B1-09-068"
+ },
+ {
+  "round": 3,
+  "format": "Confession",
+  "text": "{player1}, what story does your family still bring up every holiday? Tell it or drink 3.",
+  "src": "confessions_hotseat.json",
+  "id": "B1-09-069"
+ },
+ {
+  "round": 3,
+  "format": "Categories",
+  "text": "Categories: petty crimes this friend group would get away with. {player1} starts. Freeze or repeat = drink 3.",
+  "src": "categories_group.json",
+  "id": "B1-09-070"
+ },
+ {
+  "round": 3,
+  "format": "Vote",
+  "text": "Who here would be first to break a new rule? Vote on 3. Winner drinks 4.",
+  "src": "mlt_votes.json",
+  "id": "B1-09-071"
+ },
+ {
+  "round": 3,
+  "format": "Most likely to",
+  "text": "Who is most likely to become a cooking-show meme over one bad dish? Point on 3. Most points drinks 4.",
+  "src": "mlt_votes.json",
+  "id": "B1-09-072"
+ },
+ {
+  "round": 3,
+  "format": "Double or nothing",
+  "text": "{player1}, either drink 4 or tell the group about a time you almost quit something big.",
+  "src": "power.json",
+  "id": "B1-09-073"
+ },
+ {
+  "round": 3,
+  "format": "Give out",
+  "text": "{player1}, give out 5 sips. {player2} can redirect one of them to anyone.",
+  "src": "power.json",
+  "id": "B1-09-074"
+ },
+ {
+  "round": 3,
+  "format": "Confession",
+  "text": "{player1}, what is the biggest scene you ever made at a restaurant? Answer or drink 4.",
+  "src": "confessions_hotseat.json",
+  "id": "B1-09-075"
+ },
+ {
+  "round": 3,
+  "format": "Rule",
+  "text": "Anyone who asks \"is this the last round?\" drinks 3. This lasts until the end of the game.",
+  "src": "rules.json",
+  "id": "B1-09-076"
+ },
+ {
+  "round": 3,
+  "format": "Ranking",
+  "text": "{player1}, rank the group by who would rule a small kingdom best. Last place drinks 4.",
+  "src": "power.json",
+  "id": "B1-09-077"
+ },
+ {
+  "round": 3,
+  "format": "Most likely to",
+  "text": "Who is most likely to write a bestselling book? Point on 3. Most points gives out 4.",
+  "src": "mlt_votes.json",
+  "id": "B1-09-078"
+ },
+ {
+  "round": 3,
+  "format": "Give out",
+  "text": "{player1}, give out 5 sips, only to players who have made you drink tonight.",
+  "src": "power.json",
+  "id": "B1-09-079"
+ },
+ {
+  "round": 3,
+  "format": "Rule",
+  "text": "Until the end of the game, anyone who wins a vote sits out the next one. Vote anyway = drink 4.",
+  "src": "rules.json",
+  "id": "B1-09-080"
+ },
+ {
+  "round": 3,
+  "format": "Give out",
+  "text": "{player1}, give out 5 sips, but one of them must go to you.",
+  "src": "power.json",
+  "id": "B1-09-081"
+ },
+ {
+  "round": 3,
+  "format": "Curse",
+  "text": "Curse for 10 cards: {player1} starts each sentence with the next letter of the alphabet, A to Z. Each miss = drink 3.",
+  "src": "curses_pairs.json",
+  "id": "B1-09-082"
+ },
+ {
+  "round": 3,
+  "format": "Categories",
+  "text": "Categories: ways to ruin a surprise party. {player1} starts. Freeze or repeat = drink 4.",
+  "src": "categories_group.json",
+  "id": "B1-09-083"
+ },
+ {
+  "round": 3,
+  "format": "Curse",
+  "text": "Curse: {player1} says \"Next question\" before every answer, then answers anyway, until the end of the game. Each miss = drink 3.",
+  "src": "curses_pairs.json",
+  "id": "B1-09-084"
+ },
+ {
+  "round": 3,
+  "format": "Most likely to",
+  "text": "Who is most likely to host the holiday party for thirty years? Point on 3. Most points gives out 4.",
+  "src": "mlt_votes.json",
+  "id": "B1-09-085"
+ },
+ {
+  "round": 3,
+  "format": "Curse",
+  "text": "Curse: {player1} says \"[audience laughs]\" after every joke they make, until the end of the game. Each miss = drink 3.",
+  "src": "curses_pairs.json",
+  "id": "B1-09-086"
+ },
+ {
+  "round": 3,
+  "format": "Curse",
+  "text": "Frog curse: {player1} yells \"Objection!\" whenever someone says their name, until the end of the game. Each miss = drink 3.",
+  "src": "curses_pairs.json",
+  "id": "B1-09-087"
+ },
+ {
+  "round": 3,
+  "format": "Curse",
+  "text": "Lily pad curse: {player1} can only drink when someone else is mid-sentence, until the end of the game. Each miss = drink 3.",
+  "src": "curses_pairs.json",
+  "id": "B1-09-088"
+ },
+ {
+  "round": 3,
+  "format": "Rule",
+  "text": "Auctioneer {player1} sells two free skips until the end of the game. Highest bidder drinks their bid, minimum 3, and keeps the skip.",
+  "src": "rules.json",
+  "id": "B1-09-089"
+ },
+ {
+  "round": 3,
+  "format": "Confession",
+  "text": "Return policy: {player1}, what is the biggest thing you ever returned after using it? Answer or drink 4.",
+  "src": "confessions_hotseat.json",
+  "id": "B1-09-090"
+ },
+ {
+  "round": 3,
+  "format": "Confession",
+  "text": "Office party confession: {player1}, what is the worst thing you ever did at a work party? Answer or drink 4.",
+  "src": "confessions_hotseat.json",
+  "id": "B1-09-091"
+ },
+ {
+  "round": 3,
+  "format": "Curse",
+  "text": "Frog curse: {player1} cannot cross their arms or legs until the end of the game. Each cross = drink 3.",
+  "src": "curses_pairs.json",
+  "id": "B1-09-092"
+ },
+ {
+  "round": 3,
+  "format": "Ranking",
+  "text": "{player1}, rank everyone by who would run for mayor and actually win. Last place drinks 5.",
+  "src": "power.json",
+  "id": "B1-09-093"
+ },
+ {
+  "round": 3,
+  "format": "Hot seat",
+  "text": "Hot seat relay: {player1} answers one question, then picks who answers next. Each skip = drink 3.",
+  "src": "confessions_hotseat.json",
+  "id": "B1-09-094"
+ },
+ {
+  "round": 3,
+  "format": "Confession",
+  "text": "Yearbook confession: {player1}, what is the worst thing you ever wrote in a yearbook? Quote it or drink 3.",
+  "src": "confessions_hotseat.json",
+  "id": "B1-09-095"
+ },
+ {
+  "round": 1,
+  "format": "Rule",
+  "text": "Apologizing costs 1 sip for 10 cards. Yes, even \"sorry, what?\"",
+  "src": "rules.json",
+  "id": "B1-10-001"
+ },
+ {
+  "round": 1,
+  "format": "Categories",
+  "text": "Categories: terrible baby names. {player1} starts. Freeze or repeat = drink 2.",
+  "src": "categories_group.json",
+  "id": "B1-10-002"
+ },
+ {
+  "round": 1,
+  "format": "Confession",
+  "text": "{player1}, what did you stretch the truth about on a dating profile? Answer or drink 2.",
+  "src": "confessions_hotseat.json",
+  "id": "B1-10-003"
+ },
+ {
+  "round": 1,
+  "format": "Curse",
+  "text": "Toad curse: {player1} gives a spoiler warning before every story, for 10 cards. Each miss = drink 1.",
+  "src": "curses_pairs.json",
+  "id": "B1-10-004"
+ },
+ {
+  "round": 1,
+  "format": "Most likely to",
+  "text": "Who is most likely to buy concert tickets and forget which night? Point on 3. Most points drinks 2.",
+  "src": "mlt_votes.json",
+  "id": "B1-10-005"
+ },
+ {
+  "round": 1,
+  "format": "Curse",
+  "text": "Curse for 10 cards: the phone is \"the oracle,\" and {player1} must call it that. Each slip = drink 1.",
+  "src": "curses_pairs.json",
+  "id": "B1-10-006"
+ },
+ {
+  "round": 1,
+  "format": "Confession",
+  "text": "{player1}, tell the story of the worst family vacation you were dragged on. Tell it or drink 2.",
+  "src": "confessions_hotseat.json",
+  "id": "B1-10-007"
+ },
+ {
+  "round": 1,
+  "format": "Rule",
+  "text": "Until the next round, \"vibe\" costs 1 sip. \"Vibes\" costs 2 sips.",
+  "src": "rules.json",
+  "id": "B1-10-010"
+ },
+ {
+  "round": 1,
+  "format": "Rule",
+  "text": "For 5 cards, knock twice on the table before you speak. Forget = 1 sip.",
+  "src": "rules.json",
+  "id": "B1-10-011"
+ },
+ {
+  "round": 1,
+  "format": "Pair",
+  "text": "Sip twins: {player1} and {player2} clink glasses before every sip for 10 cards. Forget = both drink 1.",
+  "src": "curses_pairs.json",
+  "id": "B1-10-012"
+ },
+ {
+  "round": 1,
+  "format": "Most likely to",
+  "text": "Who is most likely to say \"I'm almost there\" from the shower? Point on 3. Most points drinks 1.",
+  "src": "mlt_votes.json",
+  "id": "B1-10-013"
+ },
+ {
+  "round": 1,
+  "format": "Most likely to",
+  "text": "Who is most likely to remember everyone's coffee order without asking? Point on 3. Most points gives out 1.",
+  "src": "mlt_votes.json",
+  "id": "B1-10-014"
+ },
+ {
+  "round": 1,
+  "format": "Most likely to",
+  "text": "Who here would get adopted by a stranger's grandma at a wedding? Point on 3. Most points gives out 1.",
+  "src": "mlt_votes.json",
+  "id": "B1-10-015"
+ },
+ {
+  "round": 1,
+  "format": "Ranking",
+  "text": "{player1}, rank everyone by who would survive a week as a lighthouse keeper. Last place drinks 2.",
+  "src": "power.json",
+  "id": "B1-10-018"
+ },
+ {
+  "round": 1,
+  "format": "Pair",
+  "text": "{player1} and {player2} share one lily pad for 10 cards: one penalty skip between them. Both try to use it = both drink 2.",
+  "src": "curses_pairs.json",
+  "id": "B1-10-019"
+ },
+ {
+  "round": 1,
+  "format": "Most likely to",
+  "text": "Who is most likely to give the best birthday gifts every year? Point on 3. Most points gives out 2.",
+  "src": "mlt_votes.json",
+  "id": "B1-10-020"
+ },
+ {
+  "round": 1,
+  "format": "Ranking",
+  "text": "{player1}, rank everyone by who would make the best substitute teacher. Last place drinks 1.",
+  "src": "power.json",
+  "id": "B1-10-021"
+ },
+ {
+  "round": 1,
+  "format": "Curse",
+  "text": "Curse: {player1} says \"lily pad\" instead of \"yes\" for 10 cards. Each slip = drink 1.",
+  "src": "curses_pairs.json",
+  "id": "B1-10-022"
+ },
+ {
+  "round": 1,
+  "format": "Categories",
+  "text": "Categories: things only rich people complain about. {player1} starts. Freeze or repeat = drink 2.",
+  "src": "categories_group.json",
+  "id": "B1-10-023"
+ },
+ {
+  "round": 1,
+  "format": "Rule",
+  "text": "New rule for 10 cards: if a card makes nobody drink, the reader drinks 1.",
+  "src": "rules.json",
+  "id": "B1-10-024"
+ },
+ {
+  "round": 1,
+  "format": "Rule",
+  "text": "Until the next round, rate every sip out of 10, out loud. Forget = 1 sip.",
+  "src": "rules.json",
+  "id": "B1-10-025"
+ },
+ {
+  "round": 1,
+  "format": "Vote",
+  "text": "Vote on 3: who here has the best playlist? Winner is the DJ until the next round.",
+  "src": "mlt_votes.json",
+  "id": "B1-10-026"
+ },
+ {
+  "round": 1,
+  "format": "Categories",
+  "text": "Categories: words that make the whole room cringe. {player1} starts. Freeze or repeat = drink 1.",
+  "src": "categories_group.json",
+  "id": "B1-10-027"
+ },
+ {
+  "round": 2,
+  "format": "Vote",
+  "text": "Who here would make the best escape-room partner? Vote on 3. Winner gives out 2.",
+  "src": "mlt_votes.json",
+  "id": "B1-10-028"
+ },
+ {
+  "round": 2,
+  "format": "Rule",
+  "text": "For 10 cards, you can't vote for the same person twice in a row. Repeat = drink 2.",
+  "src": "rules.json",
+  "id": "B1-10-029"
+ },
+ {
+  "round": 2,
+  "format": "Categories",
+  "text": "Categories: kids' movies that are secretly devastating. {player1} starts. Freeze or repeat = drink 2.",
+  "src": "categories_group.json",
+  "id": "B1-10-030"
+ },
+ {
+  "round": 2,
+  "format": "Double or nothing",
+  "text": "Your call, {player1}: drink 2, or name which player you would trust to name your future pet.",
+  "src": "power.json",
+  "id": "B1-10-031"
+ },
+ {
+  "round": 2,
+  "format": "Hot seat",
+  "text": "Pay to ask: any player can drink 2 to ask {player1} a question. Each skip = {player1} drinks 3.",
+  "src": "confessions_hotseat.json",
+  "id": "B1-10-032"
+ },
+ {
+  "round": 2,
+  "format": "Most likely to",
+  "text": "Who is most likely to make the waiter part of the conversation? Point on 3. Most points drinks 2.",
+  "src": "mlt_votes.json",
+  "id": "B1-10-033"
+ },
+ {
+  "round": 2,
+  "format": "Vote",
+  "text": "Vote on 3: who here would be the best roommate? Winner gives out 3.",
+  "src": "mlt_votes.json",
+  "id": "B1-10-034"
+ },
+ {
+  "round": 2,
+  "format": "Rule",
+  "text": "For 10 cards, when anyone drinks for a vote, the first person who voted for them drinks 2.",
+  "src": "rules.json",
+  "id": "B1-10-035"
+ },
+ {
+  "round": 2,
+  "format": "Double or nothing",
+  "text": "{player1}, drink 2, or name which player you would let text on your behalf for a week.",
+  "src": "power.json",
+  "id": "B1-10-036"
+ },
+ {
+  "round": 2,
+  "format": "Rule",
+  "text": "{player1} breaks every tied vote until the next round. They pick the loser, who drinks 3.",
+  "src": "rules.json",
+  "id": "B1-10-037"
+ },
+ {
+  "round": 2,
+  "format": "Pair",
+  "text": "{player1} gets a chaperone, {player2}, for 10 cards. {player1} needs their nod before every sip. Unapproved sip = drink 2 more.",
+  "src": "curses_pairs.json",
+  "id": "B1-10-038"
+ },
+ {
+  "round": 2,
+  "format": "Rule",
+  "text": "New rule for 10 cards: {player1} is linked to {player2} and {player3}. When either drinks, {player1} drinks too.",
+  "src": "rules.json",
+  "id": "B1-10-039"
+ },
+ {
+  "round": 2,
+  "format": "Most likely to",
+  "text": "Who here would plan a surprise party that stays a surprise? Point on 3. Most points gives out 2.",
+  "src": "mlt_votes.json",
+  "id": "B1-10-040"
+ },
+ {
+  "round": 2,
+  "format": "Confession",
+  "text": "{player1}, have you ever been kicked out of somewhere? Tell the story or drink 3.",
+  "src": "confessions_hotseat.json",
+  "id": "B1-10-041"
+ },
+ {
+  "round": 2,
+  "format": "Double or nothing",
+  "text": "{player1}, drink 3, or tell the story of the first time you met {player2}.",
+  "src": "power.json",
+  "id": "B1-10-042"
+ },
+ {
+  "round": 2,
+  "format": "Rule",
+  "text": "Penalty swap for 10 cards: {player1} takes every penalty meant for {player2}, and {player2} takes theirs. Dodge = drink 3.",
+  "src": "rules.json",
+  "id": "B1-10-043"
+ },
+ {
+  "round": 2,
+  "format": "Pair",
+  "text": "Bad influence: for 10 cards, whenever {player1} drinks, {player2} says \"I made you do that.\" Each miss = drink 2.",
+  "src": "curses_pairs.json",
+  "id": "B1-10-044"
+ },
+ {
+  "round": 2,
+  "format": "Hot seat",
+  "text": "Group chat hot seat: the group asks {player1} three questions about their busiest group chat. Each skip = drink 2.",
+  "src": "confessions_hotseat.json",
+  "id": "B1-10-045"
+ },
+ {
+  "round": 2,
+  "format": "Confession",
+  "text": "{player1}, what was the worst present a relative ever gave you? Answer or drink 2.",
+  "src": "confessions_hotseat.json",
+  "id": "B1-10-046"
+ },
+ {
+  "round": 2,
+  "format": "Curse",
+  "text": "Toad curse: {player1} says \"I'll allow it\" whenever someone speaks to them, until the next round. Each miss = drink 2.",
+  "src": "curses_pairs.json",
+  "id": "B1-10-047"
+ },
+ {
+  "round": 2,
+  "format": "Confession",
+  "text": "Bet story: {player1}, how much did you lose on a friendly bet, and on what? Answer or drink 2.",
+  "src": "confessions_hotseat.json",
+  "id": "B1-10-048"
+ },
+ {
+  "round": 2,
+  "format": "Categories",
+  "text": "Categories: things people do the day they get promoted. {player1} starts. Freeze or repeat = drink 2.",
+  "src": "categories_group.json",
+  "id": "B1-10-049"
+ },
+ {
+  "round": 2,
+  "format": "Vote",
+  "text": "Who here has the best stories from their early twenties? Vote on 3. Winner tells one or drinks 3.",
+  "src": "mlt_votes.json",
+  "id": "B1-10-050"
+ },
+ {
+  "round": 2,
+  "format": "Vote",
+  "text": "Who here would write the funniest yearbook quote? Vote on 3. Winner gives out 3.",
+  "src": "mlt_votes.json",
+  "id": "B1-10-051"
+ },
+ {
+  "round": 2,
+  "format": "Give out",
+  "text": "{player1}, give out 4 sips to the players you would bring on a weekend away.",
+  "src": "power.json",
+  "id": "B1-10-052"
+ },
+ {
+  "round": 2,
+  "format": "Group",
+  "text": "Everyone who has unsubscribed from a store's emails, then signed back up for a coupon, drinks 2.",
+  "src": "categories_group.json",
+  "id": "B1-10-053"
+ },
+ {
+  "round": 2,
+  "format": "Rule",
+  "text": "{player1} gets promoted to boss for 10 cards. Each player can call in sick once to skip a penalty. Then the boss drinks 2.",
+  "src": "rules.json",
+  "id": "B1-10-054"
+ },
+ {
+  "round": 2,
+  "format": "Would you rather",
+  "text": "Would you rather split every bill evenly forever or let {player1} calculate what you owe? Minority drinks 3.",
+  "src": "categories_group.json",
+  "id": "B1-10-055"
+ },
+ {
+  "round": 2,
+  "format": "Pair",
+  "text": "Couple name: the group blends {player1} and {player2}'s names into one. Until the next round, use only that. Each slip = drink 2.",
+  "src": "curses_pairs.json",
+  "id": "B1-10-057"
+ },
+ {
+  "round": 2,
+  "format": "Confession",
+  "text": "Inbox confession: {player1}, what is the most embarrassing reply-all you ever sent? Answer or drink 2.",
+  "src": "confessions_hotseat.json",
+  "id": "B1-10-058"
+ },
+ {
+  "round": 2,
+  "format": "Curse",
+  "text": "Toad curse: until the next round, {player1} puts \"Big\" in front of every name. Each miss = drink 2.",
+  "src": "curses_pairs.json",
+  "id": "B1-10-059"
+ },
+ {
+  "round": 2,
+  "format": "Give out",
+  "text": "{player1}, give out 3 sips, each one for something that happened tonight.",
+  "src": "power.json",
+  "id": "B1-10-060"
+ },
+ {
+  "round": 2,
+  "format": "Categories",
+  "text": "Categories: ways to say \"I'm drunk\" without saying it. {player1} starts. Freeze or repeat = drink 2.",
+  "src": "categories_group.json",
+  "id": "B1-10-061"
+ },
+ {
+  "round": 3,
+  "format": "Curse",
+  "text": "Hot potato curse: {player1} says \"tadpole\" before each sentence until the end of the game. Pass it to whoever says \"drink.\" Miss = drink 3.",
+  "src": "curses_pairs.json",
+  "id": "B1-10-062"
+ },
+ {
+  "round": 3,
+  "format": "Pair",
+  "text": "Tiebreakers: until the end of the game, {player1} and {player2} break every tied vote together. Disagree = both drink 3.",
+  "src": "curses_pairs.json",
+  "id": "B1-10-063"
+ },
+ {
+  "round": 3,
+  "format": "Rule",
+  "text": "Until the end of the game, whoever holds the most roles gives out 3 at every new rule card.",
+  "src": "rules.json",
+  "id": "B1-10-064"
+ },
+ {
+  "round": 3,
+  "format": "Categories",
+  "text": "Categories: terrible slogans for a cruise line. {player1} starts. Freeze or repeat = drink 4.",
+  "src": "categories_group.json",
+  "id": "B1-10-065"
+ },
+ {
+  "round": 3,
+  "format": "Give out",
+  "text": "{player1}, give out 5 sips, only to players no card has named yet.",
+  "src": "power.json",
+  "id": "B1-10-066"
+ },
+ {
+  "round": 3,
+  "format": "Double or nothing",
+  "text": "{player1}, drink 3, or tell the group about the biggest bluff you ever got away with.",
+  "src": "power.json",
+  "id": "B1-10-067"
+ },
+ {
+  "round": 3,
+  "format": "Hot seat",
+  "text": "{player1}, take the hot seat or drink 4 now. In the hot seat, each skip = drink 3.",
+  "src": "confessions_hotseat.json",
+  "id": "B1-10-068"
+ },
+ {
+  "round": 3,
+  "format": "Most likely to",
+  "text": "Who is most likely to make the local news for something ridiculous? Point on 3. Most points drinks 4.",
+  "src": "mlt_votes.json",
+  "id": "B1-10-069"
+ },
+ {
+  "round": 3,
+  "format": "Pair",
+  "text": "{player1} gets a bodyguard: {player2}. Until the end of the game, {player2} can twice block a penalty aimed at {player1} by drinking 3 instead.",
+  "src": "curses_pairs.json",
+  "id": "B1-10-070"
+ },
+ {
+  "round": 3,
+  "format": "Curse",
+  "text": "Curse: {player1} starts every answer with \"In my villain era,\" until the end of the game. Each miss = drink 3.",
+  "src": "curses_pairs.json",
+  "id": "B1-10-071"
+ },
+ {
+  "round": 3,
+  "format": "Curse",
+  "text": "Lily pad curse: {player1} says \"Pardon?\" instead of \"What?\" until the end of the game. Each slip = drink 3.",
+  "src": "curses_pairs.json",
+  "id": "B1-10-072"
+ },
+ {
+  "round": 3,
+  "format": "Most likely to",
+  "text": "Who is most likely to join a pyramid scheme and recruit their dentist? Point on 3. Most points drinks 5.",
+  "src": "mlt_votes.json",
+  "id": "B1-10-073"
+ },
+ {
+  "round": 3,
+  "format": "Confession",
+  "text": "{player1}, what skill did you fake at work, and how long did it last? Tell it or drink 4.",
+  "src": "confessions_hotseat.json",
+  "id": "B1-10-074"
+ },
+ {
+  "round": 3,
+  "format": "Would you rather",
+  "text": "Would you rather be the villain everyone loves or the hero everyone finds annoying? Minority drinks 4.",
+  "src": "categories_group.json",
+  "id": "B1-10-076"
+ },
+ {
+  "round": 3,
+  "format": "Hot seat",
+  "text": "Full story: {player1} answers three questions with full stories, no one-word answers. Each skip = drink 4.",
+  "src": "confessions_hotseat.json",
+  "id": "B1-10-077"
+ },
+ {
+  "round": 3,
+  "format": "Most likely to",
+  "text": "Who is most likely to become a billionaire and fund everyone's trip? Point on 3. Most points gives out 5.",
+  "src": "mlt_votes.json",
+  "id": "B1-10-078"
+ },
+ {
+  "round": 3,
+  "format": "Rule",
+  "text": "Speed round for 10 cards: the reader has 5 seconds to start reading. Stall = drink 3.",
+  "src": "rules.json",
+  "id": "B1-10-079"
+ },
+ {
+  "round": 3,
+  "format": "Confession",
+  "text": "{player1}, have you ever been fired or almost fired? Tell the story or drink 5.",
+  "src": "confessions_hotseat.json",
+  "id": "B1-10-080"
+ },
+ {
+  "round": 3,
+  "format": "Vote",
+  "text": "Group vote: who would win a game of Clue? Winner gives out 4.",
+  "src": "mlt_votes.json",
+  "id": "B1-10-081"
+ },
+ {
+  "round": 3,
+  "format": "Curse",
+  "text": "Fable curse: {player1} ends every story with a moral, like a fable, until the end of the game. Each miss = drink 3.",
+  "src": "curses_pairs.json",
+  "id": "B1-10-083"
+ },
+ {
+  "round": 3,
+  "format": "Rule",
+  "text": "\"Just\" is banned until the end of the game. \"Just one more\" costs 4. Each other slip = drink 3.",
+  "src": "rules.json",
+  "id": "B1-10-084"
+ },
+ {
+  "round": 3,
+  "format": "Rule",
+  "text": "Until the end of the game, every new rule card applies only to {player1}. Break one = drink 4.",
+  "src": "rules.json",
+  "id": "B1-10-085"
+ },
+ {
+  "round": 3,
+  "format": "Confession",
+  "text": "{player1}, what is the youngest or oldest you ever pretended to be, and why? Answer or drink 3.",
+  "src": "confessions_hotseat.json",
+  "id": "B1-10-086"
+ },
+ {
+  "round": 3,
+  "format": "Confession",
+  "text": "Abroad confession: {player1}, what is the most trouble you ever got into in another country? Tell it or drink 4.",
+  "src": "confessions_hotseat.json",
+  "id": "B1-10-087"
+ },
+ {
+  "round": 3,
+  "format": "Curse",
+  "text": "Toad curse: {player1} includes a color in every sentence for 10 cards. Each miss = drink 3.",
+  "src": "curses_pairs.json",
+  "id": "B1-10-088"
+ },
+ {
+  "round": 3,
+  "format": "Double or nothing",
+  "text": "{player1}, drink 4, or name the player you would recruit for a heist, and their role.",
+  "src": "power.json",
+  "id": "B1-10-089"
+ },
+ {
+  "round": 3,
+  "format": "Rule",
+  "text": "{player1} holds the remote until the end of the game. Once, they can skip any card for everyone. Skipping a rule card = drink 4.",
+  "src": "rules.json",
+  "id": "B1-10-090"
+ },
+ {
+  "round": 3,
+  "format": "Give out",
+  "text": "{player1}, give out 5 sips in alphabetical order by first name.",
+  "src": "power.json",
+  "id": "B1-10-091"
+ },
+ {
+  "round": 3,
+  "format": "Confession",
+  "text": "{player1}, what is the biggest thing you ever got away with at school? Answer or drink 4.",
+  "src": "confessions_hotseat.json",
+  "id": "B1-10-092"
+ },
+ {
+  "round": 3,
+  "format": "Vote",
+  "text": "Who here would plan the best revenge on a bad landlord? Vote on 3. Winner gives out 4.",
+  "src": "mlt_votes.json",
+  "id": "B1-10-093"
+ },
+ {
+  "round": 3,
+  "format": "Rule",
+  "text": "Leaving the table means naming a drink-sitter until the end of the game. No sitter = drink 3.",
+  "src": "rules.json",
+  "id": "B1-10-094"
+ },
+ {
+  "round": 3,
+  "format": "Most likely to",
+  "text": "Who is most likely to win an award and forget their speech? Point on 3. Most points gives out 4.",
+  "src": "mlt_votes.json",
+  "id": "B1-10-095"
+ }
+]

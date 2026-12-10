@@ -1,0 +1,8 @@
+{
+  "name": "@hoppy/game-core",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Hoppy Hour game logic shared by the web app and the iPhone app. Pure TypeScript, no dependencies.",
+  "main": "src/index.ts",
+  "types": "src/index.ts"
+}

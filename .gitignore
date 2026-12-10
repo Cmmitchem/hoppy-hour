@@ -42,3 +42,9 @@ data/feedback.json
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# Obsidian vault settings (card review)
+.obsidian/
+
+# Old project copies made by Claude Code
+.claude/worktrees/

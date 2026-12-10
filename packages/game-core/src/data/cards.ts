@@ -1,4 +1,4 @@
-import { CardCategory, CardTemplate, Round } from "@/types/game";
+import { CardCategory, CardTemplate, Round } from "../types";
 
 /**
  * Static card deck — 70 cards split across 3 rounds.

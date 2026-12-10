@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Design system</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+</style>
+</helmet>
+<div style="width: 1200px; height: 2340px; position: relative; overflow: hidden; background: #0D0A14; font-family: Outfit, system-ui, sans-serif; color: #F7F2FF">
+<div style="position: absolute; inset: 0; padding: 56px; display: flex; flex-direction: column; gap: 44px">
+<div style="display: flex; flex-direction: column; gap: 6px">
+<h1 style="margin: 0; font-weight: 800; font-size: 44px; line-height: 50px"><span style="color: #E879F9">Hoppy Hour</span> design system</h1>
+<p style="margin: 0; font-weight: 600; font-size: 17px; line-height: 22px; color: #B3A7C9">Pop Glam · dark only · token names map 1:1 to theme.ts in the Expo app.</p>
+</div>
+<section style="display: flex; flex-direction: column; gap: 16px">
+<div style="display: flex; flex-direction: column; gap: 4px"><h2 style="margin: 0; font-weight: 800; font-size: 26px; line-height: 32px">Colors</h2><p style="margin: 0; font-weight: 600; font-size: 15px; line-height: 20px; color: #B3A7C9">Body text on surfaces stays above 7:1; round tints on names stay above 4.5:1 on the card.</p></div>
+<div style="display: grid; grid-template-columns: repeat(8, minmax(0, 1fr)); gap: 16px"><div style="display: flex; flex-direction: column; gap: 8px">
+<div style="height: 72px; border-radius: 18px; background: #0D0A14; border: 1.5px solid #2F2540; box-sizing: border-box"></div>
+<span style="font-weight: 800; font-size: 15px; line-height: 20px">Background</span>
+<span style="font-weight: 600; font-size: 13px; line-height: 18px; color: #B3A7C9">#0D0A14 · bg</span>
+</div><div style="display: flex; flex-direction: column; gap: 8px">
+<div style="height: 72px; border-radius: 18px; background: #19121F; border: 1.5px solid #2F2540; box-sizing: border-box"></div>
+<span style="font-weight: 800; font-size: 15px; line-height: 20px">Surface</span>
+<span style="font-weight: 600; font-size: 13px; line-height: 18px; color: #B3A7C9">#19121F · surface</span>
+</div><div style="display: flex; flex-direction: column; gap: 8px">
+<div style="height: 72px; border-radius: 18px; background: #231A2F; border: 1.5px solid #2F2540; box-sizing: border-box"></div>
+<span style="font-weight: 800; font-size: 15px; line-height: 20px">Surface raised</span>
+<span style="font-weight: 600; font-size: 13px; line-height: 18px; color: #B3A7C9">#231A2F · surface2</span>
+</div><div style="display: flex; flex-direction: column; gap: 8px">
+<div style="height: 72px; border-radius: 18px; background: #2F2540; box-sizing: border-box"></div>
+<span style="font-weight: 800; font-size: 15px; line-height: 20px">Line</span>
+<span style="font-weight: 600; font-size: 13px; line-height: 18px; color: #B3A7C9">#2F2540 · line</span>
+</div><div style="display: flex; flex-direction: column; gap: 8px">
+<div style="height: 72px; border-radius: 18px; background: #F7F2FF; box-sizing: border-box"></div>
+<span style="font-weight: 800; font-size: 15px; line-height: 20px">Text</span>
+<span style="font-weight: 600; font-size: 13px; line-height: 18px; color: #B3A7C9">#F7F2FF · text</span>
+</div><div style="display: flex; flex-direction: column; gap: 8px">
+<div style="height: 72px; border-radius: 18px; background: #B3A7C9; box-sizing: border-box"></div>
+<span style="font-weight: 800; font-size: 15px; line-height: 20px">Muted text</span>
+<span style="font-weight: 600; font-size: 13px; line-height: 18px; color: #B3A7C9">#B3A7C9 · textMuted</span>
+</div><div style="display: flex; flex-direction: column; gap: 8px">
+<div style="height: 72px; border-radius: 18px; background: #C026D3; box-sizing: border-box"></div>
+<span style="font-weight: 800; font-size: 15px; line-height: 20px">Brand magenta</span>
+<span style="font-weight: 600; font-size: 13px; line-height: 18px; color: #B3A7C9">#C026D3 · brand.from</span>
+</div><div style="display: flex; flex-direction: column; gap: 8px">
+<div style="height: 72px; border-radius: 18px; background: #7C3AED; box-sizing: border-box"></div>
+<span style="font-weight: 800; font-size: 15px; line-height: 20px">Brand violet</span>
+<span style="font-weight: 600; font-size: 13px; line-height: 18px; color: #B3A7C9">#7C3AED · brand.to</span>
+</div><div style="display: flex; flex-direction: column; gap: 8px">
+<div style="height: 72px; border-radius: 18px; background: #E879F9; box-sizing: border-box"></div>
+<span style="font-weight: 800; font-size: 15px; line-height: 20px">Brand pink</span>
+<span style="font-weight: 600; font-size: 13px; line-height: 18px; color: #B3A7C9">#E879F9 · accent</span>
+</div><div style="display: flex; flex-direction: column; gap: 8px">
+<div style="height: 72px; border-radius: 18px; background: #7EE08A; box-sizing: border-box"></div>
+<span style="font-weight: 800; font-size: 15px; line-height: 20px">Frog green</span>
+<span style="font-weight: 600; font-size: 13px; line-height: 18px; color: #B3A7C9">#7EE08A · action</span>
+</div><div style="display: flex; flex-direction: column; gap: 8px">
+<div style="height: 72px; border-radius: 18px; background: #FACC15; box-sizing: border-box"></div>
+<span style="font-weight: 800; font-size: 15px; line-height: 20px">Rules yellow</span>
+<span style="font-weight: 600; font-size: 13px; line-height: 18px; color: #B3A7C9">#FACC15 · badge</span>
+</div><div style="display: flex; flex-direction: column; gap: 8px">
+<div style="height: 72px; border-radius: 18px; background: #F43F5E; box-sizing: border-box"></div>
+<span style="font-weight: 800; font-size: 15px; line-height: 20px">Danger</span>
+<span style="font-weight: 600; font-size: 13px; line-height: 18px; color: #B3A7C9">#F43F5E · danger</span>
+</div><div style="display: flex; flex-direction: column; gap: 8px">
+<div style="height: 72px; border-radius: 18px; background: #14B8A6; box-sizing: border-box"></div>
+<span style="font-weight: 800; font-size: 15px; line-height: 20px">Round 1</span>
+<span style="font-weight: 600; font-size: 13px; line-height: 18px; color: #B3A7C9">#14B8A6 · round1 · names #2DD4BF</span>
+</div><div style="display: flex; flex-direction: column; gap: 8px">
+<div style="height: 72px; border-radius: 18px; background: #F97316; box-sizing: border-box"></div>
+<span style="font-weight: 800; font-size: 15px; line-height: 20px">Round 2</span>
+<span style="font-weight: 600; font-size: 13px; line-height: 18px; color: #B3A7C9">#F97316 · round2 · names #FB923C</span>
+</div><div style="display: flex; flex-direction: column; gap: 8px">
+<div style="height: 72px; border-radius: 18px; background: #EC4899; box-sizing: border-box"></div>
+<span style="font-weight: 800; font-size: 15px; line-height: 20px">Round 3</span>
+<span style="font-weight: 600; font-size: 13px; line-height: 18px; color: #B3A7C9">#EC4899 · round3 · names #F472B6</span>
+</div><div style="display: flex; flex-direction: column; gap: 8px">
+<div style="height: 72px; border-radius: 18px; background: #06040C; box-sizing: border-box"></div>
+<span style="font-weight: 800; font-size: 15px; line-height: 20px">Scrim</span>
+<span style="font-weight: 600; font-size: 13px; line-height: 18px; color: #B3A7C9">#06040C · scrim @ 74%</span>
+</div></div>
+</section>
+<section style="display: flex; flex-direction: column; gap: 16px">
+<div style="display: flex; flex-direction: column; gap: 4px"><h2 style="margin: 0; font-weight: 800; font-size: 26px; line-height: 32px">Card format families</h2><p style="margin: 0; font-weight: 600; font-size: 15px; line-height: 20px; color: #B3A7C9">14 formats, 5 badge colors.</p></div>
+<div style="display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 16px"><div style="border-radius: 20px; background: #19121F; border: 1.5px solid #2F2540; padding: 16px; display: flex; flex-direction: column; gap: 10px">
+<span><span style="display: inline-flex; align-items: center; height: 34px; padding: 0 16px; border-radius: 17px; background: #B8F35A; color: #0B1A06; font-weight: 800; font-size: 14px; letter-spacing: 0.1em; white-space: nowrap">IN PLAY</span></span>
+<span style="font-weight: 600; font-size: 14px; line-height: 19px; color: #B3A7C9">Rule · Curse · Pair — go to the Rules sheet</span>
+<span style="font-weight: 600; font-size: 13px; color: #8E83A3">#B8F35A on #0B1A06</span>
+</div><div style="border-radius: 20px; background: #19121F; border: 1.5px solid #2F2540; padding: 16px; display: flex; flex-direction: column; gap: 10px">
+<span><span style="display: inline-flex; align-items: center; height: 34px; padding: 0 16px; border-radius: 17px; background: #60A5FA; color: #04152E; font-weight: 800; font-size: 14px; letter-spacing: 0.1em; white-space: nowrap">POINT &amp; VOTE</span></span>
+<span style="font-weight: 600; font-size: 14px; line-height: 19px; color: #B3A7C9">Most likely to · Vote · Would you rather · Ranking</span>
+<span style="font-weight: 600; font-size: 13px; color: #8E83A3">#60A5FA on #04152E</span>
+</div><div style="border-radius: 20px; background: #19121F; border: 1.5px solid #2F2540; padding: 16px; display: flex; flex-direction: column; gap: 10px">
+<span><span style="display: inline-flex; align-items: center; height: 34px; padding: 0 16px; border-radius: 17px; background: #FBBF24; color: #1F1400; font-weight: 800; font-size: 14px; letter-spacing: 0.1em; white-space: nowrap">SPOTLIGHT</span></span>
+<span style="font-weight: 600; font-size: 14px; line-height: 19px; color: #B3A7C9">Confession · Hot seat · Double or nothing · Host intro</span>
+<span style="font-weight: 600; font-size: 13px; color: #8E83A3">#FBBF24 on #1F1400</span>
+</div><div style="border-radius: 20px; background: #19121F; border: 1.5px solid #2F2540; padding: 16px; display: flex; flex-direction: column; gap: 10px">
+<span><span style="display: inline-flex; align-items: center; height: 34px; padding: 0 16px; border-radius: 17px; background: #A78BFA; color: #140A2E; font-weight: 800; font-size: 14px; letter-spacing: 0.1em; white-space: nowrap">GROUP PLAY</span></span>
+<span style="font-weight: 600; font-size: 14px; line-height: 19px; color: #B3A7C9">Categories · Group</span>
+<span style="font-weight: 600; font-size: 13px; color: #8E83A3">#A78BFA on #140A2E</span>
+</div><div style="border-radius: 20px; background: #19121F; border: 1.5px solid #2F2540; padding: 16px; display: flex; flex-direction: column; gap: 10px">
+<span><span style="display: inline-flex; align-items: center; height: 34px; padding: 0 16px; border-radius: 17px; background: #FB7185; color: #2A0610; font-weight: 800; font-size: 14px; letter-spacing: 0.1em; white-space: nowrap">GIVE OUT</span></span>
+<span style="font-weight: 600; font-size: 14px; line-height: 19px; color: #B3A7C9">Give out</span>
+<span style="font-weight: 600; font-size: 13px; color: #8E83A3">#FB7185 on #2A0610</span>
+</div></div>
+</section>
+<section style="display: flex; flex-direction: column; gap: 16px">
+<div style="display: flex; flex-direction: column; gap: 4px"><h2 style="margin: 0; font-weight: 800; font-size: 26px; line-height: 32px">Type scale</h2></div>
+<div style="display: flex; flex-direction: column; gap: 0"><div style="display: grid; grid-template-columns: 200px 160px minmax(0, 1fr); gap: 16px; align-items: center; padding: 10px 0; border-bottom: 1px solid #2F2540">
+<span style="font-weight: 800; font-size: 16px">Display</span>
+<span style="font-weight: 600; font-size: 14px; color: #B3A7C9">50/56 · 800</span>
+<span style="font-weight: 800; font-size: 50px; line-height: 56px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis">Hoppy Hour</span>
+</div><div style="display: grid; grid-template-columns: 200px 160px minmax(0, 1fr); gap: 16px; align-items: center; padding: 10px 0; border-bottom: 1px solid #2F2540">
+<span style="font-weight: 800; font-size: 16px">Title</span>
+<span style="font-weight: 600; font-size: 14px; color: #B3A7C9">34/40 · 800</span>
+<span style="font-weight: 800; font-size: 34px; line-height: 40px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis">Add Players</span>
+</div><div style="display: grid; grid-template-columns: 200px 160px minmax(0, 1fr); gap: 16px; align-items: center; padding: 10px 0; border-bottom: 1px solid #2F2540">
+<span style="font-weight: 800; font-size: 16px">Card text</span>
+<span style="font-weight: 600; font-size: 14px; color: #B3A7C9">31/39 · 700</span>
+<span style="font-weight: 700; font-size: 31px; line-height: 39px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis">Ana says “ribbit”. Min 28 pt, never smaller.</span>
+</div><div style="display: grid; grid-template-columns: 200px 160px minmax(0, 1fr); gap: 16px; align-items: center; padding: 10px 0; border-bottom: 1px solid #2F2540">
+<span style="font-weight: 800; font-size: 16px">Heading</span>
+<span style="font-weight: 600; font-size: 14px; color: #B3A7C9">24/30 · 800</span>
+<span style="font-weight: 800; font-size: 24px; line-height: 30px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis">Rules &amp; curses in play</span>
+</div><div style="display: grid; grid-template-columns: 200px 160px minmax(0, 1fr); gap: 16px; align-items: center; padding: 10px 0; border-bottom: 1px solid #2F2540">
+<span style="font-weight: 800; font-size: 16px">Button</span>
+<span style="font-weight: 600; font-size: 14px; color: #B3A7C9">20/24 · 800</span>
+<span style="font-weight: 800; font-size: 20px; line-height: 24px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis">Start Game</span>
+</div><div style="display: grid; grid-template-columns: 200px 160px minmax(0, 1fr); gap: 16px; align-items: center; padding: 10px 0; border-bottom: 1px solid #2F2540">
+<span style="font-weight: 800; font-size: 16px">Body</span>
+<span style="font-weight: 600; font-size: 14px; color: #B3A7C9">17/23 · 600</span>
+<span style="font-weight: 600; font-size: 17px; line-height: 23px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis">You’ll lose this deck and every rule in play.</span>
+</div><div style="display: grid; grid-template-columns: 200px 160px minmax(0, 1fr); gap: 16px; align-items: center; padding: 10px 0; border-bottom: 1px solid #2F2540">
+<span style="font-weight: 800; font-size: 16px">Label</span>
+<span style="font-weight: 600; font-size: 14px; color: #B3A7C9">15/20 · 700</span>
+<span style="font-weight: 700; font-size: 15px; line-height: 20px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis">Tap anywhere to continue</span>
+</div><div style="display: grid; grid-template-columns: 200px 160px minmax(0, 1fr); gap: 16px; align-items: center; padding: 10px 0; border-bottom: 1px solid #2F2540">
+<span style="font-weight: 800; font-size: 16px">Caption</span>
+<span style="font-weight: 600; font-size: 14px; color: #B3A7C9">13/18 · 600</span>
+<span style="font-weight: 600; font-size: 13px; line-height: 18px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis">Drink responsibly. Never drink and drive.</span>
+</div><p style="margin: 12px 0 0; font-weight: 600; font-size: 14px; line-height: 20px; color: #B3A7C9">Outfit (Google Fonts, expo-font). Badge: 14/800, +10% tracking, uppercase. Menus and sheets scale with Dynamic Type (allowFontScaling, cap 1.4×); card text grows with the card and shrinks no lower than 28 pt.</p></div>
+</section>
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 40px"><section style="display: flex; flex-direction: column; gap: 16px">
+<div style="display: flex; flex-direction: column; gap: 4px"><h2 style="margin: 0; font-weight: 800; font-size: 26px; line-height: 32px">Spacing</h2><p style="margin: 0; font-weight: 600; font-size: 15px; line-height: 20px; color: #B3A7C9">Base unit 4. Screen margins 16, card padding 24, sheet padding 20.</p></div>
+<div style="display: flex; align-items: flex-end; gap: 18px"><div style="display: flex; flex-direction: column; align-items: center; gap: 8px"><span style="width: 4px; height: 4px; border-radius: 3px; background: #E879F9"></span><span style="font-weight: 700; font-size: 13px; color: #B3A7C9">4</span></div><div style="display: flex; flex-direction: column; align-items: center; gap: 8px"><span style="width: 8px; height: 8px; border-radius: 3px; background: #E879F9"></span><span style="font-weight: 700; font-size: 13px; color: #B3A7C9">8</span></div><div style="display: flex; flex-direction: column; align-items: center; gap: 8px"><span style="width: 12px; height: 12px; border-radius: 3px; background: #E879F9"></span><span style="font-weight: 700; font-size: 13px; color: #B3A7C9">12</span></div><div style="display: flex; flex-direction: column; align-items: center; gap: 8px"><span style="width: 16px; height: 16px; border-radius: 3px; background: #E879F9"></span><span style="font-weight: 700; font-size: 13px; color: #B3A7C9">16</span></div><div style="display: flex; flex-direction: column; align-items: center; gap: 8px"><span style="width: 20px; height: 20px; border-radius: 3px; background: #E879F9"></span><span style="font-weight: 700; font-size: 13px; color: #B3A7C9">20</span></div><div style="display: flex; flex-direction: column; align-items: center; gap: 8px"><span style="width: 24px; height: 24px; border-radius: 3px; background: #E879F9"></span><span style="font-weight: 700; font-size: 13px; color: #B3A7C9">24</span></div><div style="display: flex; flex-direction: column; align-items: center; gap: 8px"><span style="width: 32px; height: 32px; border-radius: 3px; background: #E879F9"></span><span style="font-weight: 700; font-size: 13px; color: #B3A7C9">32</span></div><div style="display: flex; flex-direction: column; align-items: center; gap: 8px"><span style="width: 48px; height: 48px; border-radius: 3px; background: #E879F9"></span><span style="font-weight: 700; font-size: 13px; color: #B3A7C9">48</span></div></div>
+</section><section style="display: flex; flex-direction: column; gap: 16px">
+<div style="display: flex; flex-direction: column; gap: 4px"><h2 style="margin: 0; font-weight: 800; font-size: 26px; line-height: 32px">Corner radius</h2><p style="margin: 0; font-weight: 600; font-size: 15px; line-height: 20px; color: #B3A7C9">Pills use height ÷ 2.</p></div>
+<div style="display: flex; align-items: flex-end; gap: 18px"><div style="display: flex; flex-direction: column; align-items: center; gap: 8px"><span style="width: 76px; height: 76px; border-top-left-radius: 14px; border-top: 3px solid #E879F9; border-left: 3px solid #E879F9; box-sizing: border-box"></span><span style="font-weight: 700; font-size: 13px; color: #B3A7C9; text-align: center">14 · chip</span></div><div style="display: flex; flex-direction: column; align-items: center; gap: 8px"><span style="width: 76px; height: 76px; border-top-left-radius: 20px; border-top: 3px solid #E879F9; border-left: 3px solid #E879F9; box-sizing: border-box"></span><span style="font-weight: 700; font-size: 13px; color: #B3A7C9; text-align: center">20 · input</span></div><div style="display: flex; flex-direction: column; align-items: center; gap: 8px"><span style="width: 76px; height: 76px; border-top-left-radius: 22px; border-top: 3px solid #E879F9; border-left: 3px solid #E879F9; box-sizing: border-box"></span><span style="font-weight: 700; font-size: 13px; color: #B3A7C9; text-align: center">22 · button</span></div><div style="display: flex; flex-direction: column; align-items: center; gap: 8px"><span style="width: 76px; height: 76px; border-top-left-radius: 28px; border-top: 3px solid #E879F9; border-left: 3px solid #E879F9; box-sizing: border-box"></span><span style="font-weight: 700; font-size: 13px; color: #B3A7C9; text-align: center">28 · tile</span></div><div style="display: flex; flex-direction: column; align-items: center; gap: 8px"><span style="width: 76px; height: 76px; border-top-left-radius: 32px; border-top: 3px solid #E879F9; border-left: 3px solid #E879F9; box-sizing: border-box"></span><span style="font-weight: 700; font-size: 13px; color: #B3A7C9; text-align: center">32 · sheet</span></div><div style="display: flex; flex-direction: column; align-items: center; gap: 8px"><span style="width: 76px; height: 76px; border-top-left-radius: 36px; border-top: 3px solid #E879F9; border-left: 3px solid #E879F9; box-sizing: border-box"></span><span style="font-weight: 700; font-size: 13px; color: #B3A7C9; text-align: center">36 · card</span></div></div>
+</section></div>
+<section style="display: flex; flex-direction: column; gap: 16px">
+<div style="display: flex; flex-direction: column; gap: 4px"><h2 style="margin: 0; font-weight: 800; font-size: 26px; line-height: 32px">Components</h2></div>
+<div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px">
+<div style="display: flex; flex-direction: column; gap: 10px"><span style="font-weight: 700; font-size: 13px; color: #B3A7C9">BUTTONS · min height 60, ≥44 targets</span>
+<button style="height: 60px; width: 100%; border-radius: 22px; border: 0; background: #7EE08A; color: #0A1F0D; font-family: Outfit, sans-serif; font-weight: 800; font-size: 19px">Start Game</button><button style="height: 60px; width: 100%; border-radius: 22px; border: 0; background: #231A2F; color: #8E83A3; font-family: Outfit, sans-serif; font-weight: 800; font-size: 19px">Start Game</button><button style="height: 60px; width: 100%; border-radius: 22px; border: 2px solid #2F2540; background: #19121F; color: #F7F2FF; font-family: Outfit, sans-serif; font-weight: 800; font-size: 19px">New Players</button><button style="height: 60px; width: 100%; border-radius: 22px; border: 2px solid #F43F5E; background: transparent; color: #FDA4AF; font-family: Outfit, sans-serif; font-weight: 800; font-size: 19px">End game</button>
+<div style="display: flex; gap: 10px; align-items: center"><button aria-label="Close" style="width: 48px; height: 48px; flex: none; border-radius: 24px; border: 2px solid #2F2540; background: #19121F; color: #F7F2FF; display: flex; align-items: center; justify-content: center; padding: 0; cursor: pointer"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"></path></svg></button><button aria-label="Reshuffle" style="width: 48px; height: 48px; flex: none; border-radius: 24px; border: 2px solid #2F2540; background: #19121F; color: #F7F2FF; display: flex; align-items: center; justify-content: center; padding: 0; cursor: pointer"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7h3.5c2 0 3.2.9 4.3 2.6l2.4 4.8c1.1 1.7 2.3 2.6 4.3 2.6H21"></path><path d="M3 17h3.5c1.4 0 2.4-.4 3.2-1.3M14.3 8.3C15.1 7.4 16.1 7 17.5 7H21"></path><path d="M18 4l3 3-3 3M18 14l3 3-3 3"></path></svg></button><button style="height: 60px; flex: 1; border-radius: 30px; border: 2px solid #2F2540; background: #19121F; color: #F7F2FF; display: flex; align-items: center; justify-content: center; gap: 8px; font-family: Outfit, sans-serif; font-weight: 800; font-size: 17px"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5"></circle><path d="M12 11v6"></path><path d="M12 7.5h.01"></path></svg>Rules<span style="min-width: 26px; height: 26px; border-radius: 13px; background: #FACC15; color: #1A1400; font-size: 15px; line-height: 26px; text-align: center">3</span></button></div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 10px"><span style="font-weight: 700; font-size: 13px; color: #B3A7C9">NAME FIELD · 20 characters max</span>
+<div style="height: 60px; border-radius: 20px; border: 2px solid #2F2540; background: #19121F; box-sizing: border-box; display: flex; align-items: center; padding: 0 18px; font-weight: 600; font-size: 18px; color: #8E83A3">Enter a name…</div><div style="height: 60px; border-radius: 20px; border: 2px solid #E879F9; background: #19121F; box-sizing: border-box; display: flex; align-items: center; padding: 0 18px; font-weight: 600; font-size: 18px; color: #F7F2FF">Priya</div><div style="height: 60px; border-radius: 20px; border: 2px solid #F43F5E; background: #19121F; box-sizing: border-box; display: flex; align-items: center; padding: 0 18px; font-weight: 600; font-size: 18px; color: #F7F2FF">Ana</div><span style="font-weight: 700; font-size: 14px; color: #FDA4AF; margin-top: -4px">Ana is already playing. Try a nickname.</span><div style="height: 60px; border-radius: 20px; border: 2px solid #2F2540; background: #120D19; box-sizing: border-box; display: flex; align-items: center; padding: 0 18px; font-weight: 600; font-size: 18px; color: #8E83A3">Max players reached</div>
+<span style="font-weight: 700; font-size: 13px; color: #B3A7C9">CHIPS</span><div style="display: flex; flex-wrap: wrap; gap: 8px"><span style="height: 36px; padding: 0 14px; border-radius: 18px; background: #231A2F; border: 1.5px solid #2F2540; box-sizing: border-box; font-weight: 700; font-size: 15px; line-height: 33px">Ben</span><span style="height: 36px; padding: 0 14px; border-radius: 18px; background: #231A2F; border: 2px solid #7EE08A; box-sizing: border-box; font-weight: 700; font-size: 15px; line-height: 32px">Ana · just added</span></div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 10px"><span style="font-weight: 700; font-size: 13px; color: #B3A7C9">BOTTOM SHEET</span>
+<div style="position: relative; height: 420px; border-radius: 24px; background: rgba(6,4,12,0.74); overflow: hidden; border: 1.5px solid #2F2540">
+<div style="position: absolute; left: 0; right: 0; bottom: 0; height: 300px; border-radius: 32px 32px 0 0; background: #19121F; border-top: 1.5px solid #2F2540; box-sizing: border-box; padding: 10px 20px; display: flex; flex-direction: column; gap: 14px">
+<span style="align-self: center; width: 40px; height: 5px; border-radius: 3px; background: #4A3D5E"></span>
+<div style="display: flex; justify-content: space-between; align-items: center"><span style="font-weight: 800; font-size: 22px">Sheet title</span><button aria-label="Close" style="width: 44px; height: 44px; flex: none; border-radius: 22px; border: 2px solid #2F2540; background: #19121F; color: #F7F2FF; display: flex; align-items: center; justify-content: center; padding: 0; cursor: pointer"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"></path></svg></button></div>
+<div style="height: 70px; border-radius: 20px; background: #231A2F"></div>
+<div style="height: 70px; border-radius: 20px; background: #231A2F"></div>
+</div>
+<span style="position: absolute; top: 16px; left: 16px; right: 16px; font-weight: 600; font-size: 13px; line-height: 18px; color: #E9DDFB">Scrim 74% · tap to close · card underneath never advances</span>
+</div>
+<span style="font-weight: 600; font-size: 14px; line-height: 20px; color: #B3A7C9">Radius 32 top · grabber 40×5 · padding 20 + safe area · header row 44 with close · max height 85% then the list scrolls · closes by ×, scrim tap or swipe down · sits above the keyboard.</span>
+</div></div>
+</section>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1200,"height":2340}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return {};
+  }
+}
+</script>
+</body>
+</html>

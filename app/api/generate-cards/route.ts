@@ -2,7 +2,7 @@ import Anthropic from "@anthropic-ai/sdk";
 import { NextResponse } from "next/server";
 import fs from "fs";
 import path from "path";
-import { CardCategory, CardFeedback, Round } from "@/types/game";
+import { CardCategory, CardFeedback, Round } from "@game-core/types";
 
 // ─── Request / Response shapes ───────────────────────────────────────────────
 
@@ -96,7 +96,7 @@ function loadFeedbackSummary(): string {
 
 function buildSystemPrompt(players: string[], round: Round): string {
   const playerList = players.join(", ");
-  return `You are a hilarious, unhinged, out-of-pocket card writer for an adults-only drinking party game called Papa's Picolo.
+  return `You are a hilarious, unhinged, out-of-pocket card writer for an adults-only drinking party game called Hoppy Hour.
 
 PLAYERS IN THIS GAME: ${playerList}
 
@@ -108,7 +108,7 @@ IMPORTANT — TONE RULES:
 - DO NOT make cards sexual. No hookup questions, no body count, no "who would you sleep with" type content.
 - DO NOT require showing phones, doing impressions, or physical actions. All prompts must be answerable VERBALLY.
 - Focus on: drunk stories, embarrassing confessions, petty behavior, unhinged opinions, would-you-rather dilemmas, never-have-I-ever scenarios, roasting each other, chaotic rules, drink assignments, and alcohol-fueled chaos.
-- Think Picolo-style: direct drink assignments ("drink 3 sips"), group conditions ("everyone who has..."), verbal confessions, hot takes, and absurd hypotheticals.
+- Use these styles: direct drink assignments ("drink 3 sips"), group conditions ("everyone who has..."), verbal confessions, hot takes, and absurd hypotheticals.
 - Be creative and wild — rated R humor, out of pocket, but not sexual.
 
 IMPORTANT — FORMAT RULES:

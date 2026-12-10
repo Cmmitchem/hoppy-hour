@@ -1,7 +1,7 @@
 import { NextResponse } from "next/server";
 import fs from "fs";
 import path from "path";
-import { CardFeedback } from "@/types/game";
+import { CardFeedback } from "@game-core/types";
 
 const FEEDBACK_DIR = path.join(process.cwd(), "data");
 const FEEDBACK_FILE = path.join(FEEDBACK_DIR, "feedback.json");

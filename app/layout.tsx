@@ -14,13 +14,13 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Papa's Picolo",
+  title: "Hoppy Hour",
   description: "The ultimate drinking card game",
   manifest: "/manifest.json",
   appleWebApp: {
     capable: true,
     statusBarStyle: "black-translucent",
-    title: "Papa's Picolo",
+    title: "Hoppy Hour",
   },
   other: {
     "mobile-web-app-capable": "yes",

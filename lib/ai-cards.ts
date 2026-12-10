@@ -1,4 +1,4 @@
-import { HydratedCard, Player, Round } from "@/types/game";
+import { HydratedCard, Player, Round } from "@game-core/types";
 
 interface ApiCard {
   id: string;

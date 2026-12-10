@@ -12,6 +12,10 @@ const eslintConfig = defineConfig([
     "out/**",
     "build/**",
     "next-env.d.ts",
+    // The iPhone app has its own lint setup (npx expo lint in apps/mobile).
+    "apps/**",
+    // Older copies of the project made by Claude Code worktrees.
+    ".claude/**",
   ]),
 ]);
 

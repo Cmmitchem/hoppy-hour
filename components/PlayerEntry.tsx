@@ -1,7 +1,7 @@
 "use client";
 
 import { useGame } from "@/lib/game-context";
-import { GamePhase } from "@/types/game";
+import { GamePhase } from "@game-core/types";
 import { useCallback, useEffect, useRef, useState } from "react";
 
 const MAX_PLAYERS = 10;

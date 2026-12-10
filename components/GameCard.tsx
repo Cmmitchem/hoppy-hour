@@ -2,8 +2,10 @@
 
 import { useGame } from "@/lib/game-context";
 import { submitCardFeedback } from "@/lib/feedback";
-import { CardCategory, Round } from "@/types/game";
+import { CardCategory, Round } from "@game-core/types";
 import { useCallback, useEffect, useRef, useState } from "react";
+import AddPlayerSheet from "./AddPlayerSheet";
+import RulesSheet from "./RulesSheet";
 
 // ─── Helpers ────────────────────────────────────────────────────────────────
 
@@ -112,6 +114,10 @@ export default function GameCard() {
   // Ref to prevent double-firing on rapid taps
   const advancingRef = useRef(false);
 
+  // Which bottom sheet is open, if any
+  const [sheet, setSheet] = useState<"rules" | "addPlayer" | null>(null);
+  const closeSheet = useCallback(() => setSheet(null), []);
+
   // Feedback state
   const [feedbackRating, setFeedbackRating] = useState<"up" | "down" | null>(null);
   const [showCommentField, setShowCommentField] = useState(false);
@@ -154,7 +160,7 @@ export default function GameCard() {
   );
 
   const handleAdvance = useCallback(() => {
-    if (advancingRef.current || showRoundBanner || refreshing) return;
+    if (advancingRef.current || showRoundBanner || refreshing || sheet) return;
 
     // If comment field is open, dismiss it instead of advancing
     if (showCommentField) {
@@ -183,11 +189,12 @@ export default function GameCard() {
         advancingRef.current = false;
       }, 350);
     }, 120);
-  }, [dispatch, showRoundBanner, refreshing, showCommentField, feedbackRating, feedbackSent, doSubmitFeedback]);
+  }, [dispatch, showRoundBanner, refreshing, sheet, showCommentField, feedbackRating, feedbackSent, doSubmitFeedback]);
 
   // Keyboard support
   useEffect(() => {
     function onKey(e: KeyboardEvent) {
+      if (sheet) return;
       if (e.code === "Space" || e.code === "ArrowRight" || e.code === "Enter") {
         e.preventDefault();
         handleAdvance();
@@ -195,7 +202,7 @@ export default function GameCard() {
     }
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
-  }, [handleAdvance]);
+  }, [handleAdvance, sheet]);
 
   if (!card) return null;
 
@@ -312,8 +319,8 @@ export default function GameCard() {
               setAnimKey((k) => k + 1);
             }}
             className="rounded-lg p-1.5 text-zinc-500 transition-colors hover:bg-zinc-800 hover:text-zinc-300 active:scale-90 disabled:opacity-40"
-            aria-label="Refresh cards"
-            title="Generate new cards"
+            aria-label="Reshuffle cards"
+            title="Reshuffle cards"
           >
             <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
               <path d="M21 12a9 9 0 1 1-9-9c2.52 0 4.93 1 6.74 2.74L21 8" />
@@ -454,6 +461,56 @@ export default function GameCard() {
           Tap anywhere to continue
         </p>
       </div>
+
+      {/* Bottom bar — rules list and add player, within thumb reach */}
+      <div className="flex items-center justify-between px-4 pb-[max(0.75rem,env(safe-area-inset-bottom))] pt-1">
+        <button
+          type="button"
+          onClick={(e) => {
+            e.stopPropagation();
+            setSheet("rules");
+          }}
+          aria-label={`Rules and curses in play: ${state.activeRules.length}`}
+          className="relative flex h-11 items-center gap-2 rounded-full px-3 text-sm font-semibold text-zinc-400 transition-colors hover:bg-zinc-800 hover:text-white active:scale-95"
+        >
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="10" />
+            <line x1="12" y1="16" x2="12" y2="12" />
+            <line x1="12" y1="8" x2="12.01" y2="8" />
+          </svg>
+          Rules
+          {state.activeRules.length > 0 && (
+            <span
+              key={state.activeRules.length}
+              className="animate-round-banner flex h-5 min-w-5 items-center justify-center rounded-full px-1.5 text-xs font-extrabold text-black"
+              style={{ background: "#eab308" }}
+            >
+              {state.activeRules.length}
+            </span>
+          )}
+        </button>
+
+        <button
+          type="button"
+          onClick={(e) => {
+            e.stopPropagation();
+            setSheet("addPlayer");
+          }}
+          aria-label="Add a player"
+          className="flex h-11 items-center gap-2 rounded-full px-3 text-sm font-semibold text-zinc-400 transition-colors hover:bg-zinc-800 hover:text-white active:scale-95"
+        >
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+            <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" />
+            <circle cx="9" cy="7" r="4" />
+            <line x1="19" y1="8" x2="19" y2="14" />
+            <line x1="22" y1="11" x2="16" y2="11" />
+          </svg>
+          Add player
+        </button>
+      </div>
+
+      {sheet === "rules" && <RulesSheet onClose={closeSheet} />}
+      {sheet === "addPlayer" && <AddPlayerSheet onClose={closeSheet} />}
 
       {/* Refresh loading overlay */}
       {refreshing && (

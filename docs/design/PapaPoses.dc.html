@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Papa poses</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+</style>
+</helmet>
+<div style="width: 1200px; height: 520px; position: relative; overflow: hidden; background: #0D0A14; font-family: Outfit, system-ui, sans-serif; color: #F7F2FF">
+<div style="position: absolute; inset: 0; padding: 48px; display: flex; flex-direction: column; gap: 32px">
+<div style="display: flex; flex-direction: column; gap: 6px">
+<h1 style="margin: 0; font-weight: 800; font-size: 36px; line-height: 42px">Papa · 4 poses</h1>
+<p style="margin: 0; font-weight: 600; font-size: 17px; line-height: 22px; color: #B3A7C9">One SVG component, one prop: pose = home | r2 | r3 | over. Gets more trouble each round.</p>
+</div>
+<div style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 24px"><div style="display: flex; flex-direction: column; align-items: center; gap: 10px; text-align: center">
+<div style="width: 240px; height: 240px; border-radius: 32px; background: #19121F; display: flex; align-items: center; justify-content: center"><dc-import name="PapaPose" pose="home" size="210" hint-size="210px,210px"></dc-import></div>
+<span style="font-weight: 800; font-size: 19px; line-height: 24px">Home</span>
+<span style="font-weight: 600; font-size: 15px; line-height: 20px; color: #B3A7C9">Smug, cocktail in hand</span>
+</div><div style="display: flex; flex-direction: column; align-items: center; gap: 10px; text-align: center">
+<div style="width: 240px; height: 240px; border-radius: 32px; background: #19121F; display: flex; align-items: center; justify-content: center"><dc-import name="PapaPose" pose="r2" size="210" hint-size="210px,210px"></dc-import></div>
+<span style="font-weight: 800; font-size: 19px; line-height: 24px">Round 2 · Crazy</span>
+<span style="font-weight: 600; font-size: 15px; line-height: 20px; color: #B3A7C9">Party hat, side-eye, double shots</span>
+</div><div style="display: flex; flex-direction: column; align-items: center; gap: 10px; text-align: center">
+<div style="width: 240px; height: 240px; border-radius: 32px; background: #19121F; display: flex; align-items: center; justify-content: center"><dc-import name="PapaPose" pose="r3" size="210" hint-size="210px,210px"></dc-import></div>
+<span style="font-weight: 800; font-size: 19px; line-height: 24px">Round 3 · Welcome to Hell</span>
+<span style="font-weight: 600; font-size: 15px; line-height: 20px; color: #B3A7C9">Horns, pink eyes, flaming shot</span>
+</div><div style="display: flex; flex-direction: column; align-items: center; gap: 10px; text-align: center">
+<div style="width: 240px; height: 240px; border-radius: 32px; background: #19121F; display: flex; align-items: center; justify-content: center"><dc-import name="PapaPose" pose="over" size="210" hint-size="210px,210px"></dc-import></div>
+<span style="font-weight: 800; font-size: 19px; line-height: 24px">Game over</span>
+<span style="font-weight: 600; font-size: 15px; line-height: 20px; color: #B3A7C9">Beaming, trophy up</span>
+</div></div>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1200,"height":520}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return {};
+  }
+}
+</script>
+</body>
+</html>

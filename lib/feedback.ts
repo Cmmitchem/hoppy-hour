@@ -1,4 +1,4 @@
-import { CardFeedback } from "@/types/game";
+import { CardFeedback } from "@game-core/types";
 
 /**
  * Submits card feedback to the server. Never throws — fire-and-forget.

@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Round 2 transition</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+</style>
+</helmet>
+<div style="width: 393px; height: 852px; position: relative; overflow: hidden; background: #0D0A14; font-family: Outfit, system-ui, sans-serif; color: #F7F2FF">
+<svg viewBox="0 0 393 852" width="393" height="852" aria-hidden="true" style="position: absolute; inset: 0; display: block">
+<circle cx="196" cy="360" r="300" fill="#F97316" opacity="0.12"></circle>
+<circle cx="196" cy="360" r="200" fill="#F97316" opacity="0.16"></circle>
+<circle cx="196" cy="360" r="120" fill="#F97316" opacity="0.18"></circle>
+</svg>
+
+<div role="status" style="position: absolute; top: 150px; left: 24px; right: 24px; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 0">
+<p style="margin: 0 0 8px; font-weight: 800; font-size: 18px; letter-spacing: 0.2em; color: #B3A7C9">NEXT UP</p>
+<dc-import name="PapaPose" pose="r2" size="260" hint-size="260px,260px"></dc-import>
+<p style="margin: 18px 0 0; font-weight: 800; font-size: 56px; line-height: 60px; color: #FB923C">Round 2</p>
+<p style="margin: 4px 0 0; font-weight: 800; font-size: 34px; line-height: 40px">Crazy</p>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":393,"height":852}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return {};
+  }
+}
+</script>
+</body>
+</html>

@@ -243,3 +243,18 @@ html, body {
 .animate-slide-in {
   animation: slide-in-right 0.22s ease-out both;
 }
+
+/* ─── Bottom sheet (rules list, add player) ───────────────────────────────── */
+
+@keyframes sheet-up {
+  0%   { transform: translateY(100%); }
+  100% { transform: translateY(0); }
+}
+
+.animate-sheet-up {
+  animation: sheet-up 0.28s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-sheet-up { animation: none; }
+}

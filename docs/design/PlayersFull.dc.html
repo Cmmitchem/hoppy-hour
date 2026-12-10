@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Add players, 10 players</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+</style>
+</helmet>
+<div style="width: 393px; height: 852px; position: relative; overflow: hidden; background: #0D0A14; font-family: Outfit, system-ui, sans-serif; color: #F7F2FF">
+<div style="position: absolute; top: 62px; left: 16px; right: 16px; display: flex; align-items: center; justify-content: space-between">
+<a href="Home.dc.html" aria-label="Back to home" style="width: 48px; height: 48px; border-radius: 24px; border: 2px solid #2F2540; background: #19121F; color: #F7F2FF; display: flex; align-items: center; justify-content: center; box-sizing: border-box"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"></path></svg></a>
+</div>
+<div style="position: absolute; top: 124px; left: 20px; right: 20px; display: flex; align-items: center; justify-content: space-between; gap: 12px">
+<h1 style="margin: 0; font-weight: 800; font-size: 34px; line-height: 40px">Add Players</h1>
+<span aria-label="10 of 10 players" style="height: 34px; padding: 0 14px; border-radius: 17px; background: #2A1F36; color: #E9DDFB; font-weight: 800; font-size: 16px; line-height: 34px">10/10</span>
+</div>
+
+<div style="position: absolute; top: 184px; left: 16px; right: 16px; display: flex; gap: 10px; ">
+<label style="flex: 1; min-width: 0; height: 60px; box-sizing: border-box; border-radius: 20px; border: 2px solid #2F2540; background: #120D19; display: flex; align-items: center; padding: 0 18px; gap: 8px">
+<span style="position: absolute; width: 1px; height: 1px; overflow: hidden">Player name</span>
+<span style="flex: 1; min-width: 0; font-weight: 600; font-size: 19px; color: #8E83A3; white-space: nowrap; overflow: hidden; text-overflow: ellipsis">Enter a name…</span>
+
+<span style="font-weight: 600; font-size: 13px; color: #8E83A3">0/20</span>
+</label>
+<button aria-label="Add player" disabled style="width: 60px; height: 60px; flex: none; border-radius: 20px; border: 0; background: #231A2F; color: #8E83A3; display: flex; align-items: center; justify-content: center; padding: 0"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"></path></svg></button>
+</div>
+<p style="position: absolute; top: 250px; left: 22px; right: 22px; margin: 0; font-weight: 700; font-size: 14px; line-height: 18px; color: #B3A7C9">Max players reached.</p>
+<div style="position: absolute; top: 282px; left: 16px; right: 16px; height: 440px; overflow: hidden; display: flex; flex-direction: column; gap: 8px">
+<div style="height: 60px; flex: none; box-sizing: border-box; border-radius: 20px; background: #19121F; border: 1.5px solid #2F2540; display: flex; align-items: center; gap: 12px; padding: 0 6px 0 10px">
+<span aria-hidden="true" style="width: 40px; height: 40px; flex: none; border-radius: 20px; background: #14B8A6; color: #0D0A14; font-weight: 800; font-size: 17px; line-height: 40px; text-align: center">1</span>
+<span style="flex: 1; min-width: 0; font-weight: 700; font-size: 18px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis">Ana</span>
+<button aria-label="Remove Ana" style="width: 48px; height: 48px; flex: none; border: 0; border-radius: 24px; background: transparent; color: #B3A7C9; display: flex; align-items: center; justify-content: center; padding: 0"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"></path></svg></button>
+</div><div style="height: 60px; flex: none; box-sizing: border-box; border-radius: 20px; background: #19121F; border: 1.5px solid #2F2540; display: flex; align-items: center; gap: 12px; padding: 0 6px 0 10px">
+<span aria-hidden="true" style="width: 40px; height: 40px; flex: none; border-radius: 20px; background: #F97316; color: #0D0A14; font-weight: 800; font-size: 17px; line-height: 40px; text-align: center">2</span>
+<span style="flex: 1; min-width: 0; font-weight: 700; font-size: 18px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis">Ben</span>
+<button aria-label="Remove Ben" style="width: 48px; height: 48px; flex: none; border: 0; border-radius: 24px; background: transparent; color: #B3A7C9; display: flex; align-items: center; justify-content: center; padding: 0"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"></path></svg></button>
+</div><div style="height: 60px; flex: none; box-sizing: border-box; border-radius: 20px; background: #19121F; border: 1.5px solid #2F2540; display: flex; align-items: center; gap: 12px; padding: 0 6px 0 10px">
+<span aria-hidden="true" style="width: 40px; height: 40px; flex: none; border-radius: 20px; background: #EC4899; color: #0D0A14; font-weight: 800; font-size: 17px; line-height: 40px; text-align: center">3</span>
+<span style="flex: 1; min-width: 0; font-weight: 700; font-size: 18px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis">Cam</span>
+<button aria-label="Remove Cam" style="width: 48px; height: 48px; flex: none; border: 0; border-radius: 24px; background: transparent; color: #B3A7C9; display: flex; align-items: center; justify-content: center; padding: 0"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"></path></svg></button>
+</div><div style="height: 60px; flex: none; box-sizing: border-box; border-radius: 20px; background: #19121F; border: 1.5px solid #2F2540; display: flex; align-items: center; gap: 12px; padding: 0 6px 0 10px">
+<span aria-hidden="true" style="width: 40px; height: 40px; flex: none; border-radius: 20px; background: #A78BFA; color: #0D0A14; font-weight: 800; font-size: 17px; line-height: 40px; text-align: center">4</span>
+<span style="flex: 1; min-width: 0; font-weight: 700; font-size: 18px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis">Dee</span>
+<button aria-label="Remove Dee" style="width: 48px; height: 48px; flex: none; border: 0; border-radius: 24px; background: transparent; color: #B3A7C9; display: flex; align-items: center; justify-content: center; padding: 0"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"></path></svg></button>
+</div><div style="height: 60px; flex: none; box-sizing: border-box; border-radius: 20px; background: #19121F; border: 1.5px solid #2F2540; display: flex; align-items: center; gap: 12px; padding: 0 6px 0 10px">
+<span aria-hidden="true" style="width: 40px; height: 40px; flex: none; border-radius: 20px; background: #60A5FA; color: #0D0A14; font-weight: 800; font-size: 17px; line-height: 40px; text-align: center">5</span>
+<span style="flex: 1; min-width: 0; font-weight: 700; font-size: 18px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis">Alexandria-Josephine</span>
+<button aria-label="Remove Alexandria-Josephine" style="width: 48px; height: 48px; flex: none; border: 0; border-radius: 24px; background: transparent; color: #B3A7C9; display: flex; align-items: center; justify-content: center; padding: 0"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"></path></svg></button>
+</div><div style="height: 60px; flex: none; box-sizing: border-box; border-radius: 20px; background: #19121F; border: 1.5px solid #2F2540; display: flex; align-items: center; gap: 12px; padding: 0 6px 0 10px">
+<span aria-hidden="true" style="width: 40px; height: 40px; flex: none; border-radius: 20px; background: #FBBF24; color: #0D0A14; font-weight: 800; font-size: 17px; line-height: 40px; text-align: center">6</span>
+<span style="flex: 1; min-width: 0; font-weight: 700; font-size: 18px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis">Marcus</span>
+<button aria-label="Remove Marcus" style="width: 48px; height: 48px; flex: none; border: 0; border-radius: 24px; background: transparent; color: #B3A7C9; display: flex; align-items: center; justify-content: center; padding: 0"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"></path></svg></button>
+</div><div style="height: 60px; flex: none; box-sizing: border-box; border-radius: 20px; background: #19121F; border: 1.5px solid #2F2540; display: flex; align-items: center; gap: 12px; padding: 0 6px 0 10px">
+<span aria-hidden="true" style="width: 40px; height: 40px; flex: none; border-radius: 20px; background: #B8F35A; color: #0D0A14; font-weight: 800; font-size: 17px; line-height: 40px; text-align: center">7</span>
+<span style="flex: 1; min-width: 0; font-weight: 700; font-size: 18px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis">Priya</span>
+<button aria-label="Remove Priya" style="width: 48px; height: 48px; flex: none; border: 0; border-radius: 24px; background: transparent; color: #B3A7C9; display: flex; align-items: center; justify-content: center; padding: 0"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"></path></svg></button>
+</div><div style="height: 60px; flex: none; box-sizing: border-box; border-radius: 20px; background: #19121F; border: 1.5px solid #2F2540; display: flex; align-items: center; gap: 12px; padding: 0 6px 0 10px">
+<span aria-hidden="true" style="width: 40px; height: 40px; flex: none; border-radius: 20px; background: #FB7185; color: #0D0A14; font-weight: 800; font-size: 17px; line-height: 40px; text-align: center">8</span>
+<span style="flex: 1; min-width: 0; font-weight: 700; font-size: 18px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis">Jojo</span>
+<button aria-label="Remove Jojo" style="width: 48px; height: 48px; flex: none; border: 0; border-radius: 24px; background: transparent; color: #B3A7C9; display: flex; align-items: center; justify-content: center; padding: 0"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"></path></svg></button>
+</div><div style="height: 60px; flex: none; box-sizing: border-box; border-radius: 20px; background: #19121F; border: 1.5px solid #2F2540; display: flex; align-items: center; gap: 12px; padding: 0 6px 0 10px">
+<span aria-hidden="true" style="width: 40px; height: 40px; flex: none; border-radius: 20px; background: #2DD4BF; color: #0D0A14; font-weight: 800; font-size: 17px; line-height: 40px; text-align: center">9</span>
+<span style="flex: 1; min-width: 0; font-weight: 700; font-size: 18px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis">Sam</span>
+<button aria-label="Remove Sam" style="width: 48px; height: 48px; flex: none; border: 0; border-radius: 24px; background: transparent; color: #B3A7C9; display: flex; align-items: center; justify-content: center; padding: 0"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"></path></svg></button>
+</div><div style="height: 60px; flex: none; box-sizing: border-box; border-radius: 20px; background: #19121F; border: 2px solid #E879F9; display: flex; align-items: center; gap: 12px; padding: 0 6px 0 10px">
+<span aria-hidden="true" style="width: 40px; height: 40px; flex: none; border-radius: 20px; background: #E879F9; color: #0D0A14; font-weight: 800; font-size: 17px; line-height: 40px; text-align: center">10</span>
+<span style="flex: 1; min-width: 0; font-weight: 700; font-size: 18px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis">Lulu</span>
+<button aria-label="Remove Lulu" style="width: 48px; height: 48px; flex: none; border: 0; border-radius: 24px; background: transparent; color: #B3A7C9; display: flex; align-items: center; justify-content: center; padding: 0"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"></path></svg></button>
+</div>
+</div>
+<div aria-hidden="true" style="position: absolute; top: 672px; left: 0; right: 0; height: 52px; background: linear-gradient(180deg, rgba(13,10,20,0), #0D0A14)"></div>
+<span aria-hidden="true" style="position: absolute; top: 290px; right: 5px; width: 4px; height: 150px; border-radius: 2px; background: #4A3D5E"></span>
+<a href="CardR1.dc.html" style="position: absolute; top: 742px; left: 16px; right: 16px; height: 64px; border-radius: 22px; border: 0; background: #7EE08A; color: #0A1F0D; display: flex; align-items: center; justify-content: center; gap: 10px; text-decoration: none; font-family: Outfit, sans-serif; font-weight: 800; font-size: 20px; cursor: pointer">Start Game</a>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":393,"height":852}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return {};
+  }
+}
+</script>
+</body>
+</html>

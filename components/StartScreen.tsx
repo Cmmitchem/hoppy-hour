@@ -1,7 +1,7 @@
 "use client";
 
 import { useGame } from "@/lib/game-context";
-import { GamePhase } from "@/types/game";
+import { GamePhase } from "@game-core/types";
 
 export default function StartScreen() {
   const { dispatch } = useGame();
@@ -16,7 +16,6 @@ export default function StartScreen() {
         {/* Title */}
         <div className="flex flex-col items-center gap-3">
           <h1 className="text-5xl font-extrabold tracking-tight text-white sm:text-6xl">
-            Papa&apos;s{" "}
             <span
               style={{
                 background: "linear-gradient(135deg, #c026d3, #7c3aed)",
@@ -25,8 +24,9 @@ export default function StartScreen() {
                 backgroundClip: "text",
               }}
             >
-              Picolo
-            </span>
+              Hoppy
+            </span>{" "}
+            Hour
           </h1>
           <p className="text-lg text-zinc-400">
             The ultimate drinking card game

@@ -9,11 +9,17 @@ import React, {
   useReducer,
   useState,
 } from "react";
-import { GameState, Round } from "@/types/game";
-import { createInitialState, GameAction, gameReducer } from "./game-reducer";
+import { GameState, Round } from "@game-core/types";
+import { createInitialState, GameAction, gameReducer } from "@game-core/game-reducer";
 import { generateAICards } from "./ai-cards";
 
 // ─── Constants ────────────────────────────────────────────────────────────────
+
+/**
+ * Live AI card generation is muted: the app sends no player names to any
+ * server. Set to true only to test the old AI flow locally.
+ */
+const AI_CARDS_ENABLED = false;
 
 /** Cards to request per round from the AI */
 const AI_CARDS_PER_ROUND = 5;
@@ -53,6 +59,11 @@ export function GameProvider({ children }: { children: ReactNode }) {
 
   const startGameWithAI = useCallback(async () => {
     if (state.players.length < 2) return;
+
+    if (!AI_CARDS_ENABLED) {
+      dispatch({ type: "START_GAME" });
+      return;
+    }
 
     setLoading(true);
 
@@ -107,6 +118,11 @@ export function GameProvider({ children }: { children: ReactNode }) {
 
   const refreshDeckWithAI = useCallback(async () => {
     if (state.players.length < 2) return;
+
+    if (!AI_CARDS_ENABLED) {
+      dispatch({ type: "REFRESH_DECK" });
+      return;
+    }
 
     setRefreshing(true);
 

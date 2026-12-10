@@ -5,7 +5,7 @@ import GameOver from "@/components/GameOver";
 import PlayerEntry from "@/components/PlayerEntry";
 import StartScreen from "@/components/StartScreen";
 import { useGame } from "@/lib/game-context";
-import { GamePhase } from "@/types/game";
+import { GamePhase } from "@game-core/types";
 
 export default function Home() {
   const { state } = useGame();
