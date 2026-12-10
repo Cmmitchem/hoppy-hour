@@ -88,10 +88,23 @@ export function SecondaryButton({ label, onPress }: { label: string; onPress: ()
   );
 }
 
-/** The soft brand glow and two sparkles behind Home, Card and Game over. Decorative. */
-export function GlowBackground({ cx = '50%', cy = 226, r = 150, opacity = 0.2 }: { cx?: number | string; cy?: number; r?: number; opacity?: number }) {
+/** The soft brand glow and two sparkles behind Home, Card and Game over. Decorative. Home draws its own sparkles. */
+export function GlowBackground({
+  cx = '50%',
+  cy = 226,
+  r = 150,
+  opacity = 0.2,
+  sparkles = true,
+}: {
+  cx?: number | string;
+  cy?: number;
+  r?: number;
+  opacity?: number;
+  sparkles?: boolean;
+}) {
   return (
-    <Svg style={StyleSheet.absoluteFill} pointerEvents="none" accessibilityElementsHidden importantForAccessibility="no-hide-descendants">
+    // width/height 100 %: on the web an Svg without them is only 150 px tall, which cut the glow in half.
+    <Svg width="100%" height="100%" style={StyleSheet.absoluteFill} pointerEvents="none" accessibilityElementsHidden importantForAccessibility="no-hide-descendants">
       <Defs>
         <LinearGradient id="glow" x1="0" y1="0" x2="1" y2="1">
           <Stop offset="0" stopColor={color.brandFrom} />
@@ -99,10 +112,12 @@ export function GlowBackground({ cx = '50%', cy = 226, r = 150, opacity = 0.2 }:
         </LinearGradient>
       </Defs>
       <Circle cx={cx} cy={cy} r={r} fill="url(#glow)" opacity={opacity} />
-      <G fill="#F472B6" opacity={0.55}>
-        <Path d="M59 136 l3 8 8 3 -8 3 -3 8 -3 -8 -8 -3 8 -3z" />
-        <Path d="M338 281 l2.5 6 6 2.5 -6 2.5 -2.5 6 -2.5 -6 -6 -2.5 6 -2.5z" />
-      </G>
+      {sparkles && (
+        <G fill="#F472B6" opacity={0.55}>
+          <Path d="M59 136 l3 8 8 3 -8 3 -3 8 -3 -8 -8 -3 8 -3z" />
+          <Path d="M338 281 l2.5 6 6 2.5 -6 2.5 -2.5 6 -2.5 -6 -6 -2.5 6 -2.5z" />
+        </G>
+      )}
     </Svg>
   );
 }

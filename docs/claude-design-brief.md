@@ -8,7 +8,7 @@ Design the iPhone screens for **Hoppy Hour**, an adults-only (18+) party drinkin
 
 - **App name:** Hoppy Hour
 - **Mascot:** "Papa," a cartoon frog. Use Papa on the home screen, on the round transitions, and on the game over screen. Papa is cheeky and confident, not childish.
-- **App structure:** Hoppy Hour is a collection of drinking games. The home screen is a game menu. Version 1 has one game: **Pick & Choose** (the card game in this brief). An "Imposter" game comes later. Show it as a locked "Coming soon" tile.
+- **App structure:** Hoppy Hour is a collection of drinking games. The home screen is a game menu. Version 1 has one game: **Pick & Choose** (the card game in this brief). The second game, "Imposter," has its own brief: `docs/prompts/imposter-design.md`.
 - **Voice:** a funny friend in the group chat. Light shade, pop culture, reality-TV energy. Not a loud game-show host.
 
 ## 2. How people use it
@@ -39,7 +39,7 @@ Design the iPhone screens for **Hoppy Hour**, an adults-only (18+) party drinkin
 ### 5.1 Home (game menu)
 
 - Hoppy Hour logo and Papa the frog.
-- Game tiles: **Pick & Choose** (active) and **Imposter** (locked, "Coming soon").
+- Game tiles: **Pick & Choose** and **Imposter** (both active).
 - "18+ Adults Only" badge.
 - Tapping Pick & Choose opens the Players screen.
 

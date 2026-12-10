@@ -2,7 +2,7 @@ import * as Haptics from 'expo-haptics';
 import { LinearGradient } from 'expo-linear-gradient';
 import { router } from 'expo-router';
 import { useEffect, useRef, useState } from 'react';
-import { Alert, StyleSheet, Text, useWindowDimensions, View } from 'react-native';
+import { StyleSheet, Text, useWindowDimensions, View } from 'react-native';
 import { GestureDetector, useCompetingGestures, usePanGesture, useTapGesture } from 'react-native-gesture-handler';
 import Animated, {
   cubicBezier,
@@ -18,6 +18,7 @@ import { scheduleOnRN } from 'react-native-worklets';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
 import { GamePhase } from '@game-core/types';
+import { confirm } from '@/components/confirm';
 import { Icon } from '@/components/icon';
 import { GlowBackground, IconButton, PressableScale, Screen } from '@/components/ui';
 import { useGame } from '@/state/game-provider';
@@ -129,23 +130,25 @@ export function Play() {
 
   // ── Header actions ──
   function confirmEnd() {
-    Alert.alert('End the game?', "You'll lose this deck and every rule in play. No take-backs.", [
-      { text: 'Keep playing', style: 'cancel' },
-      {
-        text: 'End game',
-        style: 'destructive',
-        onPress: () => {
-          dispatch({ type: 'RESTART_GAME' });
-          router.dismissTo('/');
-        },
+    confirm({
+      title: 'End the game?',
+      message: "You'll lose this deck and every rule in play. No take-backs.",
+      cancelLabel: 'Keep playing',
+      confirmLabel: 'End game',
+      destructive: true,
+      onConfirm: () => {
+        dispatch({ type: 'RESTART_GAME' });
+        router.dismissTo('/');
       },
-    ]);
+    });
   }
   function confirmReshuffle() {
-    Alert.alert('Reshuffle?', 'You get a new deck from Round 1. Rules in play end.', [
-      { text: 'Cancel', style: 'cancel' },
-      { text: 'Reshuffle', onPress: () => dispatch({ type: 'REFRESH_DECK' }) },
-    ]);
+    confirm({
+      title: 'Reshuffle?',
+      message: 'You get a new deck from Round 1. Rules in play end.',
+      confirmLabel: 'Reshuffle',
+      onConfirm: () => dispatch({ type: 'REFRESH_DECK' }),
+    });
   }
 
   if (!card) return <Screen />;

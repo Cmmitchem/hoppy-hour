@@ -1,6 +1,6 @@
 import Svg, { Circle, Path, Rect } from 'react-native-svg';
 
-export type IconName = 'close' | 'back' | 'shuffle' | 'info' | 'userPlus' | 'plus' | 'play' | 'lock' | 'cards' | 'tap';
+export type IconName = 'close' | 'back' | 'shuffle' | 'info' | 'userPlus' | 'plus' | 'play' | 'lock' | 'cards' | 'tap' | 'minus' | 'eye';
 
 /** Stroke icons from the design (24×24 grid, round caps). Decorative: hidden from VoiceOver. */
 export function Icon({ name, size = 22, color, strokeWidth = 2.4 }: { name: IconName; size?: number; color: string; strokeWidth?: number }) {
@@ -10,6 +10,13 @@ export function Icon({ name, size = 22, color, strokeWidth = 2.4 }: { name: Icon
       {name === 'close' && <Path d="M6 6l12 12M18 6L6 18" {...common} />}
       {name === 'back' && <Path d="M15 5l-7 7 7 7" {...common} />}
       {name === 'plus' && <Path d="M12 5v14M5 12h14" {...common} />}
+      {name === 'minus' && <Path d="M5 12h14" {...common} />}
+      {name === 'eye' && (
+        <>
+          <Path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12z" {...common} />
+          <Circle cx="12" cy="12" r="3" {...common} />
+        </>
+      )}
       {name === 'shuffle' && (
         <>
           <Path d="M3 7h3.5c2 0 3.2.9 4.3 2.6l2.4 4.8c1.1 1.7 2.3 2.6 4.3 2.6H21" {...common} />

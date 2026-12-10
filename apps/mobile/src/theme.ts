@@ -34,6 +34,19 @@ export const roundColor: Record<Round, { main: string; names: string; label: str
   [Round.WelcomeToHell]: { main: '#EC4899', names: '#F472B6', label: 'Round 3', name: 'Welcome to Hell' },
 };
 
+/**
+ * Imposter game colors. PLACEHOLDER red theme until Claude Design delivers the
+ * Imposter screens (see docs/prompts/imposter-design.md). Keep the key names.
+ */
+export const imposterColor = {
+  main: '#EF4444',
+  soft: '#FCA5A5',
+  deep: '#7F1D1D',
+  surface: '#1E0E12',
+  line: '#4A1A22',
+  onMain: '#1F0505',
+} as const;
+
 /** Badge colors for the 5 card format families. */
 export const familyColor: Record<FormatFamily, { fg: string; bg: string }> = {
   inPlay: { fg: '#0B1A06', bg: '#B8F35A' },

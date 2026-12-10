@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Project
 
-Hoppy Hour (formerly Papa's Picolo) — a collection of drinking games. Version 1 has one game, Pick & Choose (the card game). The app collects no user data.
+Hoppy Hour (formerly Papa's Picolo) — a collection of drinking games. Version 1 has two games: Pick & Choose (the card game) and Imposter (one secret word; the imposters get no word). The app collects no user data.
 
 ## Documentation Standard
 
@@ -44,29 +44,43 @@ ANTHROPIC_API_KEY=your-api-key-here
 
 | Folder | Contents |
 |---|---|
-| `packages/game-core/` | Shared game logic, pure TypeScript, no dependencies: types, reducer, deck builder, fair name rotation, rule tracker, card formats, card data. Tests: `npm test` (Vitest) from the repo root. |
+| `packages/game-core/` | Shared game logic, pure TypeScript, no dependencies: types, reducer, deck builder, fair name rotation, rule tracker, card formats, card data. `imposter.ts` has the Imposter logic; `data/imposter-words.ts` has the words. Tests: `npm test` (Vitest) from the repo root. |
 | `apps/mobile/` | The iPhone app (Expo SDK 58, Expo Router, Reanimated 4, Gesture Handler 3). It imports the core as `@game-core/*` (see `apps/mobile/metro.config.js`). Read `apps/mobile/AGENTS.md` first. |
 | Repo root (`app/`, `components/`, `lib/`) | The Next.js web app. It also imports the core as `@game-core/*`. Use it for quick tests in a browser. |
-| `content/review/` | Card review files. `npm run cards` makes `packages/game-core/src/data/approved-cards.ts` from the Approve marks. |
+| `content/review/` | Card review files and `imposter-words.md`. `npm run cards` makes `data/approved-cards.ts` from the Approve marks and `data/imposter-words.ts` from the words that are not rejected. |
 | `docs/` | Plan, card style guide, design brief, and the Claude Design screens (`docs/design/`). |
 
 ### Run the iPhone app
 
-1. `cd apps/mobile`
-2. `npx expo start`
-3. On the iPhone, open the Camera app and scan the QR code. Expo Go opens the app.
+1. From the repo root, run `npm run mobile`. (Or: `cd apps/mobile`, then `npx expo start`.)
+2. On the iPhone, open the Camera app and scan the QR code. Expo Go opens the app.
+
+### Web beta (EAS Hosting)
+
+The beta is the iPhone app's web version at `https://hoppy-hour.expo.app` (Expo project `@cmmitchem/hoppy-hour`).
+
+1. Set the beta password in your own terminal: `npm run beta-password`. The script writes only a SHA-256 hash to `apps/mobile/.env.local` (git-ignored). `npm run beta-password -- --off` removes the lock.
+2. Export: `npm run web:export`. This adds the link preview tags (`scripts/web-head.js`) to `apps/mobile/dist/index.html`.
+3. Deploy: `cd apps/mobile`, then `npx eas-cli@latest deploy --prod`.
+
+NOTE: If the site address is not `hoppy-hour.expo.app`, set `EXPO_PUBLIC_SITE_URL` before the export. The preview image needs the full address.
+
+CAUTION: The password lock keeps casual visitors out only. The app code and the card text are public to a person who downloads the code.
 
 ### iPhone app structure (`apps/mobile/src/`)
 
 ```
-app/            Routes only: index (Home), players, play, game-over
+app/            Routes only: index (Home), players, play, game-over,
+                imposter/ (own stack: index = setup, play = pass, discuss, reveal)
 screens/        Screen bodies. play/ holds the card face, the flip, and the round transition.
-                rules-sheet and add-player-sheet open over the card screen
+                rules-sheet and add-player-sheet open over the card screen.
+                imposter/ holds the Imposter setup and play screens
 components/     bottom-sheet.tsx (the design's sheet: scrim, grabber, swipe down, above keyboard)
                 papa.tsx (the frog, 4 poses), icon.tsx, ui.tsx (buttons, press feedback, glow)
-state/          game-provider.tsx (useReducer around the core reducer)
+beta/           beta-gate.tsx (password lock; on only when EXPO_PUBLIC_BETA_PASSWORD_SHA256 is set)
+state/          game-provider.tsx (Pick & Choose), imposter-provider.tsx (Imposter, in memory only)
 games.ts        The game menu list on Home
-theme.ts        Design tokens from docs/design/DesignSystem.dc.html
+theme.ts        Design tokens from docs/design/DesignSystem.dc.html. imposterColor is a placeholder red
 ```
 
 ## Web app structure (repo root)

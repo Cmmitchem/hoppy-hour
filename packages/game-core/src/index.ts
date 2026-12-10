@@ -6,3 +6,5 @@ export * from "./game-reducer";
 export * from "./formats";
 export { cardTemplates } from "./data/cards";
 export { approvedCards } from "./data/approved-cards";
+export * from "./imposter";
+export { imposterWords } from "./data/imposter-words";

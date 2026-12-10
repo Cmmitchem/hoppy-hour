@@ -12,6 +12,7 @@ import { useEffect } from 'react';
 import { GestureHandlerRootView } from 'react-native-gesture-handler';
 import { KeyboardProvider } from 'react-native-keyboard-controller';
 
+import { BetaGate } from '@/beta/beta-gate';
 import { GameProvider } from '@/state/game-provider';
 import { color } from '@/theme';
 
@@ -31,13 +32,16 @@ export default function RootLayout() {
       <KeyboardProvider>
       <GameProvider>
         <StatusBar style="light" />
+        <BetaGate>
         <Stack screenOptions={{ headerShown: false, contentStyle: { backgroundColor: color.bg } }}>
           <Stack.Screen name="index" />
           <Stack.Screen name="players" />
           {/* No swipe-back during a game: End game asks first. */}
           <Stack.Screen name="play" options={{ gestureEnabled: false }} />
           <Stack.Screen name="game-over" options={{ animation: 'fade', gestureEnabled: false }} />
+          <Stack.Screen name="imposter" />
         </Stack>
+        </BetaGate>
       </GameProvider>
       </KeyboardProvider>
     </GestureHandlerRootView>

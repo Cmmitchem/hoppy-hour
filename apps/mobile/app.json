@@ -2,16 +2,18 @@
   "expo": {
     "name": "Hoppy Hour",
     "slug": "hoppy-hour",
+    "owner": "cmmitchem",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
     "scheme": "hoppyhour",
     "userInterfaceStyle": "dark",
     "ios": {
-      "icon": "./assets/expo.icon",
+      "bundleIdentifier": "com.cmmitchem.hoppyhour",
       "supportsTablet": false,
       "infoPlist": {
-        "CADisableMinimumFrameDurationOnPhone": true
+        "CADisableMinimumFrameDurationOnPhone": true,
+        "ITSAppUsesNonExemptEncryption": false
       }
     },
     "android": {
@@ -34,7 +36,7 @@
         {
           "backgroundColor": "#0D0A14",
           "image": "./assets/images/splash-icon.png",
-          "imageWidth": 76
+          "imageWidth": 200
         }
       ]
     ],
@@ -42,6 +44,16 @@
       "typedRoutes": true,
       "reactCompiler": true
     },
-    "backgroundColor": "#0D0A14"
+    "backgroundColor": "#0D0A14",
+    "extra": {
+      "router": {
+        "asyncRoutes": {
+          "web": true
+        }
+      },
+      "eas": {
+        "projectId": "6a6d5ba5-e2fd-4873-9238-eed0d49667be"
+      }
+    }
   }
 }

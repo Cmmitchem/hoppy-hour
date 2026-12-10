@@ -8,7 +8,11 @@
     "start": "next start",
     "lint": "eslint",
     "test": "vitest run",
-    "cards": "python3 scripts/import-approved.py"
+    "cards": "python3 scripts/import-approved.py",
+    "mobile": "npm --prefix apps/mobile run start",
+    "beta-password": "node scripts/beta-password.js",
+    "icons": "node scripts/make-icons.js",
+    "web:export": "cd apps/mobile && rm -rf dist && npx expo export -p web && node ../../scripts/web-head.js"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^0.78.0",
